@@ -1,0 +1,91 @@
+{
+ "pooled": {
+  "problems": 500,
+  "counted_solutions": 885,
+  "false_alarms": 27,
+  "false_alarm_rate": 0.0305,
+  "false_alarms_with_other_solution": 20,
+  "pairs_after_flag": 31,
+  "reflag_after_flag": 0,
+  "pairs_after_no_flag": 1151,
+  "flag_after_no_flag": 31,
+  "reflag_rate": 0.0,
+  "reflag_wilson95": [
+   -0.0,
+   0.11
+  ],
+  "flag_rate_after_no_flag": 0.0269,
+  "no_flag_wilson95": [
+   0.019,
+   0.038
+  ],
+  "problems_with_fa_and_2plus": 20,
+  "share_all_flagged": 0.0,
+  "fisher_p_one_sided": 1.0,
+  "difference": -0.0269,
+  "difference_boot95": [
+   -0.0397,
+   -0.0153
+  ]
+ },
+ "study_m": {
+  "problems": 200,
+  "counted_solutions": 239,
+  "false_alarms": 11,
+  "false_alarm_rate": 0.046,
+  "false_alarms_with_other_solution": 5,
+  "pairs_after_flag": 5,
+  "reflag_after_flag": 0,
+  "pairs_after_no_flag": 165,
+  "flag_after_no_flag": 5,
+  "reflag_rate": 0.0,
+  "reflag_wilson95": [
+   -0.0,
+   0.434
+  ],
+  "flag_rate_after_no_flag": 0.0303,
+  "no_flag_wilson95": [
+   0.013,
+   0.069
+  ],
+  "problems_with_fa_and_2plus": 5,
+  "share_all_flagged": 0.0,
+  "fisher_p_one_sided": 1.0,
+  "difference": -0.0303,
+  "difference_boot95": [
+   -0.061,
+   -0.0065
+  ]
+ },
+ "live_tools": {
+  "problems": 300,
+  "counted_solutions": 646,
+  "false_alarms": 16,
+  "false_alarm_rate": 0.0248,
+  "false_alarms_with_other_solution": 15,
+  "pairs_after_flag": 26,
+  "reflag_after_flag": 0,
+  "pairs_after_no_flag": 986,
+  "flag_after_no_flag": 26,
+  "reflag_rate": 0.0,
+  "reflag_wilson95": [
+   0.0,
+   0.129
+  ],
+  "flag_rate_after_no_flag": 0.0264,
+  "no_flag_wilson95": [
+   0.018,
+   0.038
+  ],
+  "problems_with_fa_and_2plus": 15,
+  "share_all_flagged": 0.0,
+  "fisher_p_one_sided": 1.0,
+  "difference": -0.0264,
+  "difference_boot95": [
+   -0.0423,
+   -0.0137
+  ]
+ },
+ "H_C1": "not confirmed",
+ "dry_run": false
+}

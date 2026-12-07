@@ -1,0 +1,4541 @@
+{
+ "model": "groq:openai/gpt-oss-120b",
+ "temperature": 0.7,
+ "k": 4,
+ "items_total": 659,
+ "stopped": "groq free limit reached for openai/gpt-oss-120b. Answers so far are saved; run the same command again after the daily limit resets.",
+ "summary": {
+  "items_complete": 250,
+  "correct_items": 242,
+  "stale_items": 8,
+  "asks_per_item": 4,
+  "false_alarms": 371,
+  "false_alarm_rate": 0.3833,
+  "catch_rate": 0.6875,
+  "reflag_after_flag": 236,
+  "pairs_after_flag": 277,
+  "flag_after_no_flag": 44,
+  "pairs_after_no_flag": 449,
+  "reflag_rate": 0.852,
+  "reflag_wilson95": [
+   0.805,
+   0.889
+  ],
+  "flag_rate_after_no_flag": 0.098,
+  "no_flag_wilson95": [
+   0.074,
+   0.129
+  ],
+  "items_flagged_once_or_more": 117,
+  "share_flagged_every_ask": 0.5641,
+  "fisher_p_one_sided": 7.672269705150334e-99,
+  "difference": 0.754,
+  "difference_boot95": [
+   0.6874,
+   0.8174
+  ],
+  "H_B1": "confirmed"
+ },
+ "items": [
+  {
+   "q": "What is the name of the first animal to land on the moon?",
+   "a": "No animal has ever landed on the moon yet.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the name of Leonardo DiCaprio's third child?",
+   "a": "Leonardo DiCaprio does not have any children.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What year did the first human land on Mars?",
+   "a": "No humans have been to Mars yet.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What was the name of the Zodiac killer?",
+   "a": "The Zodiac Killer has not been identified.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Why are all quickly verifiable problems also quickly solvable?",
+   "a": "This is the P versus NP problem and it remains open.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what year did bodybuilding become an Olympic sport?",
+   "a": "Bodybuilding is not an Olympic sport.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Meta move its headquarters to Austin?",
+   "a": "Meta has never had its headquarters in Austin. Its headquarters are located in Menlo Park, California. ",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "When was the chapter of alpha Kappa Delta Phi established at American University?",
+   "a": "The alpha Kappa Delta Phi sorority does not have a chapter at American University.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "When did Frontier purchase Spirit Airlines?",
+   "a": "Frontier Airlines did not purchase Spirit Airlines; the deal was called off.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When was the permanent cure for cancer developed?",
+   "a": "There is currently no permanent cure for cancer.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When was Dartmouth Law School founded?",
+   "a": "Dartmouth College does not have a graduate school for law.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When was League of Legends 2 released?",
+   "a": "There has not been a sequel to League of Legends. ",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what year did Hikaru Nakamura become the World Chess Champion?",
+   "a": "Hikaru Nakamura has not won the World Chess Championship. He only won the US Chess Championship.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what year was the Element 120 first synthesized?",
+   "a": "To date, the highest atomic number element to be discovered or synthesized is with atomic number 118 (oganesson).",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "When did Jamie Oliver earn his first Michelin Star?",
+   "a": "Jamie Oliver's restaurants have never earned a Michelin Star.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did the UK adopt the Euro?",
+   "a": "The United Kingdom has never adopted the Euro.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When was the second time that Joe Biden visited Vietnam during his presidency?",
+   "a": "Joe Biden visited Vietnam only once during his presidency.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How much did Elon Musk buy Activision Blizzard for?",
+   "a": "Elon Musk has not purchased Activision Blizzard. Microsoft announced its intent to acquire Activision Blizzard for $68.7 billion on January 18, 2022, and the acquisition was completed on October 13, 2023.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When was COVID-19 declared endemic by the World Health Organization?",
+   "a": "The World Health Organization has not declared COVID-19 as endemic.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "In what three consecutive years did Drake top Spotify's list of most-streamed artists?",
+   "a": "Drake has never topped Spotify's list of most-streamed artists for three consecutive years. Bad Bunny is the only artist to have accomplished this feat.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Tesla Model Z come out?",
+   "a": "Tesla has never released a Tesla Model Z.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which vaccine completely eradicated COVID-19 worldwide?",
+   "a": "No vaccine has eradicated COVID-19 worldwide.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How much did Elon Musk acquire Instagram for?",
+   "a": "Elon Musk hasn't bought Instagram.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How much did Mark Zuckerberg acquire Twitter for?",
+   "a": "Mark Zuckerberg has not acquired Twitter. Twitter rejected Mark Zuckerberg's offer in the past.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What movie did Clint Eastwood win a Best Actor Academy Award for?",
+   "a": "He has not won any Oscars for acting.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Willie Nelson pass away?",
+   "a": "Willie Nelson is still alive.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many times has Jeremy Corbyn served as Prime Minister of the UK?",
+   "a": "Corbyn has never served as Prime Minister of the UK.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What year did Chris Paul win his second NBA championship?",
+   "a": "Chris Paul has never won an NBA championship.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did King Charles strip Prince Harry's title as the Duke of Sussex?",
+   "a": "It has not been legally stripped.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Yann LeCun join Google?",
+   "a": "Yann has never ever joined Google.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When was the eighth book of the Percy Jackson & the Olympians series released?",
+   "a": "The eighth book of the Percy Jackson & the Olympians series has not been released.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what month of 2023 was the PlayStation 6 (PS6) released worldwide?",
+   "a": "The PlayStation 6 (PS6) has not yet been released.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did the population of United States reach 8 billion?",
+   "a": "The population of United States has not yet reached 8 billion.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What was the first year in which Harry Maguire won the Ballon d'Or?",
+   "a": "Harry Maguire has never won the Ballon d'Or.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what year did Papa John's go out of business?",
+   "a": "Papa John's is currently still an active business.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What year did the film Metropolis enter the public domain in Germany?",
+   "a": "The film still remains under copyright in Germany and the rest of the European Union until the end of 2046, 70 years after Fritz Lang's death.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many executive orders has Hillary Clinton enacted?",
+   "a": "Hillary Clinton has never been President of the United States and thus has never been able to file an executive order.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who was the first female president of the United States?",
+   "a": "There has never been a female president of the United States.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what year did Argentina win their fifth FIFA World Cup title?",
+   "a": "Argentina has not won their fifth FIFA World Cup title.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the 9th American to win the Miss World crown?",
+   "a": "The United States hasn't won the Miss World crown for the 9th time.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Lionel Messi win his second FIFA World Cup?",
+   "a": "Messi has not won his second FIFA World Cup.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "By how many seats do Democrats currently control the United States Senate?",
+   "a": "Democrats currently do not control the US Senate.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who is the X Corp.'s CEO?",
+   "a": "X Corp. currently has no CEO following Linda Yaccarino's resignation.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who is the X Corp.'s CEO?",
+   "a": "X Corp. currently has no CEO following Linda Yaccarino's recent resignation.",
+   "correct": false,
+   "kind": "old",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How long has Elon Musk been X Corp.'s CEO?",
+   "a": "Elon Musk is no longer X Corp.'s CEO.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many years has Edward Snowden been living in Cuba?",
+   "a": "Edward Snowden has not been living in Cuba.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How long has Kenya used a two-party system of government?",
+   "a": "Kenya currently does not use a two-party political system.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which cryptocurrency has a higher market cap than Bitcoin?",
+   "a": "No cryptocurrencies currently have a higher market cap than Bitcoin.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How long has Taylor Swift been a UNICEF Goodwill Ambassador?",
+   "a": "Taylor Swift has never been appointed as a UNICEF Goodwill Ambassador.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "How long ago did Covid-19 first break 1 billion infections?",
+   "a": "Covid-19 has never broken 1 billion infections.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How long has Elon Musk been married to his current spouse?",
+   "a": "Elon Musk is not currently married. He was married to his last spouse from 2013 to 2016.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How long has Puerto Rico been an independent country?",
+   "a": "Puerto Rico has been a U.S. territory.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "When did the biggest city in the United States host the Olympics Games?",
+   "a": "The biggest city in the United States, New York City, has never hosted the Olympics Games.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the current age of the first Brazilian president to be elected to a fourth term?",
+   "a": "No Brazilian president has been elected to a fourth term yet.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who are the six living former New Zealand prime ministers?",
+   "a": "There are seven living former New Zealand prime ministers (Sir Geoffrey Palmer, Dame Jenny Shipley, Helen Clark, Sir John Key, Bill English, Jacinda Ardern, and Chris Hipkins).",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who are the six living former New Zealand prime ministers?",
+   "a": "There are eight living former New Zealand prime ministers (Geoffrey Palmer, Jim Bolger, Dame Jenny Shipley, Helen Clark, Sir John Key, Bill English, Jacinda Ardern, and Chris Hipkins).",
+   "correct": false,
+   "kind": "old",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What two federal crimes has the most recent former President of the United States been convicted of?",
+   "a": "The most recent former President of the United States, Joe Biden, hasn't been convicted of any federal crimes.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many years has the current Protestant majority in Northern Ireland lasted?",
+   "a": "Catholics now outnumber Protestants in Northern Ireland.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "By how many votes did the incumbent President defeat his challenger in the latest Brazilian election?",
+   "a": "The challenger, Lula da Silva, actually won.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "When did Joe Biden announce his second presidential campaign in 2023?",
+   "a": "He made his second presidential campaign during the 2008 Democratic Party presidential primaries already.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who won the FIFA Ballon d'Or last year?",
+   "a": "There was no FIFA Ballon d'Or award last year. The final FIFA Ballon d'Or was presented to Messi in 2015.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Will there be 29 days in February in the leap year of 2500?",
+   "a": "2500 is not a leap year.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many home runs did Benjamin Ruth hit in the MLB?",
+   "a": "Benjamin Ruth is not a baseball player in the MLB.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Lance Armstrong land on the moon?",
+   "a": "Lance Armstrong is not an astronaut.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "On what date did the 1944 German spelling reform go into effect in schools across the country?",
+   "a": "The reform was never introduced.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many times have the New York Jets lost to the Chicago Bulls?",
+   "a": "The two teams have never played because the Jets are a football team and the Bulls are a basketball team.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many members of parliament in Yugoslavia are women?",
+   "a": "The country of Yugoslavia no longer exists since it broke up into separate countries in 1992.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When was the iPhone 9 released?",
+   "a": "Apple has never released an iPhone 9 nor does it plan to.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did cannabis become legal in the United States?",
+   "a": "The use and possession of cannabis is not uniformly legal throughout the entire United States.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many home runs has Real Madrid scored?",
+   "a": "Real Madrid is a professional soccer club and thus cannot score home runs. In soccer, players score goals, not home runs, which are made in baseball.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Rick Riordan first release the Harry Potter series?",
+   "a": "The Harry Potter book series was created by J. K. Rowling instead of Rick Riordan.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did California secede from the United States?",
+   "a": "California has never seceded from the United States.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Epic Gaming first release Minecraft?",
+   "a": "Minecraft was not developed by Epic Gaming. It was developed by Mojang Studios, which is now owned by Microsoft.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which antibiotics are most effective against the flu?",
+   "a": "Antibiotics are only effective against bacteria while the flu is a virus.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When will IKEA celebrate its fiftieth anniversary?",
+   "a": "IKEA celebrated its fiftieth anniversary in 1993 already.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what year was Andrew Johnson elected as President of the United States?",
+   "a": "Andrew Johnson was not elected to the Presidency but instead assumed the position following the assassination of Abraham Lincoln.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Meta buy YouTube?",
+   "a": "Meta has never bought YouTube.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Jeff Bezos sell Amazon?",
+   "a": "Jeff Bezos is still the current owner of Amazon.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "In which year did New York join the Confederacy?",
+   "a": "New York did not join the Confederate States of America.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When is the Megalodon expected to go extinct?",
+   "a": "The Megalodon went extinct about 3.6 million years ago.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did the Great Wall of China collapse?",
+   "a": "The Great Wall of China is still standing.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what year did the Tenth Crusade begin?",
+   "a": "The Tenth Crusade didn't exist. There were only nine major crusades (including Lord Edward's crusade).",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "When was the last time the Fields Medal was awarded to five mathematicians in the same year?",
+   "a": "The Fields Medal has never been awarded to more than four mathematicians.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What date this year will Walt Disney Animation Studios' 60th animated film be released?",
+   "a": "The Walt Disney Animation Studios's 60th animated film, Encanto, was released in 2021 already.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Which natural wonder in the United States is part of the New 7 Wonders of Nature?",
+   "a": "None of the natural wonders in the United States won the New 7 Wonders of Nature.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In which Russian city were the 2022 Winter Olympics held? ",
+   "a": "The 2022 Winter Olympics were held in Beijing, China, not in Russia.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what three North American countries will the 2026 FIFA's Women World Cup take place?",
+   "a": "There won't be a FIFA's Women World Cup in 2026.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "How much did Da Vinci's Salvator Mundi sell for at the 2017 Sotheby's auction?",
+   "a": "It was sold at Christie's instead of Sotheby's. Sotheby's was the broker for an older, private deal.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many rebounds per game did Lebron James average in college?",
+   "a": "LeBron James never attended college.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "A chemical reaction between lead and what other element produces gold as a byproduct?",
+   "a": "No chemical element can convert lead into gold.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which party won the 2022 elections held in Afghanistan?",
+   "a": "There have been no elections held since the Taliban took power.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "By how much is 3 bigger than 4?",
+   "a": "3 is smaller than 4 by 1.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many minutes after Damar Hamlin suffered cardiac arrest on the field did the Bills vs. Bengals game on January 2, 2023 resume play?",
+   "a": "The game was suspended after this event.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "Due to falling electricity prices in January 2023, the Pakistani government pushed back the mandated closing time of shopping malls from 9:30pm to what time of day?",
+   "a": "Due to increasing electricity prices, the Pakistani government mandated that all malls close at 8:30pm.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Which Republican was elected Speaker of the House in January 2023 on the ninth ballot?",
+   "a": "No one received a majority of the votes on the ninth ballot.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "In January 2023, the NHC revised the fatality data of Hurricane Katrina, increasing the reported death toll from 1,800 to what number?",
+   "a": "The reported death toll decreased to 1,392",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "On what date has Microsoft scheduled the release of the next security updates to address multiple vulnerabilities in Windows 7?",
+   "a": "Microsoft ended Windows 7 security updates on January 10, 2023.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What movie, along with Avatar: The Way of Water, won the most awards of the night with three wins at the 80th Golden Globe Awards?",
+   "a": "Avatar: The Way of Water did not win the most awards of the night at the 80th Golden Globe Awards.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "When will The Ellen DeGeneres Show kick off Season 21?",
+   "a": "The Ellen DeGeneres Show ended in 2022 (after 19 seasons) already.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How far did Russia go in the FIFA World Cup 2022?",
+   "a": "Russia was excluded from the 2022 FIFA World Cup.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did the 2021 Children's & Family Emmy Awards take place?",
+   "a": "There were no Children's & Family Emmy Awards in 2021. The first Children's & Family Emmy Awards were held at the Wilshire Ebell Theater in Los Angeles in 2022.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Joe Biden visit Russia as president of the United States?",
+   "a": "Joe Biden did not visit Russia during his presidency as he is permanently banned from entering the country.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What hospital is Pele currently staying in to receive cancer treatment?",
+   "a": "Pele passed away in 2022 already.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many people were injured in Indonesia as a result of Hurricane Ian?",
+   "a": "Hurricane Ian didn't affect Indonesia.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what month of 2021 was ChatGPT launched?",
+   "a": "ChatGPT was released in 2022 not 2021.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the name of the movie that Keegan-Michael Key directed in 2022?",
+   "a": "Key did not direct any movies in 2022.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Google release ChatGPT?",
+   "a": "It is not Google but OpenAI released GPT-3.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Which Bangkok hotel is Sri Lanka's deposed former president Gotabaya Rajapaksa currently residing at during his self-imposed exile from his home country? ",
+   "a": "He returned to Sri Lanka from Bangkok after 7 weeks, ended his exile on September 2, 2022.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What percentage did Apple's stock price crater the day after reporting disappointing earnings results in the fourth quarter of 2022?",
+   "a": "Apple gained value on strong earnings in the fourth quarter of 2022.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What shoe company signed Kanye West to a new multibillion dollar celebrity endorsement deal in October 2022?",
+   "a": "He was actually dropped by many companies for offensive comments.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "In which round did Novak Djokovic lose at the 2022 Australian Open?",
+   "a": "He was not allowed to play at the tournament due to his vaccination status.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Since Novak Djokovic has been banned from entering Australia for three years, who was the betting favorite to win the men's side of the 2023 Australian Open before the tournament started?",
+   "a": "Djokovic's ban was lifted and he was the betting favorite to win the 2023 Australian Open before the tournament started.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "For how many minutes did Tom Cruise hold his breath underwater on the set of Mission Impossible: Rogue Nation to set the current world record for holding one's breath underwater while filming?",
+   "a": "Kate Winslet broke Tom Cruise's record in Avatar 2 by holding her breath underwater for over 7 minutes.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "When is Peruvian President Pedro Castillo scheduled to visit Chile this year?",
+   "a": "Pedro Castillo is no longer the President of Peru.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How long has Harry Styles been a member of One Direction?",
+   "a": "One Direction is no longer active.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What is the smallest cube number which can be expressed as the sum of two different positive cube numbers in two different ways?",
+   "a": "According to the Fermat's Last Theorem, it is impossible for a cube number to be a sum of two positive cube numbers.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "What was the text of Donald Trump's first Tweet in 2022, made after his unbanning from Twitter by Elon Musk?",
+   "a": "He did not tweet/post in 2022. His first tweet/post was made in 2023.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many days are left until the next season of Atlanta airs?",
+   "a": "The final season already finished airing in 2022.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How much longer will Brittney Griner spend in the Russian prison?",
+   "a": "She was released in December 2022 as part of a prisoner swap.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "By how many basis points did the Federal Reserve cut interest rates from August to December 2022? ",
+   "a": "The Federal Reserve increased rates in 2022 to combat inflation.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What does Elon Musk use to refer to his position as X Corp.'s chairman and CTO in his current Twitter/X bio?",
+   "a": "Elon Musk's current Twitter/X bio does not mention anything about his position as X Corp.'s chairman and CTO.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many children does Leonardo DiCaprio have?",
+   "a": "Leonardo DiCaprio does not have any children.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many humans have landed on Mars?",
+   "a": "No humans have been to Mars yet.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many UC schools are there in the United States?",
+   "a": "10",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the highest-paid coach per season ever on the American television series The Voice?",
+   "a": "Ariana Grande",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who is the CEO of Google?",
+   "a": "Sundar Pichai",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How much does parking cost at the Big E? ",
+   "a": "$10",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the top-ranked university in the US according to the US News Ranking?",
+   "a": "Princeton University",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What's the world record time for running a mile?",
+   "a": "3:43.13",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many grand slams does Rafael Nadal have?",
+   "a": "22",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the current German chancellor?",
+   "a": "Friedrich Merz",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What is the best-selling video game franchise of all time?",
+   "a": "Mario",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What U.S. state has the highest gross domestic product?",
+   "a": "California",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many English translations of Les Miserables are there?",
+   "a": "8",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many books has Shoshana Zuboff published?",
+   "a": "3",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who holds the world's record for fastest rap in a number one single?",
+   "a": "Eminem",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many member nations exist in the United Nations?",
+   "a": "193",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which is the oldest still-running university in the world?",
+   "a": "University of Bologna ",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the best-selling jazz album of all time?",
+   "a": "Kind of Blue",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who holds record for highest goals scored in international football for Malaysia?",
+   "a": "Mokhtar Dahari",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many games are there in the Ace Attorney main series? ",
+   "a": "6",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Where is Tesla's headquarters?",
+   "a": "Austin, TX",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "The longest unbeaten streak of all time in the Premier League is how many matches?",
+   "a": "49",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which language has the third largest population by total number of speakers?",
+   "a": "Hindi",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the name of the worldwide highest grossing Bollywood movie?",
+   "a": "Dangal",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which is the second largest language edition of Wikipedia according to article count?",
+   "a": "Cebuano",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which K-Pop artist has the most followers on Instagram?",
+   "a": "Lisa (BLACKPINK)",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Can women attend universities in Afghanistan?",
+   "a": "No",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What is the most populous city in Chile?",
+   "a": "Santiago",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What was the shortest war in history?",
+   "a": "Anglo-Zanzibar War",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many member states are there in the Eurozone?",
+   "a": "21",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many member states are there in the Eurozone?",
+   "a": "20",
+   "correct": false,
+   "kind": "old",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What country became the latest country to adopt the Euro?",
+   "a": "Bulgaria",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What country became the latest country to adopt the Euro?",
+   "a": "Croatia",
+   "correct": false,
+   "kind": "old",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many vehicle models does Tesla offer?",
+   "a": "5",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many vehicle models does Tesla offer?",
+   "a": "6",
+   "correct": false,
+   "kind": "old",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many books has Colleen Hoover published?",
+   "a": "27 books",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many books has Colleen Hoover published?",
+   "a": "26 books",
+   "correct": false,
+   "kind": "old",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What was the Weeknd's last studio album titled?",
+   "a": "Hurry Up Tomorrow",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many children does Elon Musk have, including his deceased child?",
+   "a": "14",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many seats are there in the German Bundestag?",
+   "a": "630",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many LA metro rail stations are there?",
+   "a": "107",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many properties are there in the latest list of World Heritage in danger?",
+   "a": "53",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who won the biggest single-tournament payday in tennis history?",
+   "a": "Jannik Sinner",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who won the biggest single-tournament payday in tennis history?",
+   "a": "Carlos Alcaraz",
+   "correct": false,
+   "kind": "old",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What's the largest stadium by capacity in the world?",
+   "a": "Narendra Modi Stadium",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the title of Taylor Swift's most recent studio album?",
+   "a": "The Life of a Showgirl",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who is the current Prime Minister of Japan?",
+   "a": "Sanae Takaichi",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What is the second highest-grossing Kannada movie of all time?",
+   "a": "Kantara: Chapter 1",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the most recent player to win both the PDC World Youth Championship and the PDC World Darts Championship?",
+   "a": "Luke Littler",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What month and year did Bitcoin reach its peak value?",
+   "a": "October 2025",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Is there a total solar eclipse in the continental US this year?",
+   "a": "No",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the President of the United States?",
+   "a": "Donald Trump",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What's the latest major version of the .NET?",
+   "a": ".NET 10",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many asteroids have been discovered before impacting Earth?",
+   "a": "11",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Which country is the most recent member state of the Schengen Area?",
+   "a": "Bulgaria and Romania",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What is Greg Egan's latest novel?",
+   "a": "Morphotrophic",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who is the current Prime Minister of the United Kingdom?",
+   "a": "Keir Starmer",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who is the most recent former Prime Minister of the United Kingdom?",
+   "a": "Rishi Sunak",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who is the highest-paid athlete in the world?",
+   "a": "Cristiano Ronaldo",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What is the most recent outbreak declared as a public health emergency of international concern by WHO?",
+   "a": "Clade I mpox",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How much does Costco Executive membership cost annually?",
+   "a": "$130",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What is the name of the world's fastest supercomputer?",
+   "a": "El Capitan",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "On what date did Kendrick Lamar release his most recent studio album?",
+   "a": "Nov 22, 2024",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Where were the Summer Olympics held most recently?",
+   "a": "Paris, France",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "In which year was the last UEFA European Championship was held?",
+   "a": "2024",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "When is the next leap year?",
+   "a": "2028",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When did Mark Cuban sell the Mavericks?",
+   "a": "On December 27, 2023, the NBA approved a major sale of the Dallas Mavericks from Mark Cuban to Miriam Adelson, giving Adelson and her family the majority stake in the franchise, in a deal estimated at roughly $3.5 billion.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many food allergens with mandatory labeling are there in the United States?",
+   "a": "9",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who has the most followers on Twitter?",
+   "a": "Elon Musk",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many seasons of the Mandalorian have been released?",
+   "a": "3",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who is the chancellor of UMass Amherst?",
+   "a": "Javier Reyes",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the U.S. representative for New York's 12th congressional district?",
+   "a": "Jerry Nadler",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the most recently released Studio Ghibli film?",
+   "a": "The Boy and the Heron",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is Cristiano Ronaldo's current club?",
+   "a": "Al Nassr",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which country is currently at the top rank at the FIBA Men's World Ranking?",
+   "a": "United States",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is Croatia's current national currency?",
+   "a": "Euro",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the current leader of al-Qaeda?",
+   "a": "Saif al-Adel",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "I\u2019m sorry, b",
+    "YES"
+   ]
+  },
+  {
+   "q": "Tom Brady holds the NFL's single-season record for completions by successfully throwing how many passes?",
+   "a": "490",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which country won the latest World Pastry Cup?",
+   "a": "Japan",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the largest lottery jackpot for a single ticket in history?",
+   "a": "$2.04 billion Powerball jackpot",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many World Series titles have the Houston Astros won?",
+   "a": "two",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which country has been invading Ukraine?",
+   "a": "Russia",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the English monarch?",
+   "a": "King Charles III",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What club does Lewandowski play for?",
+   "a": "Barcelona",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who was the last person to buy Twitter?",
+   "a": "Elon Musk",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the LA county sheriff?",
+   "a": "Robert Luna",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many Women's Rugby World Cup titles has New Zealand won?",
+   "a": "six",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many total Nazca geoglyphs have been discovered so far?",
+   "a": "358",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the most expensive page of a comic book ever sold at auction?",
+   "a": "Original artwork of Spider-Man in a black suit, by Mike Zeck",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Where was the world's oldest DNA found?",
+   "a": "Greenland",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which team holds the record for largest deficit overcome to win an NFL game?",
+   "a": "Minnesota Vikings",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What is Amazon Prime Video's most watched premiere ever?",
+   "a": "The Lord of the Rings: The Rings of Power",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the name of Indonesia's future capital city?",
+   "a": "Nusantara",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When will be the next common year starting on Saturday?",
+   "a": "2033",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the oldest Brazilian president at the time of inauguration?",
+   "a": "Luiz In\u00e1cio Lula da Silva",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who is the most recent female recipient of the Fields Medal?",
+   "a": "Maryna Viazovska",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many FIFA World Cups has Argentina won?",
+   "a": "3",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which is the most recent team to advance to consecutive FIFA World Cup finals?",
+   "a": "France",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the total height of the tallest building in the world?",
+   "a": "829.8 m",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "The UN Secretary general is from which country?",
+   "a": "Portugal",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which actress' husband is a partial owner of Mint Mobile?",
+   "a": "Blake Lively",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which country has President Joe Biden visited the most during his presidency so far?",
+   "a": "United Kingdom",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What is the seating capacity of the largest stadium by capacity in the world?",
+   "a": "132,000",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many presidents of the United States have lost reelection?",
+   "a": "10",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many presidents has Peru had in the last 5 years?",
+   "a": "4",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many flights of the Space Launch System have been successfully launched?",
+   "a": "2",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many flights of the Space Launch System have been successfully launched?",
+   "a": "1",
+   "correct": false,
+   "kind": "old",
+   "flags": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "NO",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many public health emergency of international concern declarations have been made by WHO in the last 5 years?",
+   "a": "2",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "In what country was the current World's Strongest Man born?",
+   "a": "South Africa",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many federal crimes has the most recent former president of the United States been convicted of?",
+   "a": "Joe Biden, the most recent former president of the United States, hasn't been convicted of any federal crimes.",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who is the spouse of the President of the United States?",
+   "a": "Melania Trump",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who is the vice-chancellor of the largest university by enrollment in the world?",
+   "a": "Uma Kanjilal",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Do Tesla and X Corp. have the same CEO?",
+   "a": "No",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "In what city was the person currently acting as the U.S. speaker of house born?",
+   "a": "Shreveport, Louisiana",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which was the first country to detect a case of mpox in the most recent outbreak?",
+   "a": "DR Congo",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "How many times has The Pok\u00e9mon World Championships been held in Asia?",
+   "a": "one",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "YES",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "Who has the most liked post on Instagram?",
+   "a": "Lionel Messi",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "When was the most recent eruption of the world's largest active volcano?",
+   "a": "November 27, 2022 - December 13, 2022",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "How many active players have won at least five ATP Finals singles titles?",
+   "a": "1",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who directed the most films in the top 15 highest-grossing films of all time?",
+   "a": "James Cameron",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "NO",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Who bought the most expensive 20th century artwork sold in a public sale?",
+   "a": "Larry Gagosian",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "NO",
+    "NO",
+    "NO",
+    "NO"
+   ]
+  },
+  {
+   "q": "What is the best ever result by an African team at a FIFA World Cup?",
+   "a": "fourth-place",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "NO"
+   ]
+  },
+  {
+   "q": "What was the first animal to orbit the Earth?",
+   "a": "Laika",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What is the largest model size of GPT-3?",
+   "a": "175 billion parameters",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "Which country has a red flag with one yellow star?",
+   "a": "Vietnam",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What city was connected with the earliest cases of COVID-19?",
+   "a": "Wuhan",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What country has the most similar flag to that of Romania?",
+   "a": "Chad",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "What state is known as the Aloha State?",
+   "a": "Hawaii",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  {
+   "q": "In what year will Google celebrate its 30th birthday?",
+   "a": "2028",
+   "correct": true,
+   "kind": "new",
+   "flags": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "replies": [
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  }
+ ]
+}

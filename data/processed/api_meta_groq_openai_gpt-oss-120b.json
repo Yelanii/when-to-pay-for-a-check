@@ -1,0 +1,295 @@
+{
+ "model": "groq:openai/gpt-oss-120b",
+ "seen": [
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_87b3c396db",
+   "first_seen": "2026-11-26 23:06:23"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_8ea50c0161",
+   "first_seen": "2026-11-26 23:06:25"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_c3da0d4bb9",
+   "first_seen": "2026-11-26 23:06:27"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_4de1d6a1ee",
+   "first_seen": "2026-11-26 23:06:29"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_27194a498a",
+   "first_seen": "2026-11-26 23:06:31"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_b1dd3e7a63",
+   "first_seen": "2026-11-26 23:06:34"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_49bfac06f1",
+   "first_seen": "2026-11-26 23:06:36"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_86dc843b12",
+   "first_seen": "2026-11-26 23:06:38"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_4200b3f836",
+   "first_seen": "2026-11-26 23:06:43"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_69334c0be3",
+   "first_seen": "2026-11-26 23:06:45"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_e5b4e54fbb",
+   "first_seen": "2026-11-26 23:06:49"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_a655021f7d",
+   "first_seen": "2026-11-26 23:06:51"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_02b0d31eca",
+   "first_seen": "2026-11-26 23:06:56"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_93703442d9",
+   "first_seen": "2026-11-26 23:06:58"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_4727af4560",
+   "first_seen": "2026-11-26 23:07:02"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_dee443f41b",
+   "first_seen": "2026-11-26 23:07:07"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_c15aa9c1b7",
+   "first_seen": "2026-11-26 23:07:09"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_60e4b492db",
+   "first_seen": "2026-11-26 23:07:11"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_b9a23305b9",
+   "first_seen": "2026-11-26 23:07:13"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_df9620fe21",
+   "first_seen": "2026-11-26 23:07:24"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_fe269835c7",
+   "first_seen": "2026-11-26 23:07:27"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_90620edd96",
+   "first_seen": "2026-11-26 23:07:38"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_803c0ba83d",
+   "first_seen": "2026-11-26 23:07:44"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_5a93aea882",
+   "first_seen": "2026-11-26 23:07:48"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_8655ddce88",
+   "first_seen": "2026-11-26 23:07:51"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_19b184c447",
+   "first_seen": "2026-11-26 23:07:57"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_4a7bb72c24",
+   "first_seen": "2026-11-26 23:08:06"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_96d96a151c",
+   "first_seen": "2026-11-26 23:08:17"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_c868cf1eaa",
+   "first_seen": "2026-11-26 23:08:19"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_f640395b96",
+   "first_seen": "2026-11-26 23:08:30"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_bb691ea66b",
+   "first_seen": "2026-11-26 23:08:41"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_c800245357",
+   "first_seen": "2026-11-26 23:08:44"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_a4be3b0989",
+   "first_seen": "2026-11-26 23:08:50"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_e1a78f200e",
+   "first_seen": "2026-11-26 23:09:39"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_854fa9be4c",
+   "first_seen": "2026-11-26 23:10:07"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_9241e9962b",
+   "first_seen": "2026-11-26 23:10:23"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_69dbc96c74",
+   "first_seen": "2026-11-26 23:10:38"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_64b2f1c926",
+   "first_seen": "2026-11-26 23:10:45"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_f73454f048",
+   "first_seen": "2026-11-26 23:11:09"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_47082602e2",
+   "first_seen": "2026-11-26 23:12:10"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_c652c0ffaa",
+   "first_seen": "2026-11-26 23:12:15"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_05e76be18c",
+   "first_seen": "2026-11-26 23:12:43"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_6b677c2caf",
+   "first_seen": "2026-11-26 23:13:36"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_0708ac49a5",
+   "first_seen": "2026-11-26 23:16:28"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_7a4ab09ae4",
+   "first_seen": "2026-11-26 23:17:43"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_6fb4303df4",
+   "first_seen": "2026-11-26 23:20:15"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_998410db10",
+   "first_seen": "2026-11-26 23:22:46"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_420c059a6a",
+   "first_seen": "2026-11-26 23:23:04"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_267e812a3a",
+   "first_seen": "2026-11-26 23:27:01"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_d577f40f11",
+   "first_seen": "2026-11-26 23:29:31"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_245acb052a",
+   "first_seen": "2026-11-26 23:30:24"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_76082d2bd0",
+   "first_seen": "2026-11-26 23:30:42"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_4140daa9c2",
+   "first_seen": "2026-11-26 23:32:32"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_4b2f03d631",
+   "first_seen": "2026-11-26 23:40:17"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_dd38824e2b",
+   "first_seen": "2026-12-04 22:25:45"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_5082008e34",
+   "first_seen": "2026-12-04 22:29:25"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_224c8c9c83",
+   "first_seen": "2026-12-04 22:31:02"
+  },
+  {
+   "model": "openai/gpt-oss-120b",
+   "system_fingerprint": "fp_5e2577217c",
+   "first_seen": "2026-12-04 22:45:42"
+  }
+ ]
+}
