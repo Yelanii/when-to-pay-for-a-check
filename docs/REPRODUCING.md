@@ -7,6 +7,9 @@ Each confirmatory experiment has a plan in `preregistration/`, committed before 
 verdict) and `rows.json` (one row per run). Running an experiment again writes a new folder; the saved folders are
 not changed.
 
+[EXPERIMENTS.md](EXPERIMENTS.md) lists the 34 pre-registered experiments of the article, with the number of
+hypotheses, which were confirmed, whether each test was core or follow-up, and its saved results folder.
+
 Where a command needs an environment variable, set it first:
 
 | Shell | Example |
@@ -37,10 +40,10 @@ with its SHA-256 hash in `data/MANIFEST.json`, which is the hash of the file use
 python reproduce_paper.py
 ```
 
-For each of the 25 experiments that run on the simulator, on CostBench or on cached live-tool answers, this re-runs a
+For each of the 26 experiments that run on the simulator, on CostBench or on cached live-tool answers, this re-runs a
 random sample of the saved runs with that experiment's own settings and compares loss, wrong answers kept, failed
 tasks and checks per task with the saved values. Every line should say `IDENTICAL`, and the last line should be
-`25 of 25 experiments reproduced exactly.` (without step 0 it reports `21 of 21` and skips the four CostBench
+`26 of 26 experiments reproduced exactly.` (without step 0 it reports `22 of 22` and skips the four CostBench
 experiments). It needs no model and takes a few minutes.
 
 - `python reproduce_paper.py --n 40` checks a larger sample.
@@ -121,8 +124,8 @@ The two GSM8K agent experiments (`ereplan.realagent`) can be replayed from the s
 | Result in the paper | Command |
 |---|---|
 | Exact losses of checking against the simulator | `python -m ereplan.theory_check` |
-| Identifiability of the checker's error rates (Proposition S1) | `python tools/check_identifiability.py` |
-| Bias of the label-free estimates under shared mistakes (Proposition S2) | `python tools/sigma_bias.py` |
+| Identifiability of the checker's error rates (earlier version of the article; not in the current one) | `python tools/check_identifiability.py` |
+| Bias of the label-free estimates under shared mistakes (bound quoted in Section VII-B2) | `python tools/sigma_bias.py` |
 | Live tools: intervals from resampling the problems (follow-up, not pre-registered) | `python tools/live_resample.py problems` |
 | Live tools: cheapest policy over the loss weights (follow-up, not pre-registered) | `python tools/live_resample.py weights` |
 | gpt-oss-120b on GSM8K arithmetic steps (follow-up, not pre-registered; saved answers, no new calls) | `python tools/repeat_partial.py --model qwen2.5:1.5b --judge-model groq:openai/gpt-oss-120b --cal-n 300 --k 4 --temps 0.7` |

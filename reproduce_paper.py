@@ -46,6 +46,7 @@ SPECS = {
     "d1power":  ("Live tools, 200 seeds (7400-7599)",               "d1power_confirm_*",             "latest", "0.5",  "1"),
     "drift":    ("Gradual decline and checker drift (9600-9619)",   "drift_confirm_*",               "latest", "0.5",  "1"),
     "core2x":   ("Published methods with the cross-check (9700-9719)", "core2x_confirm_*",           "latest", "0.5",  "1"),
+    "fqapi":    ("FreshQA, gpt-oss-120b checker (9800-9819)",   "freshqa_confirm_*_api",         "latest", "0.95", "1"),
 }
 FIELDS = ("loss", "leak_rate", "wrong_rate", "fail_rate", "checks", "checks_per_task")
 # CostBench has no licence file, so its task routes are not distributed; build them first (docs/REPRODUCING.md).
@@ -76,7 +77,7 @@ def _replayer(key):
                               if x["strategy"] == r["strategy"])
     if key == "robust":
         import run_robustness as m; return lambda r: m.job((r["strategy"], r["sigma"], r["e"], r["scenario"], r["q"], r["leak_mult"], r["seed"]))
-    if key == "freshqa":
+    if key in ("freshqa", "fqapi"):
         import run_freshqa_confirm as m; return lambda r: m.job((r["strategy"], r["judge"], r["stream"], r["p_stale"], r["b_price"], r["seed"]))
     if key == "anytool":
         import run_anytool as m; return lambda r: m.job((r["strategy"], r["scenario"], r["q"], r["leak_mult"], r["seed"]))

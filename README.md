@@ -32,16 +32,18 @@ the one API-served model (gpt-oss-120b on Groq) are saved, and only collecting t
 
 - Small LLM checkers (1.5B to 8B parameters) re-flagged 68 to 92% of their own false alarms, even when sampling. This persistence makes
   check-and-retry more expensive. On live model-backed tools, retrying a flagged answer failed 21% of tasks,
-  against 5% when the flag was resolved by cross-checking on a second tool.
+  against 4.5% when every flag was resolved by cross-checking on a second tool.
 - Cross-checking worked when the second model was clearly more accurate; a follow-up pointed to accuracy rather
   than model family.
 - Whether monitoring a cheap tool beats buying a reliable one depends on how much each call reveals about a
   degradation. In a pre-registered test, the premium worth paying for the reliable tool rose as this information
   fell.
 - The rule stayed within 1.6% of the same rule given the checker's true error rates on three testbeds, including
-  under gradual degradation and a changing checker. On live tools it needed a labeled calibration to beat never
-  checking, and cross-checking every call was cheaper still.
-- Thirty-four experiments were pre-registered: 74 of 98 hypotheses were confirmed, and every outcome is reported.
+  under gradual degradation and a changing checker. On live tools, even with labeled calibration, it only matched
+  never checking, and cross-checking every call had a lower mean loss.
+- Thirty-four experiments were pre-registered, with 98 hypotheses: 46 of the 60 core hypotheses and 28 of the 38
+  follow-up hypotheses were confirmed, and every outcome is reported. [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) lists every
+  experiment with its plan, seeds, hypotheses and saved results.
 
 ## Repository layout
 
@@ -53,7 +55,7 @@ tests/              unit tests
 data/               benchmark data and cached model answers
 results/            one folder per run, with report.md and the raw rows (see results/README.md)
 preregistration/    the plan of every experiment, committed before it was run
-docs/               how to reproduce each result
+docs/               the list of experiments (EXPERIMENTS.md) and how to reproduce each result (REPRODUCING.md)
 reproduce_paper.py  replays a sample of every reported experiment and compares the numbers
 check_local.py      checks the data files, Python packages and Ollama models on this machine
 LICENSE             MIT License for the source code
@@ -101,8 +103,8 @@ python reproduce_paper.py      # replays every simulated and replayed experiment
 `reproduce_paper.py` re-runs a random sample of the saved runs of each experiment and compares every number with the
 saved value. No model is needed, because every model answer used by the experiments is cached in `data/processed/`.
 Four experiments use CostBench task routes, which are not distributed with this repository (see Data). Without them
-the script ends with `21 of 21 experiments reproduced exactly. 4 skipped`; after building them with one command
-([docs/REPRODUCING.md](docs/REPRODUCING.md), step 0) it ends with `25 of 25 experiments reproduced exactly.`
+the script ends with `22 of 22 experiments reproduced exactly. 4 skipped`; after building them with one command
+([docs/REPRODUCING.md](docs/REPRODUCING.md), step 0) it ends with `26 of 26 experiments reproduced exactly.`
 
 To re-run complete experiments, see [docs/REPRODUCING.md](docs/REPRODUCING.md).
 
@@ -154,7 +156,8 @@ doi: 10.5281/zenodo.24435387.
 ```
 
 This DOI always resolves to the latest version. The version that matches the article (34 experiments, 98 hypotheses)
-is release v1.2.0. An earlier version of the article (31 experiments, 92 hypotheses) matches release v1.1.0, archived
+is release v1.3.0; release v1.2.0 has the same experiments and results, without the experiment list and the replay of
+the gpt-oss-120b FreshQA test. An earlier version of the article (31 experiments, 92 hypotheses) matches release v1.1.0, archived
 as doi: 10.5281/zenodo.24565314 (commit 79400ee).
 
 ## Contact
