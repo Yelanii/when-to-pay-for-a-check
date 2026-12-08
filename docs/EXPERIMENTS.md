@@ -1,7 +1,7 @@
 # The 34 pre-registered experiments of the article
 
 This file maps every pre-registered experiment reported in the article to its plan, seeds, hypotheses and saved
-results. It matches the article version with **34 experiments, 98 hypotheses (74 confirmed)** and release **v1.3.0**.
+results. It matches the article version with **34 experiments, 98 hypotheses (74 confirmed)** and release **v1.3.2**.
 
 - **Core** (60 hypotheses, 46 confirmed): the hypotheses were fixed before any result on the same question had been seen.
 - **Follow-up** (38 hypotheses, 28 confirmed): the test was designed after related results had been seen. Each was
