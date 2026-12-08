@@ -152,10 +152,10 @@ To cite this code and data (archived on Zenodo, release v1.3.2, which matches th
 
 ```
 Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments," Zenodo, release v1.3.2, 2026,
-doi: 10.5281/zenodo.24435387 (all versions; the Zenodo record lists the DOI of each release).
+doi: 10.5281/zenodo.24972634.
 ```
 
-**Release v1.3.2 is the version that matches the article: 34 pre-registered experiments and 98 hypotheses, listed in
+**Release v1.3.2 (doi: 10.5281/zenodo.24972634) is the version that matches the article: 34 pre-registered experiments and 98 hypotheses, listed in
 [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md).** Earlier releases (v1.0.0 to v1.3.1) are superseded and should not be
 used to check the article. The DOI 10.5281/zenodo.24435387 refers to all versions and resolves to the latest one.
 
