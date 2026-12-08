@@ -1,0 +1,1 @@
+Run by experiments/run_freshqa_api.py confirm with EREPLAN_NETPV=1; judge groq:openai/gpt-oss-120b@plain; seeds 9800-9819. Hypotheses: PREREGISTRATION_freshqa_api.md (H-A1..H-A4 = H-F1..H-F4 of the report).

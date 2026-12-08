@@ -1,0 +1,21 @@
+{
+ "planner": "qwen2.5:1.5b",
+ "judge_model": "groq:openai/gpt-oss-120b",
+ "k": 4,
+ "n_expressions_planned": 276,
+ "note": "partial run: statistics over the steps with all K answers saved; no new model calls",
+ "by_temperature": {
+  "0.7": {
+   "n_steps_complete": 272,
+   "false_alarm_rate": 0.0,
+   "reflag_given_flag": null,
+   "flag_given_no_flag": 0.0,
+   "share_flagged_every_time": 0.0,
+   "share_flagged_at_least_once": 0.0,
+   "pairs_after_flag": 0,
+   "reflags": 0,
+   "pairs_after_no_flag": 816,
+   "flags_after_no_flag": 0
+  }
+ }
+}

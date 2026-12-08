@@ -77,6 +77,8 @@ The sections below re-run whole experiments from the start.
 | Live tools, 200 seeds | `d1power` | 7400-7599 | `python experiments/run_d1power.py confirm` | `d1power_confirm_20261121-175005` |
 | Gradual decline, changing checker | `drift` | 9600-9619 | `python experiments/run_drift.py confirm` | `drift_confirm_20261121-195725` |
 | Published methods given the cross-check | `core2x` | 9700-9719 | `python experiments/run_core2x.py confirm` | `core2x_confirm_20261126-144830` |
+| False alarms on a changed correct answer | `persist_changed` | GSM8K problems 1-500 (saved verdicts) | `python tools/persist_changed.py` | `persist_changed_20261204-221916.json` |
+| FreshQA with the gpt-oss-120b checker | `freshqa_api` | 9800-9819 | `python experiments/run_freshqa_api.py confirm` | `freshqa_confirm_20261207-230450_api` |
 
 Pre-registration `x` is the file `preregistration/PREREGISTRATION_x.md`, and every saved results folder is in
 `results/`.
@@ -104,6 +106,12 @@ it is produced, so a second run reads the saved answers instead of calling the m
 | A1 and A2 on new problems (Study M2) | `assumptions_ext` | GSM8K problems 201-500 | `python experiments/measure_assumptions_ext.py confirm` | `assumptions_ext_confirm_20261119-234258` |
 | Model family or accuracy (Study F) | `family` | GSM8K problems 201-500 | `python experiments/measure_family.py confirm` | `family_confirm_20261121-223532` |
 | Do larger checkers repeat their false alarms? | `persist_larger` | 276 correct steps, 8 asks each at temperature 0.7 | `python -m ereplan.realagent repeat --model qwen2.5:1.5b --judge-model <checker> --cal-n 300 --k 8 --temps 0.7`, for `llama3.1:8b` and `phi4-mini` (and `qwen2.5:3b`, `qwen2.5:1.5b` for comparison) | `repeat_<checker>_<run id>.json` |
+| Does gpt-oss-120b repeat its false alarms on FreshQA? | `persist_freshqa_api` | 659 FreshQA answers, 4 asks each at temperature 0.7 | with `GROQ_API_KEY` set: `python tools/freshqa_repeat.py --model groq:openai/gpt-oss-120b --k 4 --temp 0.7` (saved replies are reused) | `freshqa_repeat_groq_openai_gpt-oss-120b_20261207-223302.json` |
+
+The gpt-oss-120b answers come from the Groq API, not Ollama, and are saved in
+`data/processed/llm_cache_groq_openai_gpt-oss-120b.json`; the FreshQA rule test above reads its verdicts from
+`data/processed/freshqa_judge_groq_openai_gpt-oss-120b_plain.json`, built from them by
+`python experiments/run_freshqa_api.py build`.
 
 The two GSM8K agent experiments (`ereplan.realagent`) can be replayed from the saved answers without Ollama by setting
 `EREPLAN_REPLAY=1`.
@@ -117,6 +125,7 @@ The two GSM8K agent experiments (`ereplan.realagent`) can be replayed from the s
 | Bias of the label-free estimates under shared mistakes (Proposition S2) | `python tools/sigma_bias.py` |
 | Live tools: intervals from resampling the problems (follow-up, not pre-registered) | `python tools/live_resample.py problems` |
 | Live tools: cheapest policy over the loss weights (follow-up, not pre-registered) | `python tools/live_resample.py weights` |
+| gpt-oss-120b on GSM8K arithmetic steps (follow-up, not pre-registered; saved answers, no new calls) | `python tools/repeat_partial.py --model qwen2.5:1.5b --judge-model groq:openai/gpt-oss-120b --cal-n 300 --k 4 --temps 0.7` |
 
 ## 5. Development seeds
 

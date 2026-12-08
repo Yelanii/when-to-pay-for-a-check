@@ -25,7 +25,8 @@ This repository contains:
 - the plan of every experiment, written before it was run, the raw results of every run, and a script that
   replays them.
 
-Everything runs on a CPU. No GPU, no API key and no model training are needed.
+Everything runs on a CPU. No GPU and no model training are needed. No API key is needed either: the answers of
+the one API-served model (gpt-oss-120b on Groq) are saved, and only collecting them again needs a Groq API key.
 
 ## Main findings
 
@@ -40,7 +41,7 @@ Everything runs on a CPU. No GPU, no API key and no model training are needed.
 - The rule stayed within 1.6% of the same rule given the checker's true error rates on three testbeds, including
   under gradual degradation and a changing checker. On live tools it needed a labeled calibration to beat never
   checking, and cross-checking every call was cheaper still.
-- Thirty-one experiments were pre-registered: 72 of 92 hypotheses were confirmed, and every outcome is reported.
+- Thirty-four experiments were pre-registered: 74 of 98 hypotheses were confirmed, and every outcome is reported.
 
 ## Repository layout
 
@@ -152,8 +153,9 @@ Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments
 doi: 10.5281/zenodo.24435387.
 ```
 
-This DOI always resolves to the latest version. The version that matches the article (31 experiments, 92 hypotheses)
-is release v1.1.0, archived as doi: 10.5281/zenodo.24565314 (commit 79400ee).
+This DOI always resolves to the latest version. The version that matches the article (34 experiments, 98 hypotheses)
+is release v1.2.0. An earlier version of the article (31 experiments, 92 hypotheses) matches release v1.1.0, archived
+as doi: 10.5281/zenodo.24565314 (commit 79400ee).
 
 ## Contact
 
