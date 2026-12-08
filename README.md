@@ -156,7 +156,7 @@ doi: 10.5281/zenodo.24435387.
 ```
 
 This DOI always resolves to the latest version. The version that matches the article (34 experiments, 98 hypotheses)
-is release v1.3.0; release v1.2.0 has the same experiments and results, without the experiment list and the replay of
+is release v1.3.0, archived as doi: 10.5281/zenodo.24970833; release v1.2.0 has the same experiments and results, without the experiment list and the replay of
 the gpt-oss-120b FreshQA test. An earlier version of the article (31 experiments, 92 hypotheses) matches release v1.1.0, archived
 as doi: 10.5281/zenodo.24565314 (commit 79400ee).
 
