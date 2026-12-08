@@ -148,17 +148,17 @@ Y. Hanwella, A. Aponso, M. Edirisooriya, C. Gunasena and L. Chandradeva, "When t
 Checking and Switching for LLM Tool-Use Agents Under Silent Tool Degradation," manuscript, 2026.
 ```
 
-To cite this code and data (archived on Zenodo):
+To cite this code and data (archived on Zenodo, release v1.3.0, which matches the article):
 
 ```
-Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments," Zenodo, 2026,
-doi: 10.5281/zenodo.24435387.
+Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments," Zenodo, release v1.3.0, 2026,
+doi: 10.5281/zenodo.24970833.
 ```
 
-This DOI always resolves to the latest version. The version that matches the article (34 experiments, 98 hypotheses)
-is release v1.3.0, archived as doi: 10.5281/zenodo.24970833; release v1.2.0 has the same experiments and results, without the experiment list and the replay of
-the gpt-oss-120b FreshQA test. An earlier version of the article (31 experiments, 92 hypotheses) matches release v1.1.0, archived
-as doi: 10.5281/zenodo.24565314 (commit 79400ee).
+**Release v1.3.0 (doi: 10.5281/zenodo.24970833) is the version that matches the article: 34 pre-registered
+experiments and 98 hypotheses, listed in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md).** Earlier releases (v1.0.0 to
+v1.2.0) are superseded and should not be used to check the article. The DOI 10.5281/zenodo.24435387 refers to all
+versions and resolves to the latest one.
 
 ## Contact
 
