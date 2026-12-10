@@ -34,6 +34,7 @@ def run(strategy_name: str, params: dict, s: Setting, scenario: str, seed: int,
     S, T = s.steps_per_task, env.T
 
     spend = 0.0
+    check_spend = 0.0                                      # paid checks, re-checks and audits (cost breakdown only)
     successes = leaks = unrecovered = checks = switches = false_switches = crossing_checks = false_alarms = 0
     fa_failed = rechecks = paid_switches = 0               # part E
     crosschecks = fa_resolved = 0                          # rule v5
@@ -84,6 +85,7 @@ def run(strategy_name: str, params: dict, s: Setting, scenario: str, seed: int,
             step_fa = False
             for attempt in range(s.r_max + 1):
                 spend += s.eff_price(cur) + (s.check_price if checked else 0.0)
+                check_spend += s.check_price if checked else 0.0
                 checks += int(checked)
                 outcome = env.call(cur, t, attempt, checked)
                 truly_correct = outcome == "false_alarm"
@@ -97,6 +99,7 @@ def run(strategy_name: str, params: dict, s: Setting, scenario: str, seed: int,
                     # the label-free cross-check machinery). Costed like a check at audit_price.
                     ap = s.audit_price if s.audit_price >= 0 else s.mean_price
                     spend += ap
+                    check_spend += ap
                     audits += 1
                     strat.observe_audit(checked, outcome, truly_correct)
                 if ssv and checked and outcome != "loud":
@@ -140,6 +143,7 @@ def run(strategy_name: str, params: dict, s: Setting, scenario: str, seed: int,
                         if not strat.wants_recheck(cur, votes):
                             break
                         spend += s.check_price
+                        check_spend += s.check_price
                         checks += 1
                         rechecks += 1
                         prev = env.recheck(cur, t, attempt, j, prev, truly_correct)
@@ -179,6 +183,7 @@ def run(strategy_name: str, params: dict, s: Setting, scenario: str, seed: int,
                         # is told only whether it confirmed or disputed the two-source verdict, never the truth.
                         tp = s.third_check_price if s.third_check_price >= 0 else s.check_price
                         spend += tp
+                        check_spend += tp
                         third_checks += 1
                         shared_event = agree and not truly_correct
                         third_says_correct = env.third_source(t, attempt, truly_correct, shared_event)
@@ -246,6 +251,8 @@ def run(strategy_name: str, params: dict, s: Setting, scenario: str, seed: int,
         switch_spend_per_task=s.switch_cost * paid_switches / n,
         tool_check_spend_per_task=(spend - s.switch_cost * paid_switches) / n,
         leak_cost_per_task=s.leak_loss * leaks / n, fail_cost_per_task=s.task_cost * unrecovered / n,
+        check_spend_per_task=check_spend / n,                    # cost breakdown (revision, 9 Dec 2026)
+        calls_on_tool=[int((tool_at == k).sum()) for k in range(len(s.tools))], calls_total=int(T),
         crosschecks_per_task=crosschecks / n, fa_resolved_per_task=fa_resolved / n,   # rule v5
         third_checks_per_task=third_checks / n, audits_per_task=audits / n,            # rule v5.1
         fallback_share=fallback_calls / checks if checks else math.nan,

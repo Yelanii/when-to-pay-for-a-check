@@ -1,0 +1,69 @@
+"""Writes docs/REVISION_ANALYSES.md from the saved outputs of the analyses added in revision (December 2026):
+results/persistence_clusters.json (tools/persistence_clusters.py), results/crosscheck_tables.json
+(tools/crosscheck_tables.py), the live-tool reports and the agent_live constants. No model is called.
+Run:  python tools/revision_report.py
+"""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from ereplan import agent_live as d
+
+L = ["# Analyses added in revision (December 2026)", "",
+     "None of these analyses was pre-registered; each uses only saved model outputs or re-runs saved simulator "
+     "seeds, and each is produced by the script named in its heading. See also `docs/OBSERVATION_MODEL.md`, "
+     "`docs/MONITORING_DECOMPOSITION.md` and `docs/PREREG_TIMELINE.md`.", "",
+     "## 1. Repeated false alarms per answer (`tools/persistence_clusters.py`)", "",
+     "Correct answers only, temperature 0.7, every ask a fresh model call on an identical input. Intervals: 95%, "
+     "from 2,000 resamples of answers (not asks). Lags: flag rate k asks after a flag. Run of 3: share of correct "
+     "answers flagged on the first three asks, which is what fails a step under check-and-retry with R = 2.", "",
+     "| Checker | answers x asks | f [95%] | re-flag r [95%] | flag after no flag | lag 1..k | run of 3 observed [95%] | f^3 | f r^2 | beta-binomial | implied pi |",
+     "|---|---|---|---|---|---|---|---|---|---|---|"]
+for o in json.load(open("results/persistence_clusters.json")):
+    c = lambda v, ci: f"{v:.3f} [{ci[0]:.3f}, {ci[1]:.3f}]"
+    L.append(f"| {o['checker']} | {o['items']} x {o['asks']} | {c(o['f'], o['f_ci'])} | {c(o['r'], o['r_ci'])} | "
+             f"{c(o['flag_after_no_flag'], o['g_ci'])} | {' / '.join(f'{x:.2f}' for x in o['reflag_by_lag'])} | "
+             f"{c(o['run_of_3_observed'], o['run_of_3_ci'])} | {o['run_of_3_independent']:.4f} | {o['run_of_3_markov']:.4f} | "
+             f"{o['run_of_3_betabinomial']:.4f} | {o['implied_pi']:.3f} |")
+L += ["", "Reading: the re-flag rate does not fall with the lag (a memory of the last verdict would make it fall), "
+      "and a model in which each answer has its own flag rate (beta-binomial) predicts the run of three to within "
+      "0.01. Persistence here is a checker erring again on the same answer, not serial memory. The implied pi = "
+      "(r - f)/(1 - f) uses the f measured in the same run (matched temperature).", "",
+      "Changed correct answer (`results/persist_changed_20261204-221916.json`): 27 false alarms by Llama 3.1 8B "
+      "(temperature 0); 20 of them were on problems with at least one other correct solution, giving 31 ordered "
+      "pairs; 0 of 31 re-flagged (Wilson upper bound 0.11). One checker, one sample.", "",
+      "## 2. What happens after a flag on real tool pairs (`tools/crosscheck_tables.py`)", "",
+      "Flagged answers of tool X (not loud) and the alternative Y's answer to the same problem. Correct share: the "
+      "share of these steps that end with a correct answer under each way of handling the flag. At temperature 0 "
+      "a retry returns the same answer, which is flagged again, so the step fails; cross-check and 'always take Y' "
+      "give the same final answer on every step (agreeing answers are equal). Intervals: 95%, resampling problems.", "",
+      "| Study | Pair X -> Y | flagged | Y loud | agree, both right | agree, both wrong | disagree, only X right | disagree, only Y right | disagree, both wrong | net gain per disagreement [95%] | correct: keep / retry / cross |",
+      "|---|---|---|---|---|---|---|---|---|---|---|"]
+for o in json.load(open("results/crosscheck_tables.json")):
+    k = o["categories"]; g = o["net_benefit_on_disagreement"]; cs = o["correct_share"]
+    L.append(f"| {o['study']} | {o['pair']} | {o['flagged']} | {k.get('Y loud', 0)} | {k.get('agree, both right', 0)} | "
+             f"{k.get('agree, both wrong', 0)} | {k.get('disagree, only X right', 0)} | {k.get('disagree, only Y right', 0)} | "
+             f"{k.get('disagree, both wrong', 0)} | {g[0]:.2f} [{g[1]:.2f}, {g[2]:.2f}] | {cs['keep']:.3f} / {cs['retry']:.3f} / {cs['cross']:.3f} |")
+L += ["", "The pre-registered A2 criterion (alternative right in more than half of flagged disagreements) was met for "
+      "both cross-family pairs in both studies and not for the same-family pair (52/90 pooled), although there too the "
+      "alternative alone was right far more often than the flagged answer alone (52 against 3).", "",
+      "## 3. No leakage from Study M2 into the live-tool test", "",
+      f"The live-tool priors and told rates are constants in `ereplan/agent_live.py`: advertised accuracies {d.ADV}, "
+      f"told q = 68/151 = {d.TOLD_Q:.3f} and f = 11/239 = {d.TOLD_F:.3f}, rho = {d.RHO}. These are the Study M "
+      "(problems 1-200) numbers of `results/assumptions_confirm_20261118-131727/report.md` (q: 36/89 + 32/62; "
+      "f: 4/107 + 7/132). No Study M2 number enters the live test, which runs on problems 201-500. The test's "
+      "loss weights were chosen from Study M accuracies, and its first pre-registration was committed after the "
+      "Study M2 report had been seen; the article discloses this.", "",
+      "## 4. Live tools: seed-level and problem-level intervals", "",
+      "Seed level: `results/d1power_confirm_20261121-175005/report.md` (200 seeds, pre-registered). Problem level: "
+      "`results/live_problems_20261126-144831/report.md` (100 replicates of 300 problems drawn with replacement, "
+      "10 seeds each; not pre-registered). The article's Table of the four comparisons copies both.", "",
+      "## 5. Cheapest policy by loss weight on the live tools", "",
+      "`results/live_weights_20261125-230704/report.md` lists, for 24 settings (L = 50, 100, 200, 400; F = 1, 2, 4 "
+      "service prices; B priced 45 or 62), the cheapest and second-cheapest policy and every policy's loss. "
+      "Summary: never checking or CUSUM where L <= 100; cross-checking every call (B at 62) or buying B (B at 45) "
+      "where L = 200; buying B where L = 400. The rule was cheapest in none.", "",
+      "## 6. The gpt-oss-120b arithmetic run", "",
+      "`results/repeat_partial_groq_openai_gpt-oss-120b_20261208-142138.json` summarizes a run of gpt-oss-120b on "
+      "the 276 arithmetic steps that the free daily limit stopped after 272 steps (1,088 asks, no false alarm). "
+      "It was not pre-registered and is not counted among the 34 experiments.", ""]
+open("docs/REVISION_ANALYSES.md", "w", encoding="utf-8").write("\n".join(L))
+print("\n".join(L[:30]))

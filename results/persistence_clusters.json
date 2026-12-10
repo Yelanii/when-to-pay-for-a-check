@@ -1,0 +1,243 @@
+[
+ {
+  "checker": "qwen2.5:1.5b (GSM8K steps)",
+  "items": 276,
+  "asks": 8,
+  "items_flagged_once": 50,
+  "items_flagged_every_ask": 27,
+  "f": 0.1381,
+  "f_ci": [
+   0.1024,
+   0.1762
+  ],
+  "r": 0.8797,
+  "r_ci": [
+   0.8158,
+   0.9312
+  ],
+  "flag_after_no_flag": 0.0186,
+  "g_ci": [
+   0.0111,
+   0.0281
+  ],
+  "difference": 0.8611,
+  "difference_ci": [
+   0.7932,
+   0.9182
+  ],
+  "reflag_by_lag": [
+   0.8797,
+   0.8767,
+   0.9032,
+   0.8684,
+   0.9204,
+   0.8571,
+   0.775
+  ],
+  "run_of_3_observed": 0.1087,
+  "run_of_3_ci": [
+   0.0761,
+   0.1449
+  ],
+  "run_of_3_independent": 0.0026,
+  "run_of_3_markov": 0.1069,
+  "run_of_3_betabinomial": 0.1133,
+  "betabinomial_alpha_beta": [
+   0.0219,
+   0.1375
+  ],
+  "implied_pi": 0.8604
+ },
+ {
+  "checker": "qwen2.5:3b (GSM8K steps)",
+  "items": 276,
+  "asks": 8,
+  "items_flagged_once": 32,
+  "items_flagged_every_ask": 17,
+  "f": 0.0829,
+  "f_ci": [
+   0.0548,
+   0.1146
+  ],
+  "r": 0.8405,
+  "r_ci": [
+   0.7358,
+   0.918
+  ],
+  "flag_after_no_flag": 0.0102,
+  "g_ci": [
+   0.0045,
+   0.017
+  ],
+  "difference": 0.8303,
+  "difference_ci": [
+   0.7207,
+   0.9126
+  ],
+  "reflag_by_lag": [
+   0.8405,
+   0.8451,
+   0.8475,
+   0.8125,
+   0.8493,
+   0.78,
+   0.6786
+  ],
+  "run_of_3_observed": 0.0725,
+  "run_of_3_ci": [
+   0.0435,
+   0.1051
+  ],
+  "run_of_3_independent": 0.0006,
+  "run_of_3_markov": 0.0585,
+  "run_of_3_betabinomial": 0.0703,
+  "betabinomial_alpha_beta": [
+   0.0138,
+   0.146
+  ],
+  "implied_pi": 0.8261
+ },
+ {
+  "checker": "llama3.1:8b (GSM8K steps)",
+  "items": 276,
+  "asks": 8,
+  "items_flagged_once": 42,
+  "items_flagged_every_ask": 16,
+  "f": 0.0978,
+  "f_ci": [
+   0.0697,
+   0.1286
+  ],
+  "r": 0.6821,
+  "r_ci": [
+   0.5355,
+   0.7977
+  ],
+  "flag_after_no_flag": 0.0259,
+  "g_ci": [
+   0.0157,
+   0.0367
+  ],
+  "difference": 0.6561,
+  "difference_ci": [
+   0.5061,
+   0.7796
+  ],
+  "reflag_by_lag": [
+   0.6821,
+   0.7471,
+   0.8188,
+   0.641,
+   0.9625,
+   0.6441,
+   0.4474
+  ],
+  "run_of_3_observed": 0.0616,
+  "run_of_3_ci": [
+   0.0362,
+   0.0906
+  ],
+  "run_of_3_independent": 0.0009,
+  "run_of_3_markov": 0.0455,
+  "run_of_3_betabinomial": 0.0714,
+  "betabinomial_alpha_beta": [
+   0.027,
+   0.2451
+  ],
+  "implied_pi": 0.6476
+ },
+ {
+  "checker": "phi4-mini (GSM8K steps)",
+  "items": 276,
+  "asks": 8,
+  "items_flagged_once": 40,
+  "items_flagged_every_ask": 21,
+  "f": 0.1064,
+  "f_ci": [
+   0.0743,
+   0.1418
+  ],
+  "r": 0.8406,
+  "r_ci": [
+   0.743,
+   0.9133
+  ],
+  "flag_after_no_flag": 0.0151,
+  "g_ci": [
+   0.0074,
+   0.024
+  ],
+  "difference": 0.8255,
+  "difference_ci": [
+   0.7218,
+   0.9046
+  ],
+  "reflag_by_lag": [
+   0.8406,
+   0.8652,
+   0.8784,
+   0.825,
+   0.9341,
+   0.8254,
+   0.6857
+  ],
+  "run_of_3_observed": 0.087,
+  "run_of_3_ci": [
+   0.0543,
+   0.1232
+  ],
+  "run_of_3_independent": 0.0012,
+  "run_of_3_markov": 0.0752,
+  "run_of_3_betabinomial": 0.0882,
+  "betabinomial_alpha_beta": [
+   0.0177,
+   0.1458
+  ],
+  "implied_pi": 0.8216
+ },
+ {
+  "checker": "gpt-oss-120b (FreshQA answers)",
+  "items": 576,
+  "asks": 4,
+  "items_flagged_once": 300,
+  "items_flagged_every_ask": 198,
+  "f": 0.4332,
+  "f_ci": [
+   0.3954,
+   0.4696
+  ],
+  "r": 0.8865,
+  "r_ci": [
+   0.8608,
+   0.91
+  ],
+  "flag_after_no_flag": 0.0827,
+  "g_ci": [
+   0.0639,
+   0.101
+  ],
+  "difference": 0.8038,
+  "difference_ci": [
+   0.7668,
+   0.8419
+  ],
+  "reflag_by_lag": [
+   0.8865,
+   0.8693,
+   0.8775
+  ],
+  "run_of_3_observed": 0.3594,
+  "run_of_3_ci": [
+   0.3212,
+   0.3976
+  ],
+  "run_of_3_independent": 0.0813,
+  "run_of_3_markov": 0.3404,
+  "run_of_3_betabinomial": 0.3594,
+  "betabinomial_alpha_beta": [
+   0.1068,
+   0.1405
+  ],
+  "implied_pi": 0.7998
+ }
+]

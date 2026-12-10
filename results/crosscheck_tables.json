@@ -1,0 +1,267 @@
+[
+ {
+  "study": "M (1-200)",
+  "pair": "qwen1.5b -> phi4",
+  "flagged": 40,
+  "categories": {
+   "disagree, only X right": 1,
+   "disagree, only Y right": 28,
+   "disagree, both wrong": 6,
+   "agree, both right": 3,
+   "Y loud": 2
+  },
+  "disagreements": 35,
+  "net_benefit_on_disagreement": [
+   0.771,
+   0.6,
+   0.914
+  ],
+  "correct_share": {
+   "keep": 0.1,
+   "retry": 0.0,
+   "takeY": 0.775,
+   "cross": 0.775
+  },
+  "cross_minus_keep": [
+   0.675,
+   0.525,
+   0.825
+  ]
+ },
+ {
+  "study": "M (1-200)",
+  "pair": "qwen3b -> phi4",
+  "flagged": 39,
+  "categories": {
+   "disagree, both wrong": 3,
+   "disagree, only Y right": 25,
+   "Y loud": 3,
+   "agree, both wrong": 1,
+   "agree, both right": 6,
+   "disagree, only X right": 1
+  },
+  "disagreements": 29,
+  "net_benefit_on_disagreement": [
+   0.828,
+   0.655,
+   0.966
+  ],
+  "correct_share": {
+   "keep": 0.179,
+   "retry": 0.0,
+   "takeY": 0.795,
+   "cross": 0.795
+  },
+  "cross_minus_keep": [
+   0.615,
+   0.436,
+   0.769
+  ]
+ },
+ {
+  "study": "M (1-200)",
+  "pair": "qwen1.5b -> qwen3b",
+  "flagged": 40,
+  "categories": {
+   "disagree, only X right": 1,
+   "agree, both wrong": 2,
+   "disagree, both wrong": 16,
+   "disagree, only Y right": 18,
+   "agree, both right": 3
+  },
+  "disagreements": 35,
+  "net_benefit_on_disagreement": [
+   0.486,
+   0.286,
+   0.657
+  ],
+  "correct_share": {
+   "keep": 0.1,
+   "retry": 0.0,
+   "takeY": 0.525,
+   "cross": 0.525
+  },
+  "cross_minus_keep": [
+   0.425,
+   0.25,
+   0.6
+  ]
+ },
+ {
+  "study": "M2 (201-500)",
+  "pair": "qwen1.5b -> phi4",
+  "flagged": 64,
+  "categories": {
+   "disagree, only Y right": 43,
+   "disagree, both wrong": 8,
+   "Y loud": 4,
+   "agree, both right": 8,
+   "disagree, only X right": 1
+  },
+  "disagreements": 52,
+  "net_benefit_on_disagreement": [
+   0.808,
+   0.692,
+   0.923
+  ],
+  "correct_share": {
+   "keep": 0.141,
+   "retry": 0.0,
+   "takeY": 0.797,
+   "cross": 0.797
+  },
+  "cross_minus_keep": [
+   0.656,
+   0.531,
+   0.766
+  ]
+ },
+ {
+  "study": "M2 (201-500)",
+  "pair": "qwen3b -> phi4",
+  "flagged": 62,
+  "categories": {
+   "Y loud": 5,
+   "disagree, only Y right": 41,
+   "disagree, both wrong": 9,
+   "agree, both wrong": 1,
+   "agree, both right": 6
+  },
+  "disagreements": 50,
+  "net_benefit_on_disagreement": [
+   0.82,
+   0.7,
+   0.92
+  ],
+  "correct_share": {
+   "keep": 0.097,
+   "retry": 0.0,
+   "takeY": 0.758,
+   "cross": 0.758
+  },
+  "cross_minus_keep": [
+   0.661,
+   0.548,
+   0.774
+  ]
+ },
+ {
+  "study": "M2 (201-500)",
+  "pair": "qwen1.5b -> qwen3b",
+  "flagged": 64,
+  "categories": {
+   "disagree, both wrong": 19,
+   "disagree, only Y right": 34,
+   "agree, both right": 6,
+   "Y loud": 2,
+   "agree, both wrong": 1,
+   "disagree, only X right": 2
+  },
+  "disagreements": 55,
+  "net_benefit_on_disagreement": [
+   0.582,
+   0.418,
+   0.727
+  ],
+  "correct_share": {
+   "keep": 0.141,
+   "retry": 0.0,
+   "takeY": 0.641,
+   "cross": 0.641
+  },
+  "cross_minus_keep": [
+   0.5,
+   0.359,
+   0.641
+  ]
+ },
+ {
+  "study": "pooled",
+  "pair": "qwen1.5b -> phi4",
+  "flagged": 104,
+  "categories": {
+   "disagree, only X right": 2,
+   "disagree, only Y right": 71,
+   "disagree, both wrong": 14,
+   "agree, both right": 11,
+   "Y loud": 6
+  },
+  "disagreements": 87,
+  "net_benefit_on_disagreement": [
+   0.793,
+   0.69,
+   0.885
+  ],
+  "correct_share": {
+   "keep": 0.125,
+   "retry": 0.0,
+   "takeY": 0.788,
+   "cross": 0.788
+  },
+  "cross_minus_keep": [
+   0.663,
+   0.567,
+   0.75
+  ]
+ },
+ {
+  "study": "pooled",
+  "pair": "qwen3b -> phi4",
+  "flagged": 101,
+  "categories": {
+   "disagree, both wrong": 12,
+   "disagree, only Y right": 66,
+   "Y loud": 8,
+   "agree, both wrong": 2,
+   "agree, both right": 12,
+   "disagree, only X right": 1
+  },
+  "disagreements": 79,
+  "net_benefit_on_disagreement": [
+   0.823,
+   0.722,
+   0.911
+  ],
+  "correct_share": {
+   "keep": 0.129,
+   "retry": 0.0,
+   "takeY": 0.772,
+   "cross": 0.772
+  },
+  "cross_minus_keep": [
+   0.644,
+   0.544,
+   0.733
+  ]
+ },
+ {
+  "study": "pooled",
+  "pair": "qwen1.5b -> qwen3b",
+  "flagged": 104,
+  "categories": {
+   "disagree, only X right": 3,
+   "agree, both wrong": 3,
+   "disagree, both wrong": 35,
+   "disagree, only Y right": 52,
+   "agree, both right": 9,
+   "Y loud": 2
+  },
+  "disagreements": 90,
+  "net_benefit_on_disagreement": [
+   0.544,
+   0.422,
+   0.656
+  ],
+  "correct_share": {
+   "keep": 0.125,
+   "retry": 0.0,
+   "takeY": 0.596,
+   "cross": 0.596
+  },
+  "cross_minus_keep": [
+   0.471,
+   0.365,
+   0.577
+  ]
+ }
+]

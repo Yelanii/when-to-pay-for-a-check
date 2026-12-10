@@ -55,7 +55,9 @@ tests/              unit tests
 data/               benchmark data and cached model answers
 results/            one folder per run, with report.md and the raw rows (see results/README.md)
 preregistration/    the plan of every experiment, committed before it was run
-docs/               the list of experiments (EXPERIMENTS.md) and how to reproduce each result (REPRODUCING.md)
+docs/               the list of experiments (EXPERIMENTS.md), when each was pre-registered (PREREG_TIMELINE.md), how to
+                    reproduce each result (REPRODUCING.md), and the revision notes (OBSERVATION_MODEL.md,
+                    MONITORING_DECOMPOSITION.md, REVISION_ANALYSES.md)
 reproduce_paper.py  replays a sample of every reported experiment and compares the numbers
 check_local.py      checks the data files, Python packages and Ollama models on this machine
 LICENSE             MIT License for the source code
@@ -148,16 +150,17 @@ Y. Hanwella, A. Aponso, M. Edirisooriya, C. Gunasena and L. Chandradeva, "When t
 Checking and Switching for LLM Tool-Use Agents Under Silent Tool Degradation," manuscript, 2026.
 ```
 
-To cite this code and data (archived on Zenodo, release v1.3.2, which matches the article):
+To cite this code and data (archived on Zenodo, release v1.4.0, which matches the revised article):
 
 ```
-Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments," Zenodo, release v1.3.2, 2026,
-doi: 10.5281/zenodo.24972634.
+Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments," Zenodo, release v1.4.0, 2026,
+doi: 10.5281/zenodo.24435387 (all versions; the Zenodo record lists the DOI of each release).
 ```
 
-**Release v1.3.2 (doi: 10.5281/zenodo.24972634) is the version that matches the article: 34 pre-registered experiments and 98 hypotheses, listed in
-[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md).** Earlier releases (v1.0.0 to v1.3.1) are superseded and should not be
-used to check the article. The DOI 10.5281/zenodo.24435387 refers to all versions and resolves to the latest one.
+**Release v1.4.0 is the version that matches the revised article (December 2026): 34 pre-registered experiments and
+98 hypotheses, listed in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md), with the analyses added in revision.** Earlier
+releases (v1.0.0 to v1.3.2) are superseded and should not be used to check the article. The DOI
+10.5281/zenodo.24435387 refers to all versions and resolves to the latest one.
 
 ## Contact
 
