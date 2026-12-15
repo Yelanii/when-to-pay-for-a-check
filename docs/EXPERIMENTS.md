@@ -54,6 +54,11 @@ are in `results/`; commands are in [REPRODUCING.md](REPRODUCING.md).
 
 **Total:** 35 experiments; 104 hypotheses, 76 confirmed (core 60/46, follow-up 44/30; two not estimable, counted as not confirmed); plus 9 assumption checks (9 met).
 
+As pre-registered, each experiment is its own family, with Holm's correction inside it. A check that was not
+pre-registered (`python tools/global_holm.py`) applies one Holm correction across all experiments to the 76
+hypotheses decided by a p-value: 52 of their 55 confirmations stand (two ablation hypotheses of experiment 15 and
+H-F4 of experiment 23 fall). The other 21 confirmations rest on unadjusted 95% confidence intervals.
+
 Analyses reported in the article that were not pre-registered (problem-level resampling and the loss-weight grid on
 the live tools, and gpt-oss-120b on GSM8K arithmetic steps, which raised no false alarm) are listed in section 4 of
 [REPRODUCING.md](REPRODUCING.md) and are not counted above.
