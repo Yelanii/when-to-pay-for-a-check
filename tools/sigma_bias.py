@@ -1,7 +1,7 @@
 """Bias of the label-free (q, f) estimates when shared mistakes occur (sigma > 0) but sigma = 0 is assumed.
 
-Reproduces the bias values after Proposition 6 of the paper and the
-information argument about q in the paper.
+Reproduces the bias bound quoted in Section VIII-A of the paper (shared mistakes shift the learned f by at most
+0.003 on the simulator and 0.01 to 0.03 on the real tool pairs) and the information argument about q.
 It finds the exact limit of the misspecified estimate: the (q, f) that minimises the Kullback-Leibler divergence
 from the true distribution of the five events on a checked call to the sigma = 0 model.
 

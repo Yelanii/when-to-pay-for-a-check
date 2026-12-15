@@ -62,7 +62,7 @@ Prediction 7 of the article now says "q differs from f" rather than "q > f".
 ## Numerical checks
 
 ```
-Table 5, simulator rows (drop 0.95 -> 0.60)
+Table 6, simulator rows (drop 0.95 -> 0.60)
   High q=0.95 f=0.15 rho=0.5:  I0=0.258  I1=0.332
   High q=0.95 f=0.15 rho=0.0:  I0=0.000  I1=0.201
   Mid  q=0.85 f=0.35 rho=0.5:  I0=0.258  I1=0.279
@@ -78,7 +78,7 @@ Edge cases (drop 0.95 -> 0.60)
 Cross-check events sum to one on a 11^5 grid: max |sum - 1| = 4.4e-16
 ```
 
-The six simulator rows reproduce Table 5 of the article. The edge cases behave as the derivation says: with q = f
+The six simulator rows reproduce Table 6 of the article. The edge cases behave as the derivation says: with q = f
 the check adds 0.000; with q < f it adds 0.040; with rho = 1 it adds nothing; with rho = 0 an unchecked call shows
 nothing (I0 = 0).
 
@@ -88,6 +88,6 @@ I0 and I1 are an **after-the-fact diagnostic** computed from the design rates of
 rho). The rule does not compute them and does not use them; it reacts to the same observations through its posterior.
 By Lorden's result, a change detector needs about log(1/false-alarm rate) / I calls to notice a change, so more
 information per call means faster detection. The article uses I only to explain the ordering of break-even premiums
-across the six cells of Table 5. The premium also depends on the horizon, the false-alarm control of the detector and
+across the six cells of Table 6. The premium also depends on the horizon, the false-alarm control of the detector and
 the policy itself, so I is one explanatory factor, not a formula for the premium. Estimating I online, from the
 agent's own observations, is left as future work.

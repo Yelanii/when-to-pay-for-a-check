@@ -32,7 +32,7 @@ are in `results/`; commands are in [REPRODUCING.md](REPRODUCING.md).
 | 14 | Monitoring vs. buying | Simulator | 8800-8819 | 2 (1) | core | `corrected_suite (boundary)` | `boundary_confirm_20261117-230438_netpv` | VII-A1 |
 | 15 | Ablation | Simulator | 8900-8919 | 5 (4) | core | `corrected_suite (ablation_v51)` | `ablation_confirm_20261118-014709_netpv` | VII-C5 |
 | 16 | Learning rho | Simulator | 9000-9019 | 2 (2) | core | `corrected_suite (rho)` | `rho_confirm_20261118-085301_netpv` | VII-C5 |
-| 17 | Decision-value symmetry | Simulator | 9100-9119 | 2 (2) | core | `dvsym` | `dvsym_confirm_20261119-231137` | IX (Internal) |
+| 17 | Decision-value symmetry | Simulator | 9100-9119 | 2 (2) | core | `dvsym` | `dvsym_confirm_20261119-231137` | V-C |
 | 18 | Detectability and the boundary | Simulator | 9200-9219 | 3 (3) | core | `detect` | `detect_confirm_20261120-230307` | VII-A2 |
 | 19 | Live tools, natural degradation | Live services | 7100-7119 | 3 (1) | follow-up | `D1` | `d1_confirm_20261121-021314` | VII-D |
 | 20 | Live tools, calibrated prior | Live services | 7200-7219 | 2 (0) | follow-up | `d1cal` | `d1cal_confirm_20261121-103616` | VII-D |
@@ -60,5 +60,9 @@ hypotheses decided by a p-value: 52 of their 55 confirmations stand (two ablatio
 H-F4 of experiment 23 fall). The other 21 confirmations rest on unadjusted 95% confidence intervals.
 
 Analyses reported in the article that were not pre-registered (problem-level resampling and the loss-weight grid on
-the live tools, and gpt-oss-120b on GSM8K arithmetic steps, which raised no false alarm) are listed in section 4 of
+the live tools) are listed in section 4 of
 [REPRODUCING.md](REPRODUCING.md) and are not counted above.
+
+gpt-oss-120b on GSM8K arithmetic steps (`PREREGISTRATION_persist_api.md`) was pre-registered, but the free daily
+limit stopped the run at 1,088 of 1,104 asks. It raised no false alarm, so its hypothesis could not be tested; it is
+reported in the article but not counted among the 35 experiments.

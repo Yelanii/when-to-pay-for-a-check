@@ -5,7 +5,7 @@
 Code, data and pre-registered experiments for the article
 
 > **When to Pay for a Check: Repeated False Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradation**
-> Yelani Hanwella, Achala Aponso, Maninda Edirisooriya, Chathuni Gunasena and Lakshika Chandradeva
+> Yelani Hanwella, Maninda Edirisooriya, Chathuni Gunasena, Lakshika Chandradeva and Achala Aponso
 
 ## Overview
 
@@ -18,7 +18,7 @@ another one.
 This repository contains:
 
 - a simulator of priced tools that degrade silently, with checkers that miss errors and repeat false alarms;
-- live tool services backed by small local models, which degrade naturally;
+- live tool services backed by small local models, one of which is silently swapped to a weaker model during a run;
 - a per-call decision rule that decides when to check, how to resolve a flag and when to switch, together with
   every baseline it is compared with;
 - the analysis code (exact losses, identifiability and estimator bias);
@@ -40,7 +40,8 @@ the one API-served model (gpt-oss-120b on Groq) are saved, and only collecting t
 - Whether monitoring a cheap tool beats buying a reliable one depends on how much each call reveals about a
   degradation. In a pre-registered test, removing loud failures raised the reliable tool's break-even premium from
   33 to 67%, whereas a much weaker checker raised it only to 43%.
-- The rule stayed within 1.6% of the same rule given the checker's true error rates on three testbeds, including
+- The rule stayed within 1.6% of the same rule given the checker's true error rates on the simulator, CostBench and
+  the GSM8K agent, including
   under gradual degradation and a changing checker. On live tools, even with labeled calibration, it was only
   0.5% cheaper than never checking, and cross-checking every call had a lower mean loss.
 - Thirty-five experiments were pre-registered, with 104 hypotheses: 46 of the 60 core hypotheses and 30 of the 44
@@ -161,7 +162,8 @@ doi: 10.5281/zenodo.25225688.
 
 **Release v1.5.1 (doi: 10.5281/zenodo.25225688) is the version that matches the revised article (December 2026): 35 pre-registered experiments and
 104 hypotheses, listed in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md), including Study C.** Earlier
-releases (v1.0.0 to v1.4.0) were superseded and have been withdrawn. The DOI
+releases (v1.0.0 to v1.4.0) were superseded and have been withdrawn; v1.5.0 differs from v1.5.1 only in lacking
+the cross-experiment correction script and documentation fixes. The DOI
 10.5281/zenodo.24435387 refers to all versions and resolves to the latest one.
 
 ## Contact

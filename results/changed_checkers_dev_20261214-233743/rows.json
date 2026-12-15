@@ -1,0 +1,151 @@
+{
+ "verdicts": {
+  "qwen2.5:1.5b": [
+   {
+    "qwen2.5:3b": false,
+    "phi4-mini": false
+   },
+   {
+    "phi4-mini": false
+   },
+   {
+    "qwen2.5:3b": false,
+    "phi4-mini": false
+   },
+   {
+    "qwen2.5:3b": false,
+    "phi4-mini": false
+   },
+   {
+    "qwen2.5:3b": false,
+    "phi4-mini": false
+   },
+   {},
+   {
+    "phi4-mini": false
+   },
+   {
+    "qwen2.5:3b": false,
+    "phi4-mini": false
+   },
+   {
+    "qwen2.5:3b": false,
+    "phi4-mini": false
+   },
+   {}
+  ],
+  "qwen2.5:3b": [
+   {
+    "qwen2.5:1.5b": true,
+    "phi4-mini": false
+   },
+   {
+    "qwen2.5:1.5b": true,
+    "phi4-mini": true
+   },
+   {
+    "phi4-mini": false
+   },
+   {
+    "qwen2.5:1.5b": true,
+    "phi4-mini": true
+   },
+   {
+    "qwen2.5:1.5b": false,
+    "phi4-mini": false
+   },
+   {
+    "qwen2.5:1.5b": true
+   },
+   {
+    "phi4-mini": true
+   },
+   {
+    "qwen2.5:1.5b": true,
+    "phi4-mini": true
+   },
+   {
+    "phi4-mini": false
+   },
+   {}
+  ],
+  "phi4-mini": [
+   {
+    "qwen2.5:1.5b": false,
+    "qwen2.5:3b": false
+   },
+   {
+    "qwen2.5:1.5b": false
+   },
+   {
+    "qwen2.5:3b": false
+   },
+   {
+    "qwen2.5:1.5b": false,
+    "qwen2.5:3b": false
+   },
+   {
+    "qwen2.5:1.5b": false,
+    "qwen2.5:3b": false
+   },
+   {
+    "qwen2.5:1.5b": true
+   },
+   {},
+   {
+    "qwen2.5:1.5b": false,
+    "qwen2.5:3b": false
+   },
+   {
+    "qwen2.5:3b": false
+   },
+   {}
+  ],
+  "llama3.1:8b": [
+   {
+    "qwen2.5:1.5b": false,
+    "qwen2.5:3b": false
+   },
+   {
+    "qwen2.5:1.5b": false
+   },
+   {
+    "qwen2.5:3b": false
+   },
+   {
+    "qwen2.5:1.5b": false,
+    "qwen2.5:3b": false
+   },
+   {
+    "qwen2.5:1.5b": false,
+    "qwen2.5:3b": false
+   },
+   {
+    "qwen2.5:1.5b": true
+   },
+   {},
+   {
+    "qwen2.5:1.5b": false,
+    "qwen2.5:3b": false
+   },
+   {
+    "qwen2.5:3b": false
+   },
+   {}
+  ]
+ },
+ "solvers": [
+  "qwen2.5:1.5b",
+  "qwen2.5:3b",
+  "phi4-mini",
+  "llama3.2:3b"
+ ],
+ "checkers": [
+  "qwen2.5:1.5b",
+  "qwen2.5:3b",
+  "phi4-mini"
+ ],
+ "old_checker": "llama3.1:8b",
+ "subset_seed": 11,
+ "n": 10
+}

@@ -131,11 +131,11 @@ replayed from the saved answers without Ollama by setting `EREPLAN_REPLAY=1`; St
 |---|---|
 | Exact losses of checking against the simulator | `python -m ereplan.theory_check` |
 | Identifiability of the checker's error rates (earlier version of the article; not in the current one) | `python tools/check_identifiability.py` |
-| Bias of the label-free estimates under shared mistakes (bound quoted in Section VII-B2) | `python tools/sigma_bias.py` |
+| Bias of the label-free estimates under shared mistakes (bound quoted in Section VIII-A) | `python tools/sigma_bias.py` |
 | Holm's correction across all experiments together (not pre-registered; Section VI-E) | `python tools/global_holm.py` |
 | Live tools: intervals from resampling the problems (follow-up, not pre-registered) | `python tools/live_resample.py problems` |
 | Live tools: cheapest policy over the loss weights (follow-up, not pre-registered) | `python tools/live_resample.py weights` |
-| gpt-oss-120b on GSM8K arithmetic steps (follow-up, not pre-registered; saved answers, no new calls) | `python tools/repeat_partial.py --model qwen2.5:1.5b --judge-model groq:openai/gpt-oss-120b --cal-n 300 --k 4 --temps 0.7` |
+| gpt-oss-120b on GSM8K arithmetic steps (pre-registered, stopped early by the free daily limit, not counted; saved answers, no new calls) | `python tools/repeat_partial.py --model qwen2.5:1.5b --judge-model groq:openai/gpt-oss-120b --cal-n 300 --k 4 --temps 0.7` |
 
 ## 5. Development seeds
 

@@ -1,0 +1,5 @@
+correct cached solutions: 20 on 10 problems (solution slots not in cache: 10; Study F's llama3.2:3b covers problems 201-500 only)
+checks to run: 40 (qwen2.5:1.5b, qwen2.5:3b, phi4-mini; temperature 0)
+  checker qwen2.5:1.5b: 14/14 done (83 s)
+  checker qwen2.5:3b: 14/14 done (68 s)
+  checker phi4-mini: 12/12 done (67 s)

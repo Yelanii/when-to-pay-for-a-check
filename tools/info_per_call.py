@@ -1,4 +1,4 @@
-"""Information per call (Table 5 of the article) and the observation model behind it, with edge cases.
+"""Information per call (Table 6 of the article) and the observation model behind it, with edge cases.
 
 A call of a tool with success rate p is either correct (prob. p) or wrong (1 - p). A wrong answer is loud (visibly
 fails) with probability rho. A check flags a correct answer with probability f (false alarm) and a silent wrong answer
@@ -43,7 +43,7 @@ def crosscheck_events(p, a, rho, q, f):
 
 
 if __name__ == "__main__":
-    print("Table 5, simulator rows (drop 0.95 -> 0.60)")
+    print("Table 6, simulator rows (drop 0.95 -> 0.60)")
     for name, q, f in [("High", .95, .15), ("Mid", .85, .35), ("Low", .80, .55)]:
         for rho in (0.5, 0.0):
             i0, i1 = info(0.95, 0.60, rho, q, f)
