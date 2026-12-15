@@ -31,7 +31,8 @@ the one API-served model (gpt-oss-120b on Groq) are saved, and only collecting t
 ## Main findings
 
 - Small LLM checkers (1.5B to 8B parameters) re-flagged 68 to 92% of their own false alarms on an identical answer, even when
-  sampling, and two of four checkers also re-flagged a different correct answer (34 and 58%, Study C). This persistence makes
+  sampling, and two of the three checkers with enough false alarms to test also re-flagged a different correct answer
+  (34 and 58%, Study C). This persistence makes
   check-and-retry more expensive. On live model-backed tools, retrying a flagged answer failed 21% of tasks,
   against 4.5% when every flag was resolved by cross-checking on a second tool.
 - Cross-checking worked when the second model was clearly more accurate; a follow-up pointed to accuracy rather
