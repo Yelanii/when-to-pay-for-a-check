@@ -43,3 +43,4 @@ Built by `tools/prereg_timeline.py` from the git history. The public history sta
 | 32 | FreshQA with the gpt-oss-120b checker | `freshqa_api` | 2026-12-07 22:56 (`291237a`) | 2026-12-07 23:04 | 2026-12-08 15:11 (`444b727`) | pre-registered first | none | `18a6c9a1f52512f3` |
 | 33 | A1-A3 on real tools (Study M) | `realtools` | 2026-11-18 11:12 (`0219e29`) | 2026-11-18 13:17 | 2026-11-18 13:49 (`f8431b7`) | pre-registered first | `9bb2c47` +11/-0 | `b1902764b237bdb7` |
 | 34 | A1 and A2 on new problems (Study M2) | `assumptions_ext` | 2026-11-19 23:42 (`925fac4`) | 2026-11-19 23:42 | 2026-11-20 21:30 (`cb69dab`) | pre-registered first | none | `048b0767ae10d45f` |
+| 35 | False alarm on a different correct answer, three more checkers (Study C) | `changed_checkers` | 2026-12-14 23:37 (`8d0ad1b`) | 2026-12-14 23:44 | 2026-12-15 10:56 (`2dc3370`) | pre-registered first | none | `e0fe18e157694f65` |

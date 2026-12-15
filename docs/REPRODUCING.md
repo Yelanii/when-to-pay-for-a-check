@@ -108,6 +108,7 @@ it is produced, so a second run reads the saved answers instead of calling the m
 | A1-A3 on real tools (Study M) | `realtools` | GSM8K problems 1-200; 574 FreshQA pairs | `python experiments/measure_assumptions.py confirm` | `assumptions_confirm_20261118-131727` |
 | A1 and A2 on new problems (Study M2) | `assumptions_ext` | GSM8K problems 201-500 | `python experiments/measure_assumptions_ext.py confirm` | `assumptions_ext_confirm_20261119-234258` |
 | Model family or accuracy (Study F) | `family` | GSM8K problems 201-500 | `python experiments/measure_family.py confirm` | `family_confirm_20261121-223532` |
+| False alarms on a different correct answer, three more checkers (Study C) | `changed_checkers` | GSM8K problems 1-500 (cached solutions) | `python experiments/measure_changed_checkers.py confirm` | `changed_checkers_confirm_20261214-234457` |
 | Do larger checkers repeat their false alarms? | `persist_larger` | 276 correct steps, 8 asks each at temperature 0.7 | `python -m ereplan.realagent repeat --model qwen2.5:1.5b --judge-model <checker> --cal-n 300 --k 8 --temps 0.7`, for `llama3.1:8b` and `phi4-mini` (and `qwen2.5:3b`, `qwen2.5:1.5b` for comparison) | `repeat_<checker>_<run id>.json` |
 | Does gpt-oss-120b repeat its false alarms on FreshQA? | `persist_freshqa_api` | 659 FreshQA answers, 4 asks each at temperature 0.7 | with `GROQ_API_KEY` set: `python tools/freshqa_repeat.py --model groq:openai/gpt-oss-120b --k 4 --temp 0.7` (saved replies are reused) | `freshqa_repeat_groq_openai_gpt-oss-120b_20261207-223302.json` |
 
@@ -116,8 +117,9 @@ The gpt-oss-120b answers come from the Groq API, not Ollama, and are saved in
 `data/processed/freshqa_judge_groq_openai_gpt-oss-120b_plain.json`, built from them by
 `python experiments/run_freshqa_api.py build`.
 
-The two GSM8K agent experiments (`ereplan.realagent`) can be replayed from the saved answers without Ollama by setting
-`EREPLAN_REPLAY=1`.
+The two GSM8K agent experiments (`ereplan.realagent`) and Study C (`experiments/measure_changed_checkers.py`) can be
+replayed from the saved answers without Ollama by setting `EREPLAN_REPLAY=1`; Study C's verdicts are in
+`data/processed/changed_cache_*.json`.
 
 ## 4. Analysis scripts
 

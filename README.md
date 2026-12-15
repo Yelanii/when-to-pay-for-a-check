@@ -4,7 +4,7 @@
 
 Code, data and pre-registered experiments for the article
 
-> **When to Pay for a Check: Cost-Aware Checking and Switching for LLM Tool-Use Agents Under Silent Tool Degradation**
+> **When to Pay for a Check: Repeated False Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradation**
 > Yelani Hanwella, Achala Aponso, Maninda Edirisooriya, Chathuni Gunasena and Lakshika Chandradeva
 
 ## Overview
@@ -30,18 +30,19 @@ the one API-served model (gpt-oss-120b on Groq) are saved, and only collecting t
 
 ## Main findings
 
-- Small LLM checkers (1.5B to 8B parameters) re-flagged 68 to 92% of their own false alarms, even when sampling. This persistence makes
+- Small LLM checkers (1.5B to 8B parameters) re-flagged 68 to 92% of their own false alarms on an identical answer, even when
+  sampling, and two of four checkers also re-flagged a different correct answer (34 and 58%, Study C). This persistence makes
   check-and-retry more expensive. On live model-backed tools, retrying a flagged answer failed 21% of tasks,
   against 4.5% when every flag was resolved by cross-checking on a second tool.
 - Cross-checking worked when the second model was clearly more accurate; a follow-up pointed to accuracy rather
   than model family.
 - Whether monitoring a cheap tool beats buying a reliable one depends on how much each call reveals about a
-  degradation. In a pre-registered test, the premium worth paying for the reliable tool rose as this information
-  fell.
+  degradation. In a pre-registered test, removing loud failures raised the reliable tool's break-even premium from
+  33 to 67%, whereas a much weaker checker raised it only to 43%.
 - The rule stayed within 1.6% of the same rule given the checker's true error rates on three testbeds, including
-  under gradual degradation and a changing checker. On live tools, even with labeled calibration, it only matched
-  never checking, and cross-checking every call had a lower mean loss.
-- Thirty-four experiments were pre-registered, with 98 hypotheses: 46 of the 60 core hypotheses and 28 of the 38
+  under gradual degradation and a changing checker. On live tools, even with labeled calibration, it was only
+  0.5% cheaper than never checking, and cross-checking every call had a lower mean loss.
+- Thirty-five experiments were pre-registered, with 104 hypotheses: 46 of the 60 core hypotheses and 30 of the 44
   follow-up hypotheses were confirmed, and every outcome is reported. [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) lists every
   experiment with its plan, seeds, hypotheses and saved results.
 
@@ -146,20 +147,20 @@ metadata of this repository.
 To cite the article:
 
 ```
-Y. Hanwella, A. Aponso, M. Edirisooriya, C. Gunasena and L. Chandradeva, "When to Pay for a Check: Cost-Aware
-Checking and Switching for LLM Tool-Use Agents Under Silent Tool Degradation," manuscript, 2026.
+Y. Hanwella, M. Edirisooriya, C. Gunasena, L. Chandradeva and A. Aponso, "When to Pay for a Check: Repeated False
+Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradation," manuscript, 2026.
 ```
 
-To cite this code and data (archived on Zenodo, release v1.4.0, which matches the revised article):
+To cite this code and data (archived on Zenodo, release v1.5.0, which matches the revised article):
 
 ```
-Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments," Zenodo, release v1.4.0, 2026,
-doi: 10.5281/zenodo.25038989.
+Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments," Zenodo, release v1.5.0, 2026,
+doi: 10.5281/zenodo.24435387.
 ```
 
-**Release v1.4.0 (doi: 10.5281/zenodo.25038989) is the version that matches the revised article (December 2026): 34 pre-registered experiments and
-98 hypotheses, listed in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md), with the analyses added in revision.** Earlier
-releases (v1.0.0 to v1.3.2) are superseded and should not be used to check the article. The DOI
+**Release v1.5.0 is the version that matches the revised article (December 2026): 35 pre-registered experiments and
+104 hypotheses, listed in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md), including Study C.** Earlier
+releases (v1.0.0 to v1.4.0) are superseded and should not be used to check the article. The DOI
 10.5281/zenodo.24435387 refers to all versions and resolves to the latest one.
 
 ## Contact

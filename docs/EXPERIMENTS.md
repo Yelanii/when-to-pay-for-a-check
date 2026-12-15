@@ -1,15 +1,15 @@
-# The 34 pre-registered experiments of the article
+# The 35 pre-registered experiments of the article
 
 This file maps every pre-registered experiment reported in the article to its plan, seeds, hypotheses and saved
-results. It matches the article version with **34 experiments, 98 hypotheses (74 confirmed)** and release **v1.4.0**. [PREREG_TIMELINE.md](PREREG_TIMELINE.md) shows, for each experiment, when its
+results. It matches the article version with **35 experiments, 104 hypotheses (76 confirmed)** and release **v1.5.0**. [PREREG_TIMELINE.md](PREREG_TIMELINE.md) shows, for each experiment, when its
 pre-registration was committed relative to its run, with a hash of its saved results.
 
 - **Core** (60 hypotheses, 46 confirmed): the hypotheses were fixed before any result on the same question had been seen.
-- **Follow-up** (38 hypotheses, 28 confirmed): the test was designed after related results had been seen. Each was
+- **Follow-up** (44 hypotheses, 30 confirmed; two not estimable, counted as not confirmed): the test was designed after related results had been seen. Each was
   still pre-registered and committed before its own run, on fresh seeds or unseen data, but the choice to run it was
   informed by earlier data.
 - Studies M and M2 also report nine pre-registered checks of the cross-check assumptions (all met); they are
-  checks against thresholds, not hypotheses, and are not counted in the 98.
+  checks against thresholds, not hypotheses, and are not counted in the 104.
 
 Section numbers refer to the article. Pre-registration `x` is `preregistration/PREREGISTRATION_x.md`; saved results
 are in `results/`; commands are in [REPRODUCING.md](REPRODUCING.md).
@@ -50,8 +50,9 @@ are in `results/`; commands are in [REPRODUCING.md](REPRODUCING.md).
 | 32 | FreshQA with the gpt-oss-120b checker | FreshQA | 9800-9819 | 4 (1) | follow-up | `freshqa_api` | `freshqa_confirm_20261207-230450_api` | VII-A3 |
 | 33 | A1-A3 on real tools (Study M) | GSM8K, FreshQA | problems 1-200; 574 pairs | 5 checks (5) | core | `realtools` | `assumptions_confirm_20261118-131727` | VII-B2 |
 | 34 | A1 and A2 on new problems (Study M2) | GSM8K | problems 201-500 | 4 checks (4) | core | `assumptions_ext` | `assumptions_ext_confirm_20261119-234258` | VII-B2 |
+| 35 | False alarm on a different correct answer, three more checkers (Study C) | GSM8K (cached solutions) | problems 1-500 | 6 (2; 2 not estimable) | follow-up | `changed_checkers` | `changed_checkers_confirm_20261214-234457` | VII-B1 |
 
-**Total:** 34 experiments; 98 hypotheses, 74 confirmed (core 60/46, follow-up 38/28); plus 9 assumption checks (9 met).
+**Total:** 35 experiments; 104 hypotheses, 76 confirmed (core 60/46, follow-up 44/30; two not estimable, counted as not confirmed); plus 9 assumption checks (9 met).
 
 Analyses reported in the article that were not pre-registered (problem-level resampling and the loss-weight grid on
 the live tools, and gpt-oss-120b on GSM8K arithmetic steps, which raised no false alarm) are listed in section 4 of
