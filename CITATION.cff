@@ -6,17 +6,17 @@ authors:
   - family-names: Hanwella
     given-names: Yelani
     affiliation: "School of Computing, Informatics Institute of Technology (IIT), Colombo, Sri Lanka"
-doi: "10.5281/zenodo.25223653"
+doi: "10.5281/zenodo.25225688"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25223653"
-    description: "Release v1.5.0, the version that matches the article"
+    value: "10.5281/zenodo.25225688"
+    description: "Release v1.5.1, the version that matches the article"
   - type: doi
     value: "10.5281/zenodo.24435387"
     description: "All versions (resolves to the latest release)"
 repository-code: "https://github.com/Yelanii/when-to-pay-for-a-check"
 license: MIT
-version: 1.5.0
+version: 1.5.1
 date-released: "2026-12-15"
 keywords:
   - large language model agents

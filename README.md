@@ -152,14 +152,14 @@ Y. Hanwella, M. Edirisooriya, C. Gunasena, L. Chandradeva and A. Aponso, "When t
 Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradation," manuscript, 2026.
 ```
 
-To cite this code and data (archived on Zenodo, release v1.5.0, which matches the revised article):
+To cite this code and data (archived on Zenodo, release v1.5.1, which matches the revised article):
 
 ```
-Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments," Zenodo, release v1.5.0, 2026,
-doi: 10.5281/zenodo.25223653.
+Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments," Zenodo, release v1.5.1, 2026,
+doi: 10.5281/zenodo.25225688.
 ```
 
-**Release v1.5.0 (doi: 10.5281/zenodo.25223653) is the version that matches the revised article (December 2026): 35 pre-registered experiments and
+**Release v1.5.1 (doi: 10.5281/zenodo.25225688) is the version that matches the revised article (December 2026): 35 pre-registered experiments and
 104 hypotheses, listed in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md), including Study C.** Earlier
 releases (v1.0.0 to v1.4.0) were superseded and have been withdrawn. The DOI
 10.5281/zenodo.24435387 refers to all versions and resolves to the latest one.
