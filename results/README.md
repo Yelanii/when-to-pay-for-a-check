@@ -19,5 +19,8 @@ Three confirmatory runs were made twice with identical rows; only the run time d
 | `priorfix_live_confirm_20261121-151854` | `priorfix_live_confirm_20261121-150522` |
 | `realagent_v5_20261119-175229` | `realagent_v5_20261118-112712` |
 
+The first runs of the 14 repeated experiments are listed in
+[docs/REPEATED_EXPERIMENTS.md](../docs/REPEATED_EXPERIMENTS.md).
+
 The other folders come from earlier stages of the project (rules v2 to v4, development runs and exploratory checks)
 and are kept for completeness. `superseded/` holds the first pilot run, which used a prior that was later corrected.

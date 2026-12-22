@@ -1,7 +1,10 @@
 # Pre-registrations
 
 Each file is the plan of one confirmatory experiment: its hypotheses, conditions, seeds, metrics and analysis. Every
-file was written and committed **before** its confirmatory run, and the commit history shows when it was added.
+file was written **before** its confirmatory run. The public commit history starts on 12 November 2026. It shows this
+order for every reported experiment except experiment 1 ([docs/PREREG_TIMELINE.md](../docs/PREREG_TIMELINE.md)). It cannot
+show it for the runs made before that date: experiment 1, the first runs of 13 of the 14 repeated experiments, and the
+earlier stages listed at the end.
 
 The files are kept exactly as they were written, including their dates, because they are the record that each plan
 came before its run. Notes added later inside a file (amendments and run records) are marked as such. The commands
@@ -12,7 +15,7 @@ in these files give the scripts' location at the time they were written; the exp
 
 | File | Experiment |
 |---|---|
-| `PREREGISTRATION_persistence.md` | Repeated false alarms of real checkers, and baselines from the literature (part E3: real Qwen2.5 checkers in the GSM8K agent) |
+| `PREREGISTRATION_persistence.md` | Repeated false alarms of real checkers in the GSM8K agent (part E3). Parts E1 and E2, a simulation test with an earlier version of the rule and baselines from the literature, are not counted among the 35 experiments: four of their eight hypotheses were confirmed |
 | `PREREGISTRATION_netpv.md` | Corrected check criterion (net protection value) against the earlier criterion |
 | `PREREGISTRATION_corrected_suite.md` | Re-run, with the corrected criterion and fresh seeds, of every confirmatory experiment that involves the rule. The designs and hypotheses are those of the original plans listed below |
 | `PREREGISTRATION_realtools.md` | Study R (the corrected rule with real checkers in the GSM8K agent) and Study M (cross-check assumptions on real tools) |
@@ -34,7 +37,8 @@ in these files give the scripts' location at the time they were written; the exp
 | `PREREGISTRATION_freshqa_api.md` | The FreshQA test of the rule repeated with gpt-oss-120b as the checker |
 | `PREREGISTRATION_changed_checkers.md` | Study C: whether three more checkers re-flag a different correct answer to the same problem |
 
-Original plans of the experiments re-run by the corrected suite:
+Original plans of the experiments re-run by the corrected suite. The first results had been seen before the second runs,
+and [docs/REPEATED_EXPERIMENTS.md](../docs/REPEATED_EXPERIMENTS.md) shows both:
 
 | File | Experiment |
 |---|---|
@@ -51,8 +55,8 @@ Original plans of the experiments re-run by the corrected suite:
 
 ## Earlier stages of the project
 
-These tested earlier versions of the rule (v2 to v4). Their results are in `results/` and are superseded by the
-experiments above; they are kept for completeness.
+These seven plans tested earlier versions of the rule (v2 to v4) and of the agent. Their results are in `results/` and
+are superseded by the experiments above. They are not counted among the 35 experiments and are kept for completeness.
 
 | File | Experiment |
 |---|---|

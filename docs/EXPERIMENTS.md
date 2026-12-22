@@ -1,13 +1,18 @@
 # The 35 pre-registered experiments of the article
 
 This file maps every pre-registered experiment reported in the article to its plan, seeds, hypotheses and saved
-results. It matches the article version with **35 experiments, 104 hypotheses (76 confirmed)** and release **v1.5.0**. [PREREG_TIMELINE.md](PREREG_TIMELINE.md) shows, for each experiment, when its
-pre-registration was committed relative to its run, with a hash of its saved results.
+results. It matches the article version with **35 experiments, 104 hypotheses (76 confirmed)** and release **v1.5.1**.
+[PREREG_TIMELINE.md](PREREG_TIMELINE.md) shows, for each experiment, when its pre-registration was committed relative to
+its run, with a hash of its saved results.
 
-- **Core** (60 hypotheses, 46 confirmed): the hypotheses were fixed before any result on the same question had been seen.
-- **Follow-up** (44 hypotheses, 30 confirmed; two not estimable, counted as not confirmed): the test was designed after related results had been seen. Each was
-  still pre-registered and committed before its own run, on fresh seeds or unseen data, but the choice to run it was
-  informed by earlier data.
+- **Core** (60 hypotheses, 46 confirmed): the hypotheses were fixed before the first run of their experiment.
+- **Follow-up** (44 hypotheses, 30 confirmed; two not estimable, counted as not confirmed): the test was designed after
+  related results had been seen. Each was still pre-registered before its own run, on fresh seeds or unseen data, but the
+  choice to run it was informed by earlier data.
+- **Repeated** (experiments 2 and 4 to 16, of both kinds): these repeat earlier runs with the corrected check criterion and
+  fresh seeds, after the first results had been seen. The table gives the second results.
+  [REPEATED_EXPERIMENTS.md](REPEATED_EXPERIMENTS.md) shows both. The first runs confirmed 39 of the same 51 hypotheses, and
+  the second runs 38.
 - Studies M and M2 also report nine pre-registered checks of the cross-check assumptions (all met); they are
   checks against thresholds, not hypotheses, and are not counted in the 104.
 
@@ -63,6 +68,14 @@ Analyses reported in the article that were not pre-registered (problem-level res
 the live tools) are listed in section 4 of
 [REPRODUCING.md](REPRODUCING.md) and are not counted above.
 
-gpt-oss-120b on GSM8K arithmetic steps (`PREREGISTRATION_persist_api.md`) was pre-registered, but the free daily
-limit stopped the run at 1,088 of 1,104 asks. It raised no false alarm, so its hypothesis could not be tested; it is
-reported in the article but not counted among the 35 experiments.
+## Pre-registered tests that are not counted among the 35
+
+- **gpt-oss-120b on GSM8K arithmetic steps** (`PREREGISTRATION_persist_api.md`): the free daily limit stopped the run at
+  1,088 of 1,104 asks. It raised no false alarm, so its hypothesis could not be tested. The article reports it.
+- **A simulation test of repeated false alarms** with an earlier version of the rule (`PREREGISTRATION_persistence.md`,
+  parts E1 and E2, results `persist_confirm_20261024-234247`): four of eight hypotheses were confirmed. The report prints
+  H-E8a as confirmed, but the plan's outcome section corrects this to not confirmed. The article mentions the test.
+- **Seven plans for earlier versions of the rule and the agent**: `confirm_leak`, `confirm_always`, `v2`, `costbench`,
+  `selfcal`, `falsealarm` and `realagent`. Their results are superseded by the experiments above (see
+  [preregistration/README.md](../preregistration/README.md)).
+- **The first runs of the 14 repeated experiments** ([REPEATED_EXPERIMENTS.md](REPEATED_EXPERIMENTS.md)).

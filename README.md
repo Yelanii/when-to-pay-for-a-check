@@ -30,23 +30,27 @@ the one API-served model (gpt-oss-120b on Groq) are saved, and only collecting t
 
 ## Main findings
 
-- Small LLM checkers (1.5B to 8B parameters) re-flagged 68 to 92% of their own false alarms on an identical answer, even when
-  sampling, and two of the three checkers with enough false alarms to test also re-flagged a different correct answer
-  (34 and 58%, Study C). This persistence makes
-  check-and-retry more expensive. On live model-backed tools, retrying a flagged answer failed 21% of tasks,
-  against 4.5% when every flag was resolved by cross-checking on a second tool.
+- Five LLM checkers (1.5B to 120B parameters) re-flagged 68 to 89% of their own false alarms on an identical answer, even
+  when sampling, and two of the three checkers with enough false alarms to test also re-flagged a different correct
+  answer (34 and 58%, Study C). This persistence makes check-and-retry more expensive. In the GSM8K agent, always
+  checking and retrying failed 17 to 31% of tasks. On the live model-backed tools, where a retry returns the same
+  answer, the retrying rule failed 21% of tasks, mostly after correct flags on wrong answers, against 4.5% when every
+  answer was checked and every flag was resolved by cross-checking on a second tool.
 - Cross-checking worked when the second model was clearly more accurate; a follow-up pointed to accuracy rather
   than model family.
 - Whether monitoring a cheap tool beats buying a reliable one depends on how much each call reveals about a
   degradation. In a pre-registered test, removing loud failures raised the reliable tool's break-even premium from
   33 to 67%, whereas a much weaker checker raised it only to 43%.
 - The rule stayed within 1.6% of the same rule given the checker's true error rates on the simulator, CostBench and
-  the GSM8K agent, including
-  under gradual degradation and a changing checker. On live tools, even with labeled calibration, it was only
-  0.5% cheaper than never checking, and cross-checking every call had a lower mean loss.
+  the GSM8K agent. It also held up under shared mistakes, comparison errors, gradual decline and a changing checker.
+- The rule did not always win. On FreshQA, where checks revealed little, it cost 12% more than buying the fresher tool.
+  On live tools, even with labeled calibration, it was only 0.5% cheaper than never checking, and cross-checking every
+  call had a lower mean loss.
 - Thirty-five experiments were pre-registered, with 104 hypotheses: 46 of the 60 core hypotheses and 30 of the 44
-  follow-up hypotheses were confirmed, and every outcome is reported. [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) lists every
-  experiment with its plan, seeds, hypotheses and saved results.
+  follow-up hypotheses were confirmed. Fourteen of these experiments repeat earlier runs, with the first results already
+  seen, and only the second results are counted ([docs/REPEATED_EXPERIMENTS.md](docs/REPEATED_EXPERIMENTS.md) shows both).
+  [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) lists every experiment with its plan, seeds, hypotheses and saved results,
+  and the pre-registered tests that are not counted.
 
 ## Repository layout
 
@@ -57,8 +61,9 @@ tools/              data-building and analysis scripts
 tests/              unit tests
 data/               benchmark data and cached model answers
 results/            one folder per run, with report.md and the raw rows (see results/README.md)
-preregistration/    the plan of every experiment, committed before it was run
-docs/               the list of experiments (EXPERIMENTS.md), when each was pre-registered (PREREG_TIMELINE.md), how to
+preregistration/    the plan of every experiment, written before it was run
+docs/               the list of experiments (EXPERIMENTS.md), the first and second results of the repeated experiments
+                    (REPEATED_EXPERIMENTS.md), when each was pre-registered (PREREG_TIMELINE.md), how to
                     reproduce each result (REPRODUCING.md), and the revision notes (OBSERVATION_MODEL.md,
                     MONITORING_DECOMPOSITION.md, REVISION_ANALYSES.md)
 reproduce_paper.py  replays a sample of every reported experiment and compares the numbers
@@ -134,9 +139,15 @@ including the CostBench routes, so `python check_local.py` confirms that a rebui
 
 ## Pre-registration
 
-Each experiment was planned in a file in [`preregistration/`](preregistration/README.md) and committed before it was
-run. Development and tuning used separate seeds, and each confirmatory test was run once. The commit history shows
-the order in which plans and results were added.
+Each experiment was planned in a file in [`preregistration/`](preregistration/README.md) before it was run. Development
+and tuning used separate seeds. The public commit history starts on 12 November 2026. It shows the order of plan and run
+for every reported experiment except experiment 1, which was run before that date
+([docs/PREREG_TIMELINE.md](docs/PREREG_TIMELINE.md)).
+
+Fourteen experiments repeat earlier runs. The check criterion of the first runs left out the cost of resolving a true
+catch, so these experiments were run again with the corrected criterion and fresh seeds, after the first results had been
+seen. The article counts only the second results, and [docs/REPEATED_EXPERIMENTS.md](docs/REPEATED_EXPERIMENTS.md) shows
+both.
 
 ## License
 
@@ -169,6 +180,10 @@ doi: 10.5281/zenodo.25225688.
 | v1.5.0 | 10.5281/zenodo.25223653 | Superseded: same code and results, without the cross-experiment correction script |
 | v1.0.0 to v1.4.0 | - | Withdrawn |
 | All versions | [10.5281/zenodo.24435387](https://doi.org/10.5281/zenodo.24435387) | Always resolves to the newest release |
+
+Changes on the `main` branch since v1.5.1: the documentation was corrected to match the article, and three analysis
+scripts were added with their output (`tools/repeated_experiments.py`, `tools/distinct_steps.py` and
+`tools/failures_by_cause.py`). The code of the experiments, the data and the results of the experiments did not change.
 
 ## Contact
 

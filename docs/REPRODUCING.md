@@ -2,7 +2,7 @@
 
 Run every command from the repository root, with the packages in `requirements.txt` installed.
 
-Each confirmatory experiment has a plan in `preregistration/`, committed before the run. Each run writes a folder
+Each confirmatory experiment has a plan in `preregistration/`, written before the run. Each run writes a folder
 `results/<experiment>_<mode>_<run id>/` with `report.md` (the tables and every pre-registered hypothesis with its
 verdict) and `rows.json` (one row per run). Running an experiment again writes a new folder; the saved folders are
 not changed.
@@ -91,7 +91,8 @@ Pre-registration `x` is the file `preregistration/PREREGISTRATION_x.md`, and eve
 `results/`.
 
 The experiments run by `run_corrected_suite.py` re-use the designs, hypotheses and analysis code of the earlier
-experiments with the corrected check criterion and fresh seeds. `python experiments/run_corrected_suite.py list`
+experiments with the corrected check criterion and fresh seeds. [REPEATED_EXPERIMENTS.md](REPEATED_EXPERIMENTS.md) shows
+the first and the second results. `python experiments/run_corrected_suite.py list`
 shows them with rough run times, and `all` runs them one after another. Each writes
 `results/<name>_confirm_<run id>_netpv/`, and the hypothesis lines of all reports are collected in a file
 `results/corrected_suite_summary_<run id>.md`.
@@ -135,6 +136,9 @@ replayed from the saved answers without Ollama by setting `EREPLAN_REPLAY=1`; St
 | Holm's correction across all experiments together (not pre-registered; Section VI-E) | `python tools/global_holm.py` |
 | Live tools: intervals from resampling the problems (follow-up, not pre-registered) | `python tools/live_resample.py problems` |
 | Live tools: cheapest policy over the loss weights (follow-up, not pre-registered) | `python tools/live_resample.py weights` |
+| First and second results of the 14 repeated experiments (Section VI-E) | `python tools/repeated_experiments.py` |
+| Distinct steps behind the re-flag counts in the GSM8K agent (Section VII-B1, not pre-registered) | `python tools/distinct_steps.py` |
+| Live tools: failed tasks by cause (Section VII-D, not pre-registered) | `python tools/failures_by_cause.py` |
 | gpt-oss-120b on GSM8K arithmetic steps (pre-registered, stopped early by the free daily limit, not counted; saved answers, no new calls) | `python tools/repeat_partial.py --model qwen2.5:1.5b --judge-model groq:openai/gpt-oss-120b --cal-n 300 --k 4 --temps 0.7` |
 
 ## 5. Development seeds

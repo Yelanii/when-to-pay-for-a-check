@@ -1,6 +1,6 @@
 # Analyses added in revision (December 2026)
 
-None of these analyses was pre-registered; each uses only saved model outputs or re-runs saved simulator seeds, and each is produced by the script named in its heading. See also `docs/OBSERVATION_MODEL.md`, `docs/MONITORING_DECOMPOSITION.md` and `docs/PREREG_TIMELINE.md`.
+None of these analyses was pre-registered, except the run in section 6; each uses only saved model outputs or re-runs saved seeds, and each is produced by the script named in its heading. See also `docs/OBSERVATION_MODEL.md`, `docs/MONITORING_DECOMPOSITION.md` and `docs/PREREG_TIMELINE.md`.
 
 ## 1. Repeated false alarms per answer (`tools/persistence_clusters.py`)
 
@@ -14,7 +14,7 @@ Correct answers only, temperature 0.7, every ask a fresh model call on an identi
 | phi4-mini (GSM8K steps) | 276 x 8 | 0.106 [0.074, 0.142] | 0.841 [0.743, 0.913] | 0.015 [0.007, 0.024] | 0.84 / 0.87 / 0.88 / 0.82 / 0.93 / 0.83 / 0.69 | 0.087 [0.054, 0.123] | 0.0012 | 0.0752 | 0.0882 | 0.822 |
 | gpt-oss-120b (FreshQA answers) | 576 x 4 | 0.433 [0.395, 0.470] | 0.886 [0.861, 0.910] | 0.083 [0.064, 0.101] | 0.89 / 0.87 / 0.88 | 0.359 [0.321, 0.398] | 0.0813 | 0.3404 | 0.3594 | 0.800 |
 
-Reading: the re-flag rate does not fall with the lag (a memory of the last verdict would make it fall), and a model in which each answer has its own flag rate (beta-binomial) predicts the run of three to within 0.01. Persistence here is a checker erring again on the same answer, not serial memory. The implied pi = (r - f)/(1 - f) uses the f measured in the same run (matched temperature).
+Reading: the re-flag rate does not fall from lag 1 to lag 3, as a memory of the last verdict would make it. At lags 6 and 7, where few pairs remain, it is somewhat lower. A model in which each answer has its own flag rate (beta-binomial) predicts the run of three to within 0.01. Persistence here is mainly a checker erring again on the same answer, not serial memory. The implied pi = (r - f)/(1 - f) uses the f measured in the same run (matched temperature).
 
 Changed correct answer (`results/persist_changed_20261204-221916.json`): 27 false alarms by Llama 3.1 8B (temperature 0); 20 of them were on problems with at least one other correct solution, giving 31 ordered pairs; 0 of 31 re-flagged (Wilson upper bound 0.11). One checker, one sample.
 
@@ -50,4 +50,26 @@ Seed level: `results/d1power_confirm_20261121-175005/report.md` (200 seeds, pre-
 
 ## 6. The gpt-oss-120b arithmetic run
 
-`results/repeat_partial_groq_openai_gpt-oss-120b_20261208-142138.json` summarizes a run of gpt-oss-120b on the 276 arithmetic steps that the free daily limit stopped after 272 steps (1,088 asks, no false alarm). It was not pre-registered and is not counted among the 34 experiments.
+`results/repeat_partial_groq_openai_gpt-oss-120b_20261208-142138.json` summarizes a run of gpt-oss-120b on the 276 arithmetic steps that the free daily limit stopped after 272 steps (1,088 asks, no false alarm). It was pre-registered (`preregistration/PREREGISTRATION_persist_api.md`), but without a false alarm its hypothesis could not be tested, so it is not counted among the 35 experiments.
+
+## 7. Distinct steps behind the re-flag counts in the GSM8K agent (`tools/distinct_steps.py`)
+
+After a false alarm on a correct step, the agent runs the step again and asks the checker again. The counts of experiment 1 replay saved verdicts on the same 100 problems in every run, so they come from a few dozen distinct steps. In the last column every saved answer (step and attempt) counts once. The per-answer rates of section 1 are the better measure.
+
+| Checker | temperature | flagged again / rechecks | rate | distinct steps | rate, every saved answer once |
+|---|---|---|---|---|---|
+| qwen2.5:1.5b | 0 | 2,867 / 2,867 | 100.0% | 36 | 100.0% (71 answers) |
+| qwen2.5:1.5b | 0.7 | 2,552 / 2,774 | 92.0% | 41 | 89.3% (75 answers) |
+| qwen2.5:3b | 0 | 2,124 / 2,124 | 100.0% | 21 | 100.0% (42 answers) |
+| qwen2.5:3b | 0.7 | 2,123 / 2,573 | 82.5% | 32 | 77.2% (57 answers) |
+
+## 8. Failed tasks on the live tools, by cause (`tools/failures_by_cause.py`)
+
+Percent of tasks, over the 200 seeds and four conditions of experiment 25. On these tools a retry returns the same answer and the same verdict, so a flag that is not cross-checked fails the task. Most failures of the retrying rule follow correct flags on wrong answers, not false alarms. Cross-checking fails a flagged task only when the second service fails loudly at every attempt.
+
+| Policy | failed | loud answer | correct flag on a wrong answer | false alarm | tasks on service B |
+|---|---|---|---|---|---|
+| the retrying rule told q and f | 21.2% | 3.8% | 15.2% | 2.2% | 17% |
+| always check and retry | 10.7% | 5.1% | 4.9% | 0.7% | 77% |
+| cross-check every call | 4.5% | 3.1% | 1.5% | 0.0% | 0% |
+| never check | 3.2% | 3.2% | 0.0% | 0.0% | 3% |

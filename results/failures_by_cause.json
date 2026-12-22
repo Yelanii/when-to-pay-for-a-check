@@ -1,0 +1,70 @@
+[
+ {
+  "policy": "v4",
+  "name": "the retrying rule told q and f",
+  "tasks": 240000,
+  "tasks_on_b": 41588,
+  "failed": {
+   "loud": 9038,
+   "correct flag": 36525,
+   "false alarm": 5344
+  },
+  "percent_of_tasks": {
+   "loud": 3.77,
+   "correct flag": 15.22,
+   "false alarm": 2.23
+  },
+  "failed_percent": 21.21
+ },
+ {
+  "policy": "always",
+  "name": "always check and retry",
+  "tasks": 240000,
+  "tasks_on_b": 184995,
+  "failed": {
+   "loud": 12285,
+   "correct flag": 11704,
+   "false alarm": 1781
+  },
+  "percent_of_tasks": {
+   "loud": 5.12,
+   "correct flag": 4.88,
+   "false alarm": 0.74
+  },
+  "failed_percent": 10.74
+ },
+ {
+  "policy": "always_x",
+  "name": "cross-check every call",
+  "tasks": 240000,
+  "tasks_on_b": 280,
+  "failed": {
+   "loud": 7352,
+   "correct flag": 3560,
+   "false alarm": 0
+  },
+  "percent_of_tasks": {
+   "loud": 3.06,
+   "correct flag": 1.48,
+   "false alarm": 0.0
+  },
+  "failed_percent": 4.55
+ },
+ {
+  "policy": "never",
+  "name": "never check",
+  "tasks": 240000,
+  "tasks_on_b": 7252,
+  "failed": {
+   "loud": 7612,
+   "correct flag": 0,
+   "false alarm": 0
+  },
+  "percent_of_tasks": {
+   "loud": 3.17,
+   "correct flag": 0.0,
+   "false alarm": 0.0
+  },
+  "failed_percent": 3.17
+ }
+]

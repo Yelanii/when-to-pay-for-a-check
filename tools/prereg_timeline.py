@@ -33,7 +33,9 @@ first_commit = commits(".", follow=False)[-1][1]
 out = ["# When each pre-registration was committed, relative to its run", "",
        "Built by `tools/prereg_timeline.py` from the git history. The public history starts on "
        f"{first_commit:%d %B %Y} (commit `{git('rev-list', '--max-parents=0', 'HEAD')[:7]}`, the code as of 10 November); "
-       "experiments run before that date have no commit to show the order, and are marked so.", "",
+       "experiments run before that date have no commit to show the order, and are marked so. For the 14 repeated "
+       "experiments (2 and 4 to 16), the row describes the second run, which the article reports. Their first runs are in "
+       "[REPEATED_EXPERIMENTS.md](REPEATED_EXPERIMENTS.md).", "",
        "- *Pre-registered*: first commit of the pre-registration file (moves into `preregistration/` are followed).",
        "- *Run started*: the time in the saved results' name.",
        "- *Edited after run*: commits that changed the pre-registration file's text after the run started, with lines "

@@ -1,6 +1,6 @@
 # When each pre-registration was committed, relative to its run
 
-Built by `tools/prereg_timeline.py` from the git history. The public history starts on 12 November 2026 (commit `4c473e7`, the code as of 10 November); experiments run before that date have no commit to show the order, and are marked so.
+Built by `tools/prereg_timeline.py` from the git history. The public history starts on 12 November 2026 (commit `4c473e7`, the code as of 10 November); experiments run before that date have no commit to show the order, and are marked so. For the 14 repeated experiments (2 and 4 to 16), the row describes the second run, which the article reports. Their first runs are in [REPEATED_EXPERIMENTS.md](REPEATED_EXPERIMENTS.md).
 
 - *Pre-registered*: first commit of the pre-registration file (moves into `preregistration/` are followed).
 - *Run started*: the time in the saved results' name.

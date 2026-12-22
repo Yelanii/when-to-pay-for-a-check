@@ -1,0 +1,42 @@
+[
+ {
+  "checker": "qwen2.5:1.5b",
+  "temperature": 0.0,
+  "runs": 160,
+  "rechecks": 2867,
+  "flagged_again": 2867,
+  "distinct_steps": 36,
+  "distinct_answers": 71,
+  "flagged_again_of_distinct": 71
+ },
+ {
+  "checker": "qwen2.5:1.5b",
+  "temperature": 0.7,
+  "runs": 160,
+  "rechecks": 2774,
+  "flagged_again": 2552,
+  "distinct_steps": 41,
+  "distinct_answers": 75,
+  "flagged_again_of_distinct": 67
+ },
+ {
+  "checker": "qwen2.5:3b",
+  "temperature": 0.0,
+  "runs": 160,
+  "rechecks": 2124,
+  "flagged_again": 2124,
+  "distinct_steps": 21,
+  "distinct_answers": 42,
+  "flagged_again_of_distinct": 42
+ },
+ {
+  "checker": "qwen2.5:3b",
+  "temperature": 0.7,
+  "runs": 160,
+  "rechecks": 2573,
+  "flagged_again": 2123,
+  "distinct_steps": 32,
+  "distinct_answers": 57,
+  "flagged_again_of_distinct": 44
+ }
+]

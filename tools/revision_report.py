@@ -1,6 +1,7 @@
 """Writes docs/REVISION_ANALYSES.md from the saved outputs of the analyses added in revision (December 2026):
 results/persistence_clusters.json (tools/persistence_clusters.py), results/crosscheck_tables.json
-(tools/crosscheck_tables.py), the live-tool reports and the agent_live constants. No model is called.
+(tools/crosscheck_tables.py), results/distinct_steps.json (tools/distinct_steps.py), results/failures_by_cause.json
+(tools/failures_by_cause.py), the live-tool reports and the agent_live constants. No model is called.
 Run:  python tools/revision_report.py
 """
 import json, os, sys
@@ -8,8 +9,8 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from ereplan import agent_live as d
 
 L = ["# Analyses added in revision (December 2026)", "",
-     "None of these analyses was pre-registered; each uses only saved model outputs or re-runs saved simulator "
-     "seeds, and each is produced by the script named in its heading. See also `docs/OBSERVATION_MODEL.md`, "
+     "None of these analyses was pre-registered, except the run in section 6; each uses only saved model outputs or "
+     "re-runs saved seeds, and each is produced by the script named in its heading. See also `docs/OBSERVATION_MODEL.md`, "
      "`docs/MONITORING_DECOMPOSITION.md` and `docs/PREREG_TIMELINE.md`.", "",
      "## 1. Repeated false alarms per answer (`tools/persistence_clusters.py`)", "",
      "Correct answers only, temperature 0.7, every ask a fresh model call on an identical input. Intervals: 95%, "
@@ -23,9 +24,10 @@ for o in json.load(open("results/persistence_clusters.json")):
              f"{c(o['flag_after_no_flag'], o['g_ci'])} | {' / '.join(f'{x:.2f}' for x in o['reflag_by_lag'])} | "
              f"{c(o['run_of_3_observed'], o['run_of_3_ci'])} | {o['run_of_3_independent']:.4f} | {o['run_of_3_markov']:.4f} | "
              f"{o['run_of_3_betabinomial']:.4f} | {o['implied_pi']:.3f} |")
-L += ["", "Reading: the re-flag rate does not fall with the lag (a memory of the last verdict would make it fall), "
-      "and a model in which each answer has its own flag rate (beta-binomial) predicts the run of three to within "
-      "0.01. Persistence here is a checker erring again on the same answer, not serial memory. The implied pi = "
+L += ["", "Reading: the re-flag rate does not fall from lag 1 to lag 3, as a memory of the last verdict would make it. At "
+      "lags 6 and 7, where few pairs remain, it is somewhat lower. A model in which each answer has its own flag rate "
+      "(beta-binomial) predicts the run of three to within 0.01. Persistence here is mainly a checker erring again on the "
+      "same answer, not serial memory. The implied pi = "
       "(r - f)/(1 - f) uses the f measured in the same run (matched temperature).", "",
       "Changed correct answer (`results/persist_changed_20261204-221916.json`): 27 false alarms by Llama 3.1 8B "
       "(temperature 0); 20 of them were on problems with at least one other correct solution, giving 31 ordered "
@@ -64,6 +66,30 @@ L += ["", "The pre-registered A2 criterion (alternative right in more than half 
       "## 6. The gpt-oss-120b arithmetic run", "",
       "`results/repeat_partial_groq_openai_gpt-oss-120b_20261208-142138.json` summarizes a run of gpt-oss-120b on "
       "the 276 arithmetic steps that the free daily limit stopped after 272 steps (1,088 asks, no false alarm). "
-      "It was not pre-registered and is not counted among the 34 experiments.", ""]
+      "It was pre-registered (`preregistration/PREREGISTRATION_persist_api.md`), but without a false alarm its "
+      "hypothesis could not be tested, so it is not counted among the 35 experiments.", ""]
+L += ["## 7. Distinct steps behind the re-flag counts in the GSM8K agent (`tools/distinct_steps.py`)", "",
+      "After a false alarm on a correct step, the agent runs the step again and asks the checker again. The counts of "
+      "experiment 1 replay saved verdicts on the same 100 problems in every run, so they come from a few dozen distinct "
+      "steps. In the last column every saved answer (step and attempt) counts once. The per-answer rates of section 1 "
+      "are the better measure.", "",
+      "| Checker | temperature | flagged again / rechecks | rate | distinct steps | rate, every saved answer once |",
+      "|---|---|---|---|---|---|"]
+for o in json.load(open("results/distinct_steps.json")):
+    L.append(f"| {o['checker']} | {o['temperature']:g} | {o['flagged_again']:,} / {o['rechecks']:,} | "
+             f"{100 * o['flagged_again'] / o['rechecks']:.1f}% | {o['distinct_steps']} | "
+             f"{100 * o['flagged_again_of_distinct'] / o['distinct_answers']:.1f}% ({o['distinct_answers']} answers) |")
+L += ["", "## 8. Failed tasks on the live tools, by cause (`tools/failures_by_cause.py`)", "",
+      "Percent of tasks, over the 200 seeds and four conditions of experiment 25. On these tools a retry returns the "
+      "same answer and the same verdict, so a flag that is not cross-checked fails the task. Most failures of the "
+      "retrying rule follow correct flags on wrong answers, not false alarms. Cross-checking fails a flagged task only "
+      "when the second service fails loudly at every attempt.", "",
+      "| Policy | failed | loud answer | correct flag on a wrong answer | false alarm | tasks on service B |",
+      "|---|---|---|---|---|---|"]
+for o in json.load(open("results/failures_by_cause.json")):
+    c = o["percent_of_tasks"]
+    L.append(f"| {o['name']} | {o['failed_percent']:.1f}% | {c['loud']:.1f}% | {c['correct flag']:.1f}% | {c['false alarm']:.1f}% | "
+             f"{100 * o['tasks_on_b'] / o['tasks']:.0f}% |")
+L += [""]
 open("docs/REVISION_ANALYSES.md", "w", encoding="utf-8").write("\n".join(L))
 print("\n".join(L[:30]))
