@@ -1,0 +1,206 @@
+[
+ {
+  "checker": "qwen2.5:1.5b",
+  "temperature": 0.0,
+  "policy": "always",
+  "name": "always check and retry",
+  "tasks": 4800,
+  "failed": 1486,
+  "failed_percent": 30.96,
+  "failed_by_last_answer": {
+   "loud": 106,
+   "correct flag": 92,
+   "false alarm": 1288
+  },
+  "share_of_failures_ending_on_a_false_alarm": 86.7,
+  "share_with_a_false_alarm": 97.4,
+  "share_with_three_false_alarms": 69.2
+ },
+ {
+  "checker": "qwen2.5:1.5b",
+  "temperature": 0.0,
+  "policy": "v4",
+  "name": "the retrying rule that expects repeats",
+  "tasks": 4800,
+  "failed": 38,
+  "failed_percent": 0.79,
+  "failed_by_last_answer": {
+   "loud": 8,
+   "correct flag": 4,
+   "false alarm": 26
+  },
+  "share_of_failures_ending_on_a_false_alarm": 68.4,
+  "share_with_a_false_alarm": 89.5,
+  "share_with_three_false_alarms": 57.9
+ },
+ {
+  "checker": "qwen2.5:1.5b",
+  "temperature": 0.0,
+  "policy": "v4_ind",
+  "name": "the retrying rule that assumes independent verdicts",
+  "tasks": 4800,
+  "failed": 236,
+  "failed_percent": 4.92,
+  "failed_by_last_answer": {
+   "loud": 17,
+   "correct flag": 17,
+   "false alarm": 202
+  },
+  "share_of_failures_ending_on_a_false_alarm": 85.6,
+  "share_with_a_false_alarm": 97.0,
+  "share_with_three_false_alarms": 78.4
+ },
+ {
+  "checker": "qwen2.5:1.5b",
+  "temperature": 0.7,
+  "policy": "always",
+  "name": "always check and retry",
+  "tasks": 4800,
+  "failed": 1284,
+  "failed_percent": 26.75,
+  "failed_by_last_answer": {
+   "loud": 60,
+   "correct flag": 78,
+   "false alarm": 1146
+  },
+  "share_of_failures_ending_on_a_false_alarm": 89.3,
+  "share_with_a_false_alarm": 97.5,
+  "share_with_three_false_alarms": 72.1
+ },
+ {
+  "checker": "qwen2.5:1.5b",
+  "temperature": 0.7,
+  "policy": "v4",
+  "name": "the retrying rule that expects repeats",
+  "tasks": 4800,
+  "failed": 28,
+  "failed_percent": 0.58,
+  "failed_by_last_answer": {
+   "loud": 4,
+   "correct flag": 0,
+   "false alarm": 24
+  },
+  "share_of_failures_ending_on_a_false_alarm": 85.7,
+  "share_with_a_false_alarm": 85.7,
+  "share_with_three_false_alarms": 85.7
+ },
+ {
+  "checker": "qwen2.5:1.5b",
+  "temperature": 0.7,
+  "policy": "v4_ind",
+  "name": "the retrying rule that assumes independent verdicts",
+  "tasks": 4800,
+  "failed": 212,
+  "failed_percent": 4.42,
+  "failed_by_last_answer": {
+   "loud": 14,
+   "correct flag": 15,
+   "false alarm": 183
+  },
+  "share_of_failures_ending_on_a_false_alarm": 86.3,
+  "share_with_a_false_alarm": 96.2,
+  "share_with_three_false_alarms": 80.7
+ },
+ {
+  "checker": "qwen2.5:3b",
+  "temperature": 0.0,
+  "policy": "always",
+  "name": "always check and retry",
+  "tasks": 4800,
+  "failed": 844,
+  "failed_percent": 17.58,
+  "failed_by_last_answer": {
+   "loud": 28,
+   "correct flag": 20,
+   "false alarm": 796
+  },
+  "share_of_failures_ending_on_a_false_alarm": 94.3,
+  "share_with_a_false_alarm": 98.6,
+  "share_with_three_false_alarms": 85.1
+ },
+ {
+  "checker": "qwen2.5:3b",
+  "temperature": 0.0,
+  "policy": "v4",
+  "name": "the retrying rule that expects repeats",
+  "tasks": 4800,
+  "failed": 64,
+  "failed_percent": 1.33,
+  "failed_by_last_answer": {
+   "loud": 6,
+   "correct flag": 2,
+   "false alarm": 56
+  },
+  "share_of_failures_ending_on_a_false_alarm": 87.5,
+  "share_with_a_false_alarm": 90.6,
+  "share_with_three_false_alarms": 75.0
+ },
+ {
+  "checker": "qwen2.5:3b",
+  "temperature": 0.0,
+  "policy": "v4_ind",
+  "name": "the retrying rule that assumes independent verdicts",
+  "tasks": 4800,
+  "failed": 274,
+  "failed_percent": 5.71,
+  "failed_by_last_answer": {
+   "loud": 14,
+   "correct flag": 10,
+   "false alarm": 250
+  },
+  "share_of_failures_ending_on_a_false_alarm": 91.2,
+  "share_with_a_false_alarm": 97.4,
+  "share_with_three_false_alarms": 77.4
+ },
+ {
+  "checker": "qwen2.5:3b",
+  "temperature": 0.7,
+  "policy": "always",
+  "name": "always check and retry",
+  "tasks": 4800,
+  "failed": 828,
+  "failed_percent": 17.25,
+  "failed_by_last_answer": {
+   "loud": 16,
+   "correct flag": 14,
+   "false alarm": 798
+  },
+  "share_of_failures_ending_on_a_false_alarm": 96.4,
+  "share_with_a_false_alarm": 99.3,
+  "share_with_three_false_alarms": 87.0
+ },
+ {
+  "checker": "qwen2.5:3b",
+  "temperature": 0.7,
+  "policy": "v4",
+  "name": "the retrying rule that expects repeats",
+  "tasks": 4800,
+  "failed": 49,
+  "failed_percent": 1.02,
+  "failed_by_last_answer": {
+   "loud": 5,
+   "correct flag": 1,
+   "false alarm": 43
+  },
+  "share_of_failures_ending_on_a_false_alarm": 87.8,
+  "share_with_a_false_alarm": 87.8,
+  "share_with_three_false_alarms": 79.6
+ },
+ {
+  "checker": "qwen2.5:3b",
+  "temperature": 0.7,
+  "policy": "v4_ind",
+  "name": "the retrying rule that assumes independent verdicts",
+  "tasks": 4800,
+  "failed": 281,
+  "failed_percent": 5.85,
+  "failed_by_last_answer": {
+   "loud": 9,
+   "correct flag": 7,
+   "false alarm": 265
+  },
+  "share_of_failures_ending_on_a_false_alarm": 94.3,
+  "share_with_a_false_alarm": 97.2,
+  "share_with_three_false_alarms": 84.0
+ }
+]

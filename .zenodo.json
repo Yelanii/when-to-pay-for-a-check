@@ -1,11 +1,12 @@
 {
-  "title": "When to Pay for a Check: code, data and pre-registered experiments",
+  "title": "When to Pay for a Check: Repeated False Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradation (Code and Data)",
   "upload_type": "software",
-  "description": "Code, data, cached model outputs, pre-registrations and raw results for the article \"When to Pay for a Check: Repeated False Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradation\". It contains a simulator of priced tools that degrade silently, live tool services backed by small local models, a per-call rule that decides when to check, how to resolve a flag and when to switch tools, every baseline, the analysis code, and a script (reproduce_paper.py) that replays the reported experiments. Everything runs on a CPU. The source code is released under the MIT License. Data files keep the licences of their sources: GSM8K (MIT) and FreshQA-derived files (Apache-2.0). CostBench task routes are not included, because CostBench has no licence file; tools/costbench_routes.py rebuilds them from the public CostBench repository.",
+  "description": "<p>Code and data archive for the manuscript:</p><p>\"When to Pay for a Check: Repeated False Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradation.\"</p><p>This version contains the source code, the tool simulator, the pre-registration files, the cached model outputs, the raw results, the analysis scripts, and the replay script for the 35 experiments in the manuscript.</p><p>The experiments use a simulator, CostBench tasks, a GSM8K math agent, FreshQA questions, and live model-backed tools. The saved results can be replayed without a GPU or an API key.</p><p>The results show that LLM checkers repeat most of their false alarms on an identical answer, and that the value of monitoring a cheap tool depends on how much each call reveals about a degradation. They do not show that the proposed decision rule is generally better than simpler policies.</p><p>GSM8K and FreshQA data are included under their own licenses. CostBench task routes are not redistributed. A script in the archive rebuilds them from the public CostBench repository.</p><p>Version 1.5.2 matches this manuscript.</p>",
   "creators": [
     {
       "name": "Hanwella, Yelani",
-      "affiliation": "School of Computing, Informatics Institute of Technology (IIT), Colombo, Sri Lanka"
+      "affiliation": "School of Computing, Informatics Institute of Technology (IIT), Colombo, Sri Lanka",
+      "orcid": "0009-0005-8208-9479"
     }
   ],
   "license": "MIT",

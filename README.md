@@ -33,14 +33,16 @@ the one API-served model (gpt-oss-120b on Groq) are saved, and only collecting t
 - Five LLM checkers (1.5B to 120B parameters) re-flagged 68 to 89% of their own false alarms on an identical answer, even
   when sampling, and two of the three checkers with enough false alarms to test also re-flagged a different correct
   answer (34 and 58%, Study C). This persistence makes check-and-retry more expensive. In the GSM8K agent, always
-  checking and retrying failed 17 to 31% of tasks. On the live model-backed tools, where a retry returns the same
-  answer, the retrying rule failed 21% of tasks, mostly after correct flags on wrong answers, against 4.5% when every
-  answer was checked and every flag was resolved by cross-checking on a second tool.
+  checking and retrying failed 17 to 31% of tasks, and 87 to 96% of these failures ended on a false alarm. On the live
+  model-backed tools, where a retry returns the same answer, the retrying rule failed 21% of tasks, mostly after correct
+  flags on wrong answers, against 4.5% when every answer was checked and every flag was resolved by cross-checking on a
+  second tool.
 - Cross-checking worked when the second model was clearly more accurate; a follow-up pointed to accuracy rather
   than model family.
 - Whether monitoring a cheap tool beats buying a reliable one depends on how much each call reveals about a
   degradation. In a pre-registered test, removing loud failures raised the reliable tool's break-even premium from
-  33 to 67%, whereas a much weaker checker raised it only to 43%.
+  about 33 to about 67%, whereas a much weaker checker raised it only to about 43%
+  ([docs/REVISION_ANALYSES.md](docs/REVISION_ANALYSES.md), section 10, gives the intervals).
 - The rule stayed within 1.6% of the same rule given the checker's true error rates on the simulator, CostBench and
   the GSM8K agent. It also held up under shared mistakes, comparison errors, gradual decline and a changing checker.
 - The rule did not always win. On FreshQA, where checks revealed little, it cost 12% more than buying the fresher tool.
@@ -157,8 +159,9 @@ metadata of this repository.
 
 ## Citation
 
-**Version that matches the article: release v1.5.1**
-DOI: [10.5281/zenodo.25225688](https://doi.org/10.5281/zenodo.25225688)
+**Version that matches the article: release v1.5.2.** The DOI
+[10.5281/zenodo.24435387](https://doi.org/10.5281/zenodo.24435387) always opens the newest release on Zenodo. The DOI of
+release v1.5.2 itself is given there and in the article.
 
 To cite the article:
 
@@ -170,20 +173,20 @@ Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradat
 To cite this code and data:
 
 ```
-Y. Hanwella, "When to Pay for a Check: Code, Data and Pre-Registered Experiments," Zenodo, release v1.5.1, 2026,
-doi: 10.5281/zenodo.25225688.
+Y. Hanwella, "When to pay for a check," Zenodo, release v1.5.2, 2026, doi: 10.5281/zenodo.24435387.
 ```
 
 | Release | DOI | Status |
 |---|---|---|
-| **v1.5.1** | [10.5281/zenodo.25225688](https://doi.org/10.5281/zenodo.25225688) | **Matches the article** (35 experiments, 104 hypotheses) |
+| **v1.5.2** | on the page of [all versions](https://doi.org/10.5281/zenodo.24435387) | **Matches the article** (35 experiments, 104 hypotheses) |
+| v1.5.1 | 10.5281/zenodo.25225688 | Superseded: same experiments and results, with older documentation and without the scripts named below |
 | v1.5.0 | 10.5281/zenodo.25223653 | Superseded: same code and results, without the cross-experiment correction script |
 | v1.0.0 to v1.4.0 | - | Withdrawn |
 | All versions | [10.5281/zenodo.24435387](https://doi.org/10.5281/zenodo.24435387) | Always resolves to the newest release |
 
-Changes on the `main` branch since v1.5.1: the documentation was corrected to match the article, and three analysis
-scripts were added with their output (`tools/repeated_experiments.py`, `tools/distinct_steps.py` and
-`tools/failures_by_cause.py`). The code of the experiments, the data and the results of the experiments did not change.
+New in v1.5.2: the documentation matches the article, and five analysis scripts were added with their output
+(`tools/repeated_experiments.py`, `tools/distinct_steps.py`, `tools/failures_by_cause.py`, `tools/gsm8k_failures.py` and
+`tools/break_even_intervals.py`). The code of the experiments, the data and the results of the experiments did not change.
 
 ## Contact
 

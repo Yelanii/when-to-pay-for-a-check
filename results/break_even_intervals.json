@@ -1,0 +1,131 @@
+{
+ "resamples": 20000,
+ "settings": [
+  {
+   "detectability": "high",
+   "rho": 0.5,
+   "break_even": 33.3,
+   "ci95": [
+    20.7,
+    42.0
+   ],
+   "resamples_above_the_grid": 0
+  },
+  {
+   "detectability": "mid",
+   "rho": 0.5,
+   "break_even": 40.4,
+   "ci95": [
+    27.3,
+    50.4
+   ],
+   "resamples_above_the_grid": 0
+  },
+  {
+   "detectability": "low",
+   "rho": 0.5,
+   "break_even": 43.2,
+   "ci95": [
+    30.0,
+    53.7
+   ],
+   "resamples_above_the_grid": 0
+  },
+  {
+   "detectability": "high",
+   "rho": 0.0,
+   "break_even": 67.3,
+   "ci95": [
+    58.6,
+    75.3
+   ],
+   "resamples_above_the_grid": 0
+  },
+  {
+   "detectability": "mid",
+   "rho": 0.0,
+   "break_even": 75.4,
+   "ci95": [
+    67.1,
+    82.4
+   ],
+   "resamples_above_the_grid": 0
+  },
+  {
+   "detectability": "low",
+   "rho": 0.0,
+   "break_even": 83.8,
+   "ci95": [
+    74.7,
+    92.9
+   ],
+   "resamples_above_the_grid": 13
+  }
+ ],
+ "paired_differences": [
+  {
+   "first": [
+    "low",
+    0.5
+   ],
+   "second": [
+    "high",
+    0.5
+   ],
+   "meaning": "weak checker instead of a good one, with loud failures",
+   "difference": 9.9,
+   "ci95": [
+    5.4,
+    15.3
+   ]
+  },
+  {
+   "first": [
+    "high",
+    0.0
+   ],
+   "second": [
+    "high",
+    0.5
+   ],
+   "meaning": "no loud failures instead of half of them, good checker",
+   "difference": 34.0,
+   "ci95": [
+    25.0,
+    46.5
+   ]
+  },
+  {
+   "first": [
+    "high",
+    0.0
+   ],
+   "second": [
+    "low",
+    0.5
+   ],
+   "meaning": "no loud failures (good checker) against a weak checker (with loud failures)",
+   "difference": 24.1,
+   "ci95": [
+    12.2,
+    37.0
+   ]
+  },
+  {
+   "first": [
+    "low",
+    0.0
+   ],
+   "second": [
+    "high",
+    0.0
+   ],
+   "meaning": "weak checker instead of a good one, without loud failures",
+   "difference": 16.5,
+   "ci95": [
+    9.0,
+    24.6
+   ]
+  }
+ ]
+}

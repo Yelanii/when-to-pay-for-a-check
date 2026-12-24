@@ -138,7 +138,9 @@ replayed from the saved answers without Ollama by setting `EREPLAN_REPLAY=1`; St
 | Live tools: cheapest policy over the loss weights (follow-up, not pre-registered) | `python tools/live_resample.py weights` |
 | First and second results of the 14 repeated experiments (Section VI-E) | `python tools/repeated_experiments.py` |
 | Distinct steps behind the re-flag counts in the GSM8K agent (Section VII-B1, not pre-registered) | `python tools/distinct_steps.py` |
+| GSM8K agent: failed tasks by cause (Section VII-B1, not pre-registered) | `python tools/gsm8k_failures.py` |
 | Live tools: failed tasks by cause (Section VII-D, not pre-registered) | `python tools/failures_by_cause.py` |
+| Intervals of the break-even premiums (Section VII-A2, not pre-registered) | `python tools/break_even_intervals.py` |
 | gpt-oss-120b on GSM8K arithmetic steps (pre-registered, stopped early by the free daily limit, not counted; saved answers, no new calls) | `python tools/repeat_partial.py --model qwen2.5:1.5b --judge-model groq:openai/gpt-oss-120b --cal-n 300 --k 4 --temps 0.7` |
 
 ## 5. Development seeds

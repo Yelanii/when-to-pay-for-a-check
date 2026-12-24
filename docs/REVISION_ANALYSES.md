@@ -73,3 +73,44 @@ Percent of tasks, over the 200 seeds and four conditions of experiment 25. On th
 | always check and retry | 10.7% | 5.1% | 4.9% | 0.7% | 77% |
 | cross-check every call | 4.5% | 3.1% | 1.5% | 0.0% | 0% |
 | never check | 3.2% | 3.2% | 0.0% | 0.0% | 3% |
+
+## 9. Failed tasks in the GSM8K agent, by cause (`tools/gsm8k_failures.py`)
+
+Percent of tasks in experiment 1, 4,800 tasks per row. A task fails when all three attempts at one of its steps fail loudly or are flagged. Each failed task is counted under its last answer. All 480 runs were repeated from the answer cache and matched their saved losses. Always checking and retrying failed mostly on false alarms: 87 to 96% of its failed tasks ended on one, and 97 to 99% had at least one on the failed step.
+
+| Checker | Temperature | Policy | failed | loud answer | correct flag on a wrong answer | false alarm | failures that ended on a false alarm |
+|---|---|---|---|---|---|---|---|
+| qwen2.5:1.5b | 0 | always check and retry | 31.0% | 2.2% | 1.9% | 26.8% | 1,288 of 1,486 (87%) |
+| qwen2.5:1.5b | 0 | the retrying rule that expects repeats | 0.8% | 0.2% | 0.1% | 0.5% | 26 of 38 (68%) |
+| qwen2.5:1.5b | 0 | the retrying rule that assumes independent verdicts | 4.9% | 0.4% | 0.4% | 4.2% | 202 of 236 (86%) |
+| qwen2.5:1.5b | 0.7 | always check and retry | 26.8% | 1.2% | 1.6% | 23.9% | 1,146 of 1,284 (89%) |
+| qwen2.5:1.5b | 0.7 | the retrying rule that expects repeats | 0.6% | 0.1% | 0.0% | 0.5% | 24 of 28 (86%) |
+| qwen2.5:1.5b | 0.7 | the retrying rule that assumes independent verdicts | 4.4% | 0.3% | 0.3% | 3.8% | 183 of 212 (86%) |
+| qwen2.5:3b | 0 | always check and retry | 17.6% | 0.6% | 0.4% | 16.6% | 796 of 844 (94%) |
+| qwen2.5:3b | 0 | the retrying rule that expects repeats | 1.3% | 0.1% | 0.0% | 1.2% | 56 of 64 (88%) |
+| qwen2.5:3b | 0 | the retrying rule that assumes independent verdicts | 5.7% | 0.3% | 0.2% | 5.2% | 250 of 274 (91%) |
+| qwen2.5:3b | 0.7 | always check and retry | 17.2% | 0.3% | 0.3% | 16.6% | 798 of 828 (96%) |
+| qwen2.5:3b | 0.7 | the retrying rule that expects repeats | 1.0% | 0.1% | 0.0% | 0.9% | 43 of 49 (88%) |
+| qwen2.5:3b | 0.7 | the retrying rule that assumes independent verdicts | 5.9% | 0.2% | 0.1% | 5.5% | 265 of 281 (94%) |
+
+## 10. How sure the break-even premiums are (`tools/break_even_intervals.py`)
+
+Experiment 18, tool A always degrades. The break-even premium is the extra price of tool B above which the rule is cheaper than buying B. It is read off the mean losses of the 20 seeds, with a straight line between the tested premiums. Intervals: 95%, from 20,000 resamples of the 20 seeds, the same seeds for every setting. They describe these seeds and this grid. The spread between single seeds is wider and is given in [MONITORING_DECOMPOSITION.md](MONITORING_DECOMPOSITION.md).
+
+| Checker (q, f) | Share of loud failures | Break-even premium | 95% interval |
+|---|---|---|---|
+| high (0.95, 0.15) | 0.5 | +33.3% | 20.7 to 42.0 |
+| mid (0.85, 0.35) | 0.5 | +40.4% | 27.3 to 50.4 |
+| low (0.80, 0.55) | 0.5 | +43.2% | 30.0 to 53.7 |
+| high (0.95, 0.15) | 0 | +67.3% | 58.6 to 75.3 |
+| mid (0.85, 0.35) | 0 | +75.4% | 67.1 to 82.4 |
+| low (0.80, 0.55) | 0 | +83.8% | 74.7 to 92.9 |
+
+| Paired difference on the same seeds | Points | 95% interval |
+|---|---|---|
+| weak checker instead of a good one, with loud failures | 9.9 | 5.4 to 15.3 |
+| no loud failures instead of half of them, good checker | 34.0 | 25.0 to 46.5 |
+| no loud failures (good checker) against a weak checker (with loud failures) | 24.1 | 12.2 to 37.0 |
+| weak checker instead of a good one, without loud failures | 16.5 | 9.0 to 24.6 |
+
+Reading: every interval of a difference lies above zero, so the order holds on these seeds: a weaker checker raises the premium, and losing the loud failures raises it more. In the last setting (low, no loud failures) 13 of the 20,000 resamples had no break-even below the largest tested premium (+100%) and were counted as 100.

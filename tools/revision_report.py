@@ -1,7 +1,8 @@
 """Writes docs/REVISION_ANALYSES.md from the saved outputs of the analyses added in revision (December 2026):
 results/persistence_clusters.json (tools/persistence_clusters.py), results/crosscheck_tables.json
 (tools/crosscheck_tables.py), results/distinct_steps.json (tools/distinct_steps.py), results/failures_by_cause.json
-(tools/failures_by_cause.py), the live-tool reports and the agent_live constants. No model is called.
+(tools/failures_by_cause.py), results/gsm8k_failures.json (tools/gsm8k_failures.py), results/break_even_intervals.json
+(tools/break_even_intervals.py), the live-tool reports and the agent_live constants. No model is called.
 Run:  python tools/revision_report.py
 """
 import json, os, sys
@@ -90,6 +91,38 @@ for o in json.load(open("results/failures_by_cause.json")):
     c = o["percent_of_tasks"]
     L.append(f"| {o['name']} | {o['failed_percent']:.1f}% | {c['loud']:.1f}% | {c['correct flag']:.1f}% | {c['false alarm']:.1f}% | "
              f"{100 * o['tasks_on_b'] / o['tasks']:.0f}% |")
-L += [""]
+L += ["", "## 9. Failed tasks in the GSM8K agent, by cause (`tools/gsm8k_failures.py`)", "",
+      "Percent of tasks in experiment 1, 4,800 tasks per row. A task fails when all three attempts at one of its steps "
+      "fail loudly or are flagged. Each failed task is counted under its last answer. All 480 runs were repeated from the "
+      "answer cache and matched their saved losses. Always checking and retrying failed mostly on false alarms: 87 to 96% "
+      "of its failed tasks ended on one, and 97 to 99% had at least one on the failed step.", "",
+      "| Checker | Temperature | Policy | failed | loud answer | correct flag on a wrong answer | false alarm | "
+      "failures that ended on a false alarm |",
+      "|---|---|---|---|---|---|---|---|"]
+for o in json.load(open("results/gsm8k_failures.json")):
+    c, n = o["failed_by_last_answer"], o["tasks"]
+    L.append(f"| {o['checker']} | {o['temperature']:g} | {o['name']} | {100 * o['failed'] / n:.1f}% | "
+             f"{100 * c['loud'] / n:.1f}% | {100 * c['correct flag'] / n:.1f}% | {100 * c['false alarm'] / n:.1f}% | "
+             f"{c['false alarm']:,} of {o['failed']:,} ({100 * c['false alarm'] / o['failed']:.0f}%) |")
+be = json.load(open("results/break_even_intervals.json"))
+rates = {"high": "0.95, 0.15", "mid": "0.85, 0.35", "low": "0.80, 0.55"}
+L += ["", "## 10. How sure the break-even premiums are (`tools/break_even_intervals.py`)", "",
+      "Experiment 18, tool A always degrades. The break-even premium is the extra price of tool B above which the rule is "
+      "cheaper than buying B. It is read off the mean losses of the 20 seeds, with a straight line between the tested "
+      "premiums. Intervals: 95%, from 20,000 resamples of the 20 seeds, the same seeds for every setting. They describe "
+      "these seeds and this grid. The spread between single seeds is wider and is given in "
+      "[MONITORING_DECOMPOSITION.md](MONITORING_DECOMPOSITION.md).", "",
+      "| Checker (q, f) | Share of loud failures | Break-even premium | 95% interval |",
+      "|---|---|---|---|"]
+for o in be["settings"]:
+    L.append(f"| {o['detectability']} ({rates[o['detectability']]}) | {o['rho']:g} | +{o['break_even']:.1f}% | "
+             f"{o['ci95'][0]:.1f} to {o['ci95'][1]:.1f} |")
+L += ["", "| Paired difference on the same seeds | Points | 95% interval |", "|---|---|---|"]
+for o in be["paired_differences"]:
+    L.append(f"| {o['meaning']} | {o['difference']:.1f} | {o['ci95'][0]:.1f} to {o['ci95'][1]:.1f} |")
+L += ["", "Reading: every interval of a difference lies above zero, so the order holds on these seeds: a weaker checker "
+      "raises the premium, and losing the loud failures raises it more. In the last setting (low, no loud failures) "
+      f"{be['settings'][-1]['resamples_above_the_grid']} of the {be['resamples']:,} resamples had no break-even below the "
+      "largest tested premium (+100%) and were counted as 100.", ""]
 open("docs/REVISION_ANALYSES.md", "w", encoding="utf-8").write("\n".join(L))
 print("\n".join(L[:30]))

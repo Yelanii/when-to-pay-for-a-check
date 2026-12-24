@@ -1,7 +1,7 @@
 # The 35 pre-registered experiments of the article
 
 This file maps every pre-registered experiment reported in the article to its plan, seeds, hypotheses and saved
-results. It matches the article version with **35 experiments, 104 hypotheses (76 confirmed)** and release **v1.5.1**.
+results. It matches the article version with **35 experiments, 104 hypotheses (76 confirmed)** and release **v1.5.2**.
 [PREREG_TIMELINE.md](PREREG_TIMELINE.md) shows, for each experiment, when its pre-registration was committed relative to
 its run, with a hash of its saved results.
 
