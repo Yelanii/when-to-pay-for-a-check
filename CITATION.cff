@@ -7,8 +7,11 @@ authors:
     given-names: Yelani
     affiliation: "School of Computing, Informatics Institute of Technology (IIT), Colombo, Sri Lanka"
     orcid: "https://orcid.org/0009-0005-8208-9479"
-doi: "10.5281/zenodo.24435387"
+doi: "10.5281/zenodo.25595626"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25595626"
+    description: "Release v1.5.2, the version that matches the article"
   - type: doi
     value: "10.5281/zenodo.24435387"
     description: "All versions (resolves to the latest release)"

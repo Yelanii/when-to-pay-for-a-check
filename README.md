@@ -159,9 +159,8 @@ metadata of this repository.
 
 ## Citation
 
-**Version that matches the article: release v1.5.2.** The DOI
-[10.5281/zenodo.24435387](https://doi.org/10.5281/zenodo.24435387) always opens the newest release on Zenodo. The DOI of
-release v1.5.2 itself is given there and in the article.
+**Version that matches the article: release v1.5.2**
+DOI: [10.5281/zenodo.25595626](https://doi.org/10.5281/zenodo.25595626)
 
 To cite the article:
 
@@ -173,15 +172,15 @@ Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradat
 To cite this code and data:
 
 ```
-Y. Hanwella, "When to pay for a check," Zenodo, release v1.5.2, 2026, doi: 10.5281/zenodo.24435387.
+Y. Hanwella, "When to pay for a check," Zenodo, release v1.5.2, 2026, doi: 10.5281/zenodo.25595626.
 ```
 
 | Release | DOI | Status |
 |---|---|---|
-| **v1.5.2** | on the page of [all versions](https://doi.org/10.5281/zenodo.24435387) | **Matches the article** (35 experiments, 104 hypotheses) |
+| **v1.5.2** | [10.5281/zenodo.25595626](https://doi.org/10.5281/zenodo.25595626) | **Matches the article** (35 experiments, 104 hypotheses) |
 | v1.5.1 | 10.5281/zenodo.25225688 | Superseded: same experiments and results, with older documentation and without the scripts named below |
 | v1.5.0 | 10.5281/zenodo.25223653 | Superseded: same code and results, without the cross-experiment correction script |
-| v1.0.0 to v1.4.0 | - | Withdrawn |
+| v1.0.0 to v1.4.0 | - | Superseded, kept on GitHub for the record only |
 | All versions | [10.5281/zenodo.24435387](https://doi.org/10.5281/zenodo.24435387) | Always resolves to the newest release |
 
 New in v1.5.2: the documentation matches the article, and five analysis scripts were added with their output
