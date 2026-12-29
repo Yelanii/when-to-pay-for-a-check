@@ -162,8 +162,8 @@ metadata of this repository.
 
 ## Citation
 
-**Version that matches the article: release v1.5.2**
-DOI: [10.5281/zenodo.25595626](https://doi.org/10.5281/zenodo.25595626)
+**Version that matches the article: release v1.5.3**
+DOI: [10.5281/zenodo.24435387](https://doi.org/10.5281/zenodo.24435387) (all versions, always opens the newest release)
 
 To cite the article:
 
@@ -175,23 +175,23 @@ Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradat
 To cite this code and data:
 
 ```
-Y. Hanwella, "When to pay for a check," Zenodo, release v1.5.2, 2026, doi: 10.5281/zenodo.25595626.
+Y. Hanwella, "When to pay for a check," Zenodo, release v1.5.3, 2026, doi: 10.5281/zenodo.24435387.
 ```
 
 | Release | DOI | Status |
 |---|---|---|
-| **v1.5.2** | [10.5281/zenodo.25595626](https://doi.org/10.5281/zenodo.25595626) | **Matches the article** (35 experiments, 104 hypotheses) |
-| v1.5.1 | 10.5281/zenodo.25225688 | Superseded: same experiments and results, with older documentation and without the scripts named below |
+| **v1.5.3** | newest release on Zenodo | **Matches the article** (35 experiments, 104 hypotheses) |
+| v1.5.2 | 10.5281/zenodo.25595626 | Superseded: same experiments and results, without the analysis script named below |
+| v1.5.1 | 10.5281/zenodo.25225688 | Superseded: same experiments and results, with older documentation and without the analysis scripts of v1.5.2 |
 | v1.5.0 | 10.5281/zenodo.25223653 | Superseded: same code and results, without the cross-experiment correction script |
 | v1.0.0 to v1.4.0 | - | Superseded, kept on GitHub for the record only |
 | All versions | [10.5281/zenodo.24435387](https://doi.org/10.5281/zenodo.24435387) | Always resolves to the newest release |
 
-New in v1.5.2: the documentation matches the article, and five analysis scripts were added with their output
-(`tools/repeated_experiments.py`, `tools/distinct_steps.py`, `tools/failures_by_cause.py`, `tools/gsm8k_failures.py` and
-`tools/break_even_intervals.py`). The code of the experiments, the data and the results of the experiments did not change.
+New in v1.5.3: `tools/same_switch_test.py` with its output `results/same_switch_test.json` (Sections VII-A2, VII-C5 and
+VII-E of the article). The code of the experiments, the data and the earlier results did not change.
 
-Added on GitHub after v1.5.2: `tools/same_switch_test.py` with its output `results/same_switch_test.json` (Sections
-VII-A2, VII-C5 and VII-E of the article). No experiment, data file or earlier result changed.
+New in v1.5.2: five analysis scripts with their output (`tools/repeated_experiments.py`, `tools/distinct_steps.py`,
+`tools/failures_by_cause.py`, `tools/gsm8k_failures.py` and `tools/break_even_intervals.py`).
 
 ## Contact
 
