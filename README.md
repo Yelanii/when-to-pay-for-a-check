@@ -47,7 +47,9 @@ the one API-served model (gpt-oss-120b on Groq) are saved, and only collecting t
   the GSM8K agent. It also held up under shared mistakes, comparison errors, gradual decline and a changing checker.
 - The rule did not always win. On FreshQA, where checks revealed little, it cost 12% more than buying the fresher tool.
   On live tools, even with labeled calibration, it was only 0.5% cheaper than never checking, and cross-checking every
-  call had a lower mean loss.
+  call had a lower mean loss. On the simulator, never checking cost about as much as the rule, or slightly less, once it
+  used the rule's switch test; paid checks lowered the loss where no failure was loud
+  ([docs/REVISION_ANALYSES.md](docs/REVISION_ANALYSES.md), section 11).
 - Thirty-five experiments were pre-registered, with 104 hypotheses: 46 of the 60 core hypotheses and 30 of the 44
   follow-up hypotheses were confirmed. Fourteen of these experiments repeat earlier runs, with the first results already
   seen, and only the second results are counted ([docs/REPEATED_EXPERIMENTS.md](docs/REPEATED_EXPERIMENTS.md) shows both).
@@ -186,6 +188,9 @@ Y. Hanwella, "When to pay for a check," Zenodo, release v1.5.2, 2026, doi: 10.52
 New in v1.5.2: the documentation matches the article, and five analysis scripts were added with their output
 (`tools/repeated_experiments.py`, `tools/distinct_steps.py`, `tools/failures_by_cause.py`, `tools/gsm8k_failures.py` and
 `tools/break_even_intervals.py`). The code of the experiments, the data and the results of the experiments did not change.
+
+Added on GitHub after v1.5.2: `tools/same_switch_test.py` with its output `results/same_switch_test.json` (Section VII-C5
+of the article). No experiment, data file or earlier result changed.
 
 ## Contact
 

@@ -114,3 +114,52 @@ Experiment 18, tool A always degrades. The break-even premium is the extra price
 | weak checker instead of a good one, without loud failures | 16.5 | 9.0 to 24.6 |
 
 Reading: every interval of a difference lies above zero, so the order holds on these seeds: a weaker checker raises the premium, and losing the loud failures raises it more. In the last setting (low, no loud failures) 13 of the 20,000 resamples had no break-even below the largest tested premium (+100%) and were counted as 100.
+
+## 11. The simple baselines with the rule's switch test (`tools/same_switch_test.py`)
+
+In every experiment, never check, always check and retry, and cross-check every call switch tools on price per success alone. They leave out the cost of wrong answers, use the last 30 calls, and look only at the rest of the current task. The rule's switch line (Section V-B of the article) counts wrong answers, uses the last 60 calls, and looks up to 50 calls ahead. A gap between the rule and one of these baselines therefore mixes the checks with the switch test. Here the baselines use the rule's switch line, window, and horizon, on the same seeds and conditions (on CostBench, the same line and window). The rule and the retrying rules were not rerun. Not pre-registered. Intervals: 95%, from 10,000 resamples of the seeds. Negative: the rule is cheaper.
+
+| Experiment (seeds) | Baseline | Own switch test (article) | Rule's switch test | The rule | Rule against the baseline with its switch test [95%] | two-sided p | Rule cheaper on |
+|---|---|---|---|---|---|---|---|
+| Label-free rule, simulator (8200-8219) | never check | 159.5 | 145.0 | 144.8 (no labels) | -0.1% [-0.6, +0.4] | 0.22 | 13 of 20 seeds |
+| Label-free rule, simulator (8200-8219) | always check and retry | 173.0 | 179.5 | 144.8 (no labels) | -19.4% [-20.3, -18.4] | 1.9e-06 | 20 of 20 seeds |
+| Label-free rule, simulator (8200-8219) | cross-check every call | 157.5 | 156.6 | 144.8 (no labels) | -7.6% [-8.6, -6.5] | 1.9e-06 | 20 of 20 seeds |
+| Published methods (8300-8319) | never check | 162.8 | 148.0 | 147.6 (no labels) | -0.3% [-0.9, +0.3] | 0.28 | 12 of 20 seeds |
+| Published methods (8300-8319) | always check and retry | 174.3 | 181.3 | 147.6 (no labels) | -18.6% [-19.6, -17.7] | 1.9e-06 | 20 of 20 seeds |
+| Published methods (8300-8319) | cross-check every call | 158.8 | 158.6 | 147.6 (no labels) | -7.0% [-8.0, -6.0] | 1.9e-06 | 20 of 20 seeds |
+| Any tool can degrade (8700-8719) | never check | 147.4 | 143.3 | 146.8 (with retesting) | +2.5% [+1.3, +3.9] | 0.00039 | 2 of 20 seeds |
+| Any tool can degrade (8700-8719) | cross-check every call | 171.0 | 172.0 | 146.8 (with retesting) | -14.6% [-16.2, -13.1] | 1.9e-06 | 20 of 20 seeds |
+| Monitoring vs buying (8800-8819) | never check | 160.7 | 150.3 | 153.0 (with retesting) | +1.8% [+1.3, +2.3] | 3.8e-06 | 1 of 20 seeds |
+| Gradual decline and checker drift (9600-9619), gradual decline | never check | 168.2 | 149.7 | 148.9 (no labels) | -0.6% [-1.2, -0.0] | 0.11 | 13 of 20 seeds |
+| Gradual decline and checker drift (9600-9619), gradual decline | cross-check every call | 166.6 | 167.1 | 148.9 (no labels) | -10.9% [-11.9, -9.8] | 1.9e-06 | 20 of 20 seeds |
+| Gradual decline and checker drift (9600-9619), checker changes | never check | 168.7 | 150.1 | 150.1 (no labels) | +0.0% [-0.5, +0.5] | 0.57 | 9 of 20 seeds |
+| Gradual decline and checker drift (9600-9619), checker changes | cross-check every call | 165.0 | 159.8 | 150.1 (no labels) | -6.1% [-7.4, -4.8] | 1.9e-06 | 20 of 20 seeds |
+| Detectability and the boundary (9200-9219), half of failures loud, checker (0.95, 0.15) | never check | - | 150.4 | 153.2 (with retesting) | +1.9% [+0.9, +2.8] | 0.0023 | 5 of 20 seeds |
+| Detectability and the boundary (9200-9219), half of failures loud, checker (0.85, 0.35) | never check | - | 150.4 | 154.8 (with retesting) | +3.0% [+2.1, +3.8] | 1.9e-06 | 0 of 20 seeds |
+| Detectability and the boundary (9200-9219), half of failures loud, checker (0.80, 0.55) | never check | - | 150.4 | 155.9 (with retesting) | +3.6% [+2.8, +4.5] | 1.9e-06 | 0 of 20 seeds |
+| Detectability and the boundary (9200-9219), no failures loud, checker (0.95, 0.15) | never check | - | 214.9 | 188.3 (with retesting) | -12.4% [-14.8, -9.9] | 1.9e-06 | 20 of 20 seeds |
+| Detectability and the boundary (9200-9219), no failures loud, checker (0.85, 0.35) | never check | - | 214.9 | 193.3 (with retesting) | -10.1% [-12.6, -7.5] | 1.9e-06 | 20 of 20 seeds |
+| Detectability and the boundary (9200-9219), no failures loud, checker (0.80, 0.55) | never check | - | 214.9 | 196.1 (with retesting) | -8.8% [-11.3, -6.1] | 8.2e-05 | 17 of 20 seeds |
+| CostBench, check at 15% (8340-8357) | never check | 114.3 | 112.9 | 111.7 (no labels) | -1.1% [-1.5, -0.7] | 7.6e-06 | 18 of 18 seeds |
+| CostBench, check at 15% (8340-8357) | always check and retry | 134.9 | 135.9 | 111.7 (no labels) | -17.8% [-18.9, -16.7] | 7.6e-06 | 18 of 18 seeds |
+| CostBench, check at 15% (8340-8357) | cross-check every call | 124.9 | 123.8 | 111.7 (no labels) | -9.8% [-10.6, -9.0] | 7.6e-06 | 18 of 18 seeds |
+| CostBench, check at 5% (8360-8377) | never check | 112.8 | 111.9 | 109.9 (no labels) | -1.8% [-2.2, -1.4] | 7.6e-06 | 18 of 18 seeds |
+| CostBench, check at 5% (8360-8377) | always check and retry | 124.4 | 126.2 | 109.9 (no labels) | -12.9% [-14.6, -11.3] | 7.6e-06 | 18 of 18 seeds |
+| CostBench, check at 5% (8360-8377) | cross-check every call | 115.9 | 115.7 | 109.9 (no labels) | -5.0% [-6.2, -3.9] | 1.5e-05 | 17 of 18 seeds |
+| CostBench, real-checker rates (8400-8417) | never check | 113.7 | 112.5 | 111.4 (no labels) | -1.0% [-1.3, -0.7] | 1.5e-05 | 17 of 18 seeds |
+| CostBench, real-checker rates (8400-8417) | always check and retry | 172.4 | 186.4 | 111.4 (no labels) | -40.2% [-41.8, -38.5] | 7.6e-06 | 18 of 18 seeds |
+| CostBench, real-checker rates (8400-8417) | cross-check every call | 144.1 | 143.4 | 111.4 (no labels) | -22.3% [-23.6, -21.0] | 7.6e-06 | 18 of 18 seeds |
+| FreshQA, two judge families (8600-8619) | never check | 214.1 | 154.8 | 160.0 (learns rho) | +3.4% [-1.3, +7.8] | 0.058 | 4 of 20 seeds |
+| FreshQA, two judge families (8600-8619) | cross-check every call | 257.6 | 262.2 | 160.0 (learns rho) | -39.0% [-41.5, -36.6] | 1.9e-06 | 20 of 20 seeds |
+| FreshQA, gpt-oss-120b checker (9800-9819) | never check | 202.2 | 153.5 | 155.6 (learns rho) | +1.4% [-2.3, +6.2] | 0.78 | 8 of 20 seeds |
+| FreshQA, gpt-oss-120b checker (9800-9819) | cross-check every call | 244.5 | 251.2 | 155.6 (learns rho) | -38.1% [-42.4, -32.3] | 3.8e-06 | 19 of 20 seeds |
+| Live tools, 200 seeds (7400-7599) | never check | 72.67 | 73.81 | 72.31 (label-light) | -2.0% [-2.4, -1.7] | 1.1e-20 | 163 of 200 seeds |
+| Live tools, 200 seeds (7400-7599) | always check and retry | 81.20 | 81.45 | 72.31 (label-light) | -11.2% [-11.7, -10.7] | 1.4e-34 | 200 of 200 seeds |
+| Live tools, 200 seeds (7400-7599) | cross-check every call | 71.05 | 72.22 | 72.31 (label-light) | +0.1% [-0.4, +0.6] | 0.00048 | 70 of 200 seeds |
+| GSM8K agent, first experiment (4000-4009), qwen2.5:1.5b, temperature 0 | never check | 82.3 | 75.8 | 79.8 (retries, assumes independent verdicts) | +5.3% [+2.6, +8.9] | 0.002 | 0 of 10 seeds |
+| GSM8K agent, first experiment (4000-4009), qwen2.5:1.5b, temperature 0.7 | never check | 82.3 | 75.8 | 78.5 (retries, assumes independent verdicts) | +3.5% [+2.0, +5.2] | 0.002 | 0 of 10 seeds |
+| GSM8K agent, first experiment (4000-4009), qwen2.5:3b, temperature 0 | never check | 82.3 | 75.8 | 82.1 (retries, assumes independent verdicts) | +8.3% [+5.9, +11.0] | 0.002 | 0 of 10 seeds |
+| GSM8K agent, first experiment (4000-4009), qwen2.5:3b, temperature 0.7 | never check | 82.3 | 75.8 | 82.4 (retries, assumes independent verdicts) | +8.7% [+5.5, +12.0] | 0.002 | 0 of 10 seeds |
+| GSM8K agent (4300-4309) | never check | 79.7 | 76.0 | 74.8 (no labels) | -1.5% [-4.8, +0.6] | 0.92 | 5 of 10 seeds |
+
+Reading: with the same switch test, never checking costs about as much as the rule without retesting on the simulator (a difference of 0.6% or less) and as the rule on FreshQA (not significant), and 1.0 to 1.8% more on CostBench. The rule with retesting costs 1.8 to 3.6% more than never checking in the three simulator tests that use it, except where no failure is loud. On the simulator and on FreshQA, the gain of the rule over never checking in the article therefore comes from its switch test, not from paid checks. On FreshQA, never checking with this test left tool A in 432 of 480 runs, after a median of 7 timeouts (4 to 19), whether or not its answers were stale. Paid checks lowered the loss where no failure was loud (188.3 to 196.1 against 214.9). In experiment 1, the rule that assumes independent verdicts costs more than never checking with both checkers, as Prediction 3 of the article expects. On the live tools the rule's switch test made all three baselines worse, so the comparisons in the article are the harder ones for the rule there.

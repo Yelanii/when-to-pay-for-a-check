@@ -2,12 +2,14 @@
 results/persistence_clusters.json (tools/persistence_clusters.py), results/crosscheck_tables.json
 (tools/crosscheck_tables.py), results/distinct_steps.json (tools/distinct_steps.py), results/failures_by_cause.json
 (tools/failures_by_cause.py), results/gsm8k_failures.json (tools/gsm8k_failures.py), results/break_even_intervals.json
-(tools/break_even_intervals.py), the live-tool reports and the agent_live constants. No model is called.
+(tools/break_even_intervals.py), results/same_switch_test.json (tools/same_switch_test.py), the live-tool reports and
+the agent_live constants. No model is called.
 Run:  python tools/revision_report.py
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from ereplan import agent_live as d
+from same_switch_test import table as switch_table
 
 L = ["# Analyses added in revision (December 2026)", "",
      "None of these analyses was pre-registered, except the run in section 6; each uses only saved model outputs or "
@@ -124,5 +126,26 @@ L += ["", "Reading: every interval of a difference lies above zero, so the order
       "raises the premium, and losing the loud failures raises it more. In the last setting (low, no loud failures) "
       f"{be['settings'][-1]['resamples_above_the_grid']} of the {be['resamples']:,} resamples had no break-even below the "
       "largest tested premium (+100%) and were counted as 100.", ""]
+sst = json.load(open("results/same_switch_test.json"))["tests"]
+leave = next(x for x in sst if x["key"] == "freshqa")["never_check_leaves_tool_A"]["all"]
+L += ["## 11. The simple baselines with the rule's switch test (`tools/same_switch_test.py`)", "",
+      "In every experiment, never check, always check and retry, and cross-check every call switch tools on price per "
+      "success alone. They leave out the cost of wrong answers, use the last 30 calls, and look only at the rest of the "
+      "current task. The rule's switch line (Section V-B of the article) counts wrong answers, uses the last 60 calls, and "
+      "looks up to 50 calls ahead. A gap between the rule and one of these baselines therefore mixes the checks with the "
+      "switch test. Here the baselines use the rule's switch line, window, and horizon, on the same seeds and conditions "
+      "(on CostBench, the same line and window). The rule and the retrying rules were not rerun. Not pre-registered. "
+      "Intervals: 95%, from 10,000 resamples of the seeds. Negative: the rule is cheaper.", "",
+      switch_table(sst), "",
+      "Reading: with the same switch test, never checking costs about as much as the rule without retesting on the simulator "
+      "(a difference of 0.6% or less) and as the rule on FreshQA (not significant), and 1.0 to 1.8% more on CostBench. The "
+      "rule with retesting costs 1.8 to 3.6% more than never checking in the three simulator tests that use it, except where "
+      "no failure is loud. On the simulator and on FreshQA, the gain of the rule over never checking in the article therefore "
+      "comes from its switch test, not from paid checks. On FreshQA, never checking with this test left tool "
+      f"A in {leave['runs_that_left_A']} of {leave['runs']} runs, after a median of {leave['median_timeouts']:.0f} timeouts "
+      f"({leave['range_timeouts'][0]} to {leave['range_timeouts'][1]}), whether or not its answers were stale. Paid checks lowered the loss where no failure was loud "
+      "(188.3 to 196.1 against 214.9). In experiment 1, the rule that assumes independent verdicts costs more than never "
+      "checking with both checkers, as Prediction 3 of the article expects. On the live tools the rule's switch test made "
+      "all three baselines worse, so the comparisons in the article are the harder ones for the rule there.", ""]
 open("docs/REVISION_ANALYSES.md", "w", encoding="utf-8").write("\n".join(L))
 print("\n".join(L[:30]))

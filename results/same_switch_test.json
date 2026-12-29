@@ -1,0 +1,823 @@
+{
+ "note": "Simple baselines rerun with the rule's switch test, on the seeds and conditions of the saved experiments. Not pre-registered. Built by tools/same_switch_test.py.",
+ "tests": [
+  {
+   "key": "sim",
+   "experiment": "Label-free rule, simulator (8200-8219)",
+   "saved_runs_reproduced": 36,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v5",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 144.763041,
+     "baseline_loss": 159.450556,
+     "baseline_loss_rule_switch_test": 144.981962,
+     "rule_vs_it_pct": -0.15,
+     "ci95": [
+      -0.57,
+      0.36
+     ],
+     "wilcoxon_two_sided_p": 0.22,
+     "seeds_rule_cheaper": 13
+    },
+    {
+     "policy": "always",
+     "rule": "v5",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 144.763041,
+     "baseline_loss": 173.003178,
+     "baseline_loss_rule_switch_test": 179.530875,
+     "rule_vs_it_pct": -19.37,
+     "ci95": [
+      -20.28,
+      -18.4
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 20
+    },
+    {
+     "policy": "always_x",
+     "rule": "v5",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 144.763041,
+     "baseline_loss": 157.492395,
+     "baseline_loss_rule_switch_test": 156.635991,
+     "rule_vs_it_pct": -7.58,
+     "ci95": [
+      -8.59,
+      -6.52
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 20
+    }
+   ]
+  },
+  {
+   "key": "core2",
+   "experiment": "Published methods (8300-8319)",
+   "saved_runs_reproduced": 36,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v5",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 147.555933,
+     "baseline_loss": 162.763819,
+     "baseline_loss_rule_switch_test": 148.013733,
+     "rule_vs_it_pct": -0.31,
+     "ci95": [
+      -0.88,
+      0.29
+     ],
+     "wilcoxon_two_sided_p": 0.28,
+     "seeds_rule_cheaper": 12
+    },
+    {
+     "policy": "always",
+     "rule": "v5",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 147.555933,
+     "baseline_loss": 174.286073,
+     "baseline_loss_rule_switch_test": 181.323446,
+     "rule_vs_it_pct": -18.62,
+     "ci95": [
+      -19.58,
+      -17.67
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 20
+    },
+    {
+     "policy": "always_x",
+     "rule": "v5",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 147.555933,
+     "baseline_loss": 158.807845,
+     "baseline_loss_rule_switch_test": 158.603924,
+     "rule_vs_it_pct": -6.97,
+     "ci95": [
+      -7.96,
+      -5.95
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 20
+    }
+   ]
+  },
+  {
+   "key": "anytool",
+   "experiment": "Any tool can degrade (8700-8719)",
+   "saved_runs_reproduced": 24,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v6",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 146.819916,
+     "baseline_loss": 147.366944,
+     "baseline_loss_rule_switch_test": 143.297338,
+     "rule_vs_it_pct": 2.46,
+     "ci95": [
+      1.27,
+      3.88
+     ],
+     "wilcoxon_two_sided_p": 0.00039,
+     "seeds_rule_cheaper": 2
+    },
+    {
+     "policy": "always_x",
+     "rule": "v6",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 146.819916,
+     "baseline_loss": 171.04637,
+     "baseline_loss_rule_switch_test": 172.001133,
+     "rule_vs_it_pct": -14.64,
+     "ci95": [
+      -16.2,
+      -13.09
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 20
+    }
+   ]
+  },
+  {
+   "key": "boundary",
+   "experiment": "Monitoring vs buying (8800-8819)",
+   "saved_runs_reproduced": 12,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v6",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 152.965573,
+     "baseline_loss": 160.731728,
+     "baseline_loss_rule_switch_test": 150.315764,
+     "rule_vs_it_pct": 1.76,
+     "ci95": [
+      1.26,
+      2.27
+     ],
+     "wilcoxon_two_sided_p": 3.8e-06,
+     "seeds_rule_cheaper": 1
+    }
+   ]
+  },
+  {
+   "key": "drift",
+   "experiment": "Gradual decline and checker drift (9600-9619)",
+   "saved_runs_reproduced": 24,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v5",
+     "where": {
+      "part": "G"
+     },
+     "seeds": 20,
+     "rule_loss": 148.878093,
+     "baseline_loss": 168.185694,
+     "baseline_loss_rule_switch_test": 149.732384,
+     "rule_vs_it_pct": -0.57,
+     "ci95": [
+      -1.19,
+      -0.01
+     ],
+     "wilcoxon_two_sided_p": 0.11,
+     "seeds_rule_cheaper": 13
+    },
+    {
+     "policy": "always_x",
+     "rule": "v5",
+     "where": {
+      "part": "G"
+     },
+     "seeds": 20,
+     "rule_loss": 148.878093,
+     "baseline_loss": 166.590606,
+     "baseline_loss_rule_switch_test": 167.05069,
+     "rule_vs_it_pct": -10.88,
+     "ci95": [
+      -11.93,
+      -9.75
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 20
+    },
+    {
+     "policy": "never",
+     "rule": "v5",
+     "where": {
+      "part": "D"
+     },
+     "seeds": 20,
+     "rule_loss": 150.113666,
+     "baseline_loss": 168.749537,
+     "baseline_loss_rule_switch_test": 150.107685,
+     "rule_vs_it_pct": 0.0,
+     "ci95": [
+      -0.51,
+      0.49
+     ],
+     "wilcoxon_two_sided_p": 0.57,
+     "seeds_rule_cheaper": 9
+    },
+    {
+     "policy": "always_x",
+     "rule": "v5",
+     "where": {
+      "part": "D"
+     },
+     "seeds": 20,
+     "rule_loss": 150.113666,
+     "baseline_loss": 164.991097,
+     "baseline_loss_rule_switch_test": 159.832953,
+     "rule_vs_it_pct": -6.08,
+     "ci95": [
+      -7.38,
+      -4.81
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 20
+    }
+   ]
+  },
+  {
+   "key": "detect",
+   "experiment": "Detectability and the boundary (9200-9219)",
+   "saved_runs_reproduced": 12,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v6",
+     "where": {
+      "rho": 0.5,
+      "det": "high"
+     },
+     "seeds": 20,
+     "rule_loss": 153.170675,
+     "baseline_loss": null,
+     "baseline_loss_rule_switch_test": 150.386991,
+     "rule_vs_it_pct": 1.85,
+     "ci95": [
+      0.89,
+      2.79
+     ],
+     "wilcoxon_two_sided_p": 0.0023,
+     "seeds_rule_cheaper": 5
+    },
+    {
+     "policy": "never",
+     "rule": "v6",
+     "where": {
+      "rho": 0.5,
+      "det": "mid"
+     },
+     "seeds": 20,
+     "rule_loss": 154.837616,
+     "baseline_loss": null,
+     "baseline_loss_rule_switch_test": 150.386991,
+     "rule_vs_it_pct": 2.96,
+     "ci95": [
+      2.1,
+      3.84
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 0
+    },
+    {
+     "policy": "never",
+     "rule": "v6",
+     "where": {
+      "rho": 0.5,
+      "det": "low"
+     },
+     "seeds": 20,
+     "rule_loss": 155.852176,
+     "baseline_loss": null,
+     "baseline_loss_rule_switch_test": 150.386991,
+     "rule_vs_it_pct": 3.63,
+     "ci95": [
+      2.82,
+      4.46
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 0
+    },
+    {
+     "policy": "never",
+     "rule": "v6",
+     "where": {
+      "rho": 0.0,
+      "det": "high"
+     },
+     "seeds": 20,
+     "rule_loss": 188.334432,
+     "baseline_loss": null,
+     "baseline_loss_rule_switch_test": 214.939815,
+     "rule_vs_it_pct": -12.38,
+     "ci95": [
+      -14.8,
+      -9.91
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 20
+    },
+    {
+     "policy": "never",
+     "rule": "v6",
+     "where": {
+      "rho": 0.0,
+      "det": "mid"
+     },
+     "seeds": 20,
+     "rule_loss": 193.331432,
+     "baseline_loss": null,
+     "baseline_loss_rule_switch_test": 214.939815,
+     "rule_vs_it_pct": -10.05,
+     "ci95": [
+      -12.55,
+      -7.53
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 20
+    },
+    {
+     "policy": "never",
+     "rule": "v6",
+     "where": {
+      "rho": 0.0,
+      "det": "low"
+     },
+     "seeds": 20,
+     "rule_loss": 196.121754,
+     "baseline_loss": null,
+     "baseline_loss_rule_switch_test": 214.939815,
+     "rule_vs_it_pct": -8.76,
+     "ci95": [
+      -11.35,
+      -6.08
+     ],
+     "wilcoxon_two_sided_p": 8.2e-05,
+     "seeds_rule_cheaper": 17
+    }
+   ]
+  },
+  {
+   "key": "cb15",
+   "experiment": "CostBench, check at 15% (8340-8357)",
+   "saved_runs_reproduced": 6912,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v5",
+     "where": {},
+     "seeds": 18,
+     "rule_loss": 111.705673,
+     "baseline_loss": 114.292322,
+     "baseline_loss_rule_switch_test": 112.937545,
+     "rule_vs_it_pct": -1.09,
+     "ci95": [
+      -1.48,
+      -0.73
+     ],
+     "wilcoxon_two_sided_p": 7.6e-06,
+     "seeds_rule_cheaper": 18
+    },
+    {
+     "policy": "always",
+     "rule": "v5",
+     "where": {},
+     "seeds": 18,
+     "rule_loss": 111.705673,
+     "baseline_loss": 134.868245,
+     "baseline_loss_rule_switch_test": 135.877765,
+     "rule_vs_it_pct": -17.79,
+     "ci95": [
+      -18.89,
+      -16.73
+     ],
+     "wilcoxon_two_sided_p": 7.6e-06,
+     "seeds_rule_cheaper": 18
+    },
+    {
+     "policy": "always_x",
+     "rule": "v5",
+     "where": {},
+     "seeds": 18,
+     "rule_loss": 111.705673,
+     "baseline_loss": 124.928698,
+     "baseline_loss_rule_switch_test": 123.835095,
+     "rule_vs_it_pct": -9.79,
+     "ci95": [
+      -10.59,
+      -9.0
+     ],
+     "wilcoxon_two_sided_p": 7.6e-06,
+     "seeds_rule_cheaper": 18
+    }
+   ]
+  },
+  {
+   "key": "cb5",
+   "experiment": "CostBench, check at 5% (8360-8377)",
+   "saved_runs_reproduced": 6912,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v5",
+     "where": {},
+     "seeds": 18,
+     "rule_loss": 109.906729,
+     "baseline_loss": 112.756399,
+     "baseline_loss_rule_switch_test": 111.872875,
+     "rule_vs_it_pct": -1.76,
+     "ci95": [
+      -2.17,
+      -1.39
+     ],
+     "wilcoxon_two_sided_p": 7.6e-06,
+     "seeds_rule_cheaper": 18
+    },
+    {
+     "policy": "always",
+     "rule": "v5",
+     "where": {},
+     "seeds": 18,
+     "rule_loss": 109.906729,
+     "baseline_loss": 124.433254,
+     "baseline_loss_rule_switch_test": 126.207263,
+     "rule_vs_it_pct": -12.92,
+     "ci95": [
+      -14.59,
+      -11.33
+     ],
+     "wilcoxon_two_sided_p": 7.6e-06,
+     "seeds_rule_cheaper": 18
+    },
+    {
+     "policy": "always_x",
+     "rule": "v5",
+     "where": {},
+     "seeds": 18,
+     "rule_loss": 109.906729,
+     "baseline_loss": 115.87196,
+     "baseline_loss_rule_switch_test": 115.715078,
+     "rule_vs_it_pct": -5.02,
+     "ci95": [
+      -6.23,
+      -3.85
+     ],
+     "wilcoxon_two_sided_p": 1.5e-05,
+     "seeds_rule_cheaper": 17
+    }
+   ]
+  },
+  {
+   "key": "fr11",
+   "experiment": "CostBench, real-checker rates (8400-8417)",
+   "saved_runs_reproduced": 6912,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v5",
+     "where": {},
+     "seeds": 18,
+     "rule_loss": 111.403212,
+     "baseline_loss": 113.749729,
+     "baseline_loss_rule_switch_test": 112.504071,
+     "rule_vs_it_pct": -0.98,
+     "ci95": [
+      -1.32,
+      -0.67
+     ],
+     "wilcoxon_two_sided_p": 1.5e-05,
+     "seeds_rule_cheaper": 17
+    },
+    {
+     "policy": "always",
+     "rule": "v5",
+     "where": {},
+     "seeds": 18,
+     "rule_loss": 111.403212,
+     "baseline_loss": 172.364829,
+     "baseline_loss_rule_switch_test": 186.41296,
+     "rule_vs_it_pct": -40.24,
+     "ci95": [
+      -41.75,
+      -38.49
+     ],
+     "wilcoxon_two_sided_p": 7.6e-06,
+     "seeds_rule_cheaper": 18
+    },
+    {
+     "policy": "always_x",
+     "rule": "v5",
+     "where": {},
+     "seeds": 18,
+     "rule_loss": 111.403212,
+     "baseline_loss": 144.076722,
+     "baseline_loss_rule_switch_test": 143.402367,
+     "rule_vs_it_pct": -22.31,
+     "ci95": [
+      -23.56,
+      -20.98
+     ],
+     "wilcoxon_two_sided_p": 7.6e-06,
+     "seeds_rule_cheaper": 18
+    }
+   ]
+  },
+  {
+   "key": "freshqa",
+   "experiment": "FreshQA, two judge families (8600-8619)",
+   "saved_runs_reproduced": 24,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "rho_cap",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 160.009611,
+     "baseline_loss": 214.068519,
+     "baseline_loss_rule_switch_test": 154.756296,
+     "rule_vs_it_pct": 3.39,
+     "ci95": [
+      -1.27,
+      7.76
+     ],
+     "wilcoxon_two_sided_p": 0.058,
+     "seeds_rule_cheaper": 4
+    },
+    {
+     "policy": "always_x",
+     "rule": "rho_cap",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 160.009611,
+     "baseline_loss": 257.583584,
+     "baseline_loss_rule_switch_test": 262.197446,
+     "rule_vs_it_pct": -38.97,
+     "ci95": [
+      -41.47,
+      -36.6
+     ],
+     "wilcoxon_two_sided_p": 1.9e-06,
+     "seeds_rule_cheaper": 20
+    }
+   ],
+   "never_check_leaves_tool_A": {
+    "all": {
+     "runs": 480,
+     "runs_that_left_A": 432,
+     "median_calls": 116.0,
+     "median_timeouts": 7.0,
+     "range_timeouts": [
+      4,
+      19
+     ]
+    },
+    "A goes stale in 100% of runs": {
+     "runs": 160,
+     "runs_that_left_A": 144,
+     "median_calls": 116.0,
+     "median_timeouts": 7.0,
+     "range_timeouts": [
+      4,
+      19
+     ]
+    },
+    "A goes stale in 50% of runs": {
+     "runs": 160,
+     "runs_that_left_A": 144,
+     "median_calls": 116.0,
+     "median_timeouts": 7.0,
+     "range_timeouts": [
+      4,
+      19
+     ]
+    },
+    "A goes stale in 25% of runs": {
+     "runs": 160,
+     "runs_that_left_A": 144,
+     "median_calls": 116.0,
+     "median_timeouts": 7.0,
+     "range_timeouts": [
+      4,
+      19
+     ]
+    }
+   }
+  },
+  {
+   "key": "fqapi",
+   "experiment": "FreshQA, gpt-oss-120b checker (9800-9819)",
+   "saved_runs_reproduced": 24,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "rho_cap",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 155.612062,
+     "baseline_loss": 202.241667,
+     "baseline_loss_rule_switch_test": 153.464375,
+     "rule_vs_it_pct": 1.4,
+     "ci95": [
+      -2.31,
+      6.21
+     ],
+     "wilcoxon_two_sided_p": 0.78,
+     "seeds_rule_cheaper": 8
+    },
+    {
+     "policy": "always_x",
+     "rule": "rho_cap",
+     "where": {},
+     "seeds": 20,
+     "rule_loss": 155.612062,
+     "baseline_loss": 244.462152,
+     "baseline_loss_rule_switch_test": 251.214222,
+     "rule_vs_it_pct": -38.06,
+     "ci95": [
+      -42.39,
+      -32.29
+     ],
+     "wilcoxon_two_sided_p": 3.8e-06,
+     "seeds_rule_cheaper": 19
+    }
+   ]
+  },
+  {
+   "key": "d1power",
+   "experiment": "Live tools, 200 seeds (7400-7599)",
+   "saved_runs_reproduced": 36,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v5_cal",
+     "where": {},
+     "seeds": 200,
+     "rule_loss": 72.311144,
+     "baseline_loss": 72.666233,
+     "baseline_loss_rule_switch_test": 73.806977,
+     "rule_vs_it_pct": -2.03,
+     "ci95": [
+      -2.37,
+      -1.68
+     ],
+     "wilcoxon_two_sided_p": 1.1e-20,
+     "seeds_rule_cheaper": 163
+    },
+    {
+     "policy": "always",
+     "rule": "v5_cal",
+     "where": {},
+     "seeds": 200,
+     "rule_loss": 72.311144,
+     "baseline_loss": 81.201658,
+     "baseline_loss_rule_switch_test": 81.445442,
+     "rule_vs_it_pct": -11.22,
+     "ci95": [
+      -11.74,
+      -10.68
+     ],
+     "wilcoxon_two_sided_p": 1.4e-34,
+     "seeds_rule_cheaper": 200
+    },
+    {
+     "policy": "always_x",
+     "rule": "v5_cal",
+     "where": {},
+     "seeds": 200,
+     "rule_loss": 72.311144,
+     "baseline_loss": 71.048759,
+     "baseline_loss_rule_switch_test": 72.216997,
+     "rule_vs_it_pct": 0.13,
+     "ci95": [
+      -0.4,
+      0.64
+     ],
+     "wilcoxon_two_sided_p": 0.00048,
+     "seeds_rule_cheaper": 70
+    }
+   ]
+  },
+  {
+   "key": "agent1",
+   "experiment": "GSM8K agent, first experiment (4000-4009)",
+   "saved_runs_reproduced": 160,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v4_ind",
+     "where": {
+      "judge_model": "qwen2.5:1.5b",
+      "T": 0.0
+     },
+     "seeds": 10,
+     "rule_loss": 79.822733,
+     "baseline_loss": 82.336505,
+     "baseline_loss_rule_switch_test": 75.775096,
+     "rule_vs_it_pct": 5.34,
+     "ci95": [
+      2.56,
+      8.92
+     ],
+     "wilcoxon_two_sided_p": 0.002,
+     "seeds_rule_cheaper": 0
+    },
+    {
+     "policy": "never",
+     "rule": "v4_ind",
+     "where": {
+      "judge_model": "qwen2.5:1.5b",
+      "T": 0.7
+     },
+     "seeds": 10,
+     "rule_loss": 78.462475,
+     "baseline_loss": 82.336505,
+     "baseline_loss_rule_switch_test": 75.775096,
+     "rule_vs_it_pct": 3.55,
+     "ci95": [
+      2.01,
+      5.22
+     ],
+     "wilcoxon_two_sided_p": 0.002,
+     "seeds_rule_cheaper": 0
+    },
+    {
+     "policy": "never",
+     "rule": "v4_ind",
+     "where": {
+      "judge_model": "qwen2.5:3b",
+      "T": 0.0
+     },
+     "seeds": 10,
+     "rule_loss": 82.101337,
+     "baseline_loss": 82.336505,
+     "baseline_loss_rule_switch_test": 75.775096,
+     "rule_vs_it_pct": 8.35,
+     "ci95": [
+      5.9,
+      10.97
+     ],
+     "wilcoxon_two_sided_p": 0.002,
+     "seeds_rule_cheaper": 0
+    },
+    {
+     "policy": "never",
+     "rule": "v4_ind",
+     "where": {
+      "judge_model": "qwen2.5:3b",
+      "T": 0.7
+     },
+     "seeds": 10,
+     "rule_loss": 82.381258,
+     "baseline_loss": 82.336505,
+     "baseline_loss_rule_switch_test": 75.775096,
+     "rule_vs_it_pct": 8.72,
+     "ci95": [
+      5.55,
+      11.97
+     ],
+     "wilcoxon_two_sided_p": 0.002,
+     "seeds_rule_cheaper": 0
+    }
+   ]
+  },
+  {
+   "key": "agent2",
+   "experiment": "GSM8K agent (4300-4309)",
+   "saved_runs_reproduced": 160,
+   "comparisons": [
+    {
+     "policy": "never",
+     "rule": "v5",
+     "where": {},
+     "seeds": 10,
+     "rule_loss": 74.837742,
+     "baseline_loss": 79.707671,
+     "baseline_loss_rule_switch_test": 75.974135,
+     "rule_vs_it_pct": -1.5,
+     "ci95": [
+      -4.83,
+      0.64
+     ],
+     "wilcoxon_two_sided_p": 0.92,
+     "seeds_rule_cheaper": 5
+    }
+   ]
+  }
+ ]
+}
