@@ -163,7 +163,7 @@ metadata of this repository.
 ## Citation
 
 **Version that matches the article: release v1.5.3**
-DOI: [10.5281/zenodo.24435387](https://doi.org/10.5281/zenodo.24435387) (all versions, always opens the newest release)
+DOI: [10.5281/zenodo.25770119](https://doi.org/10.5281/zenodo.25770119)
 
 To cite the article:
 
@@ -175,12 +175,12 @@ Alarms and the Monitor-or-Buy Decision for LLM Agents Under Silent Tool Degradat
 To cite this code and data:
 
 ```
-Y. Hanwella, "When to pay for a check," Zenodo, release v1.5.3, 2026, doi: 10.5281/zenodo.24435387.
+Y. Hanwella, "When to pay for a check," Zenodo, release v1.5.3, 2026, doi: 10.5281/zenodo.25770119.
 ```
 
 | Release | DOI | Status |
 |---|---|---|
-| **v1.5.3** | newest release on Zenodo | **Matches the article** (35 experiments, 104 hypotheses) |
+| **v1.5.3** | [10.5281/zenodo.25770119](https://doi.org/10.5281/zenodo.25770119) | **Matches the article** (35 experiments, 104 hypotheses) |
 | v1.5.2 | 10.5281/zenodo.25595626 | Superseded: same experiments and results, without the analysis script named below |
 | v1.5.1 | 10.5281/zenodo.25225688 | Superseded: same experiments and results, with older documentation and without the analysis scripts of v1.5.2 |
 | v1.5.0 | 10.5281/zenodo.25223653 | Superseded: same code and results, without the cross-experiment correction script |
