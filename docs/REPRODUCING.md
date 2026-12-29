@@ -141,7 +141,7 @@ replayed from the saved answers without Ollama by setting `EREPLAN_REPLAY=1`; St
 | GSM8K agent: failed tasks by cause (Section VII-B1, not pre-registered) | `python tools/gsm8k_failures.py` |
 | Live tools: failed tasks by cause (Section VII-D, not pre-registered) | `python tools/failures_by_cause.py` |
 | Intervals of the break-even premiums (Section VII-A2, not pre-registered) | `python tools/break_even_intervals.py` |
-| Simple baselines with the rule's switch test (Section VII-C5, not pre-registered; about 20 minutes) | `python tools/same_switch_test.py` |
+| Simple baselines with the rule's switch test (Sections VII-A2, VII-C5 and VII-E, not pre-registered; about 20 minutes) | `python tools/same_switch_test.py` |
 | gpt-oss-120b on GSM8K arithmetic steps (pre-registered, stopped early by the free daily limit, not counted; saved answers, no new calls) | `python tools/repeat_partial.py --model qwen2.5:1.5b --judge-model groq:openai/gpt-oss-120b --cal-n 300 --k 4 --temps 0.7` |
 
 ## 5. Development seeds

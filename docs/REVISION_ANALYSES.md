@@ -162,4 +162,24 @@ In every experiment, never check, always check and retry, and cross-check every 
 | GSM8K agent, first experiment (4000-4009), qwen2.5:3b, temperature 0.7 | never check | 82.3 | 75.8 | 82.4 (retries, assumes independent verdicts) | +8.7% [+5.5, +12.0] | 0.002 | 0 of 10 seeds |
 | GSM8K agent (4300-4309) | never check | 79.7 | 76.0 | 74.8 (no labels) | -1.5% [-4.8, +0.6] | 0.92 | 5 of 10 seeds |
 
-Reading: with the same switch test, never checking costs about as much as the rule without retesting on the simulator (a difference of 0.6% or less) and as the rule on FreshQA (not significant), and 1.0 to 1.8% more on CostBench. The rule with retesting costs 1.8 to 3.6% more than never checking in the three simulator tests that use it, except where no failure is loud. On the simulator and on FreshQA, the gain of the rule over never checking in the article therefore comes from its switch test, not from paid checks. On FreshQA, never checking with this test left tool A in 432 of 480 runs, after a median of 7 timeouts (4 to 19), whether or not its answers were stale. Paid checks lowered the loss where no failure was loud (188.3 to 196.1 against 214.9). In experiment 1, the rule that assumes independent verdicts costs more than never checking with both checkers, as Prediction 3 of the article expects. On the live tools the rule's switch test made all three baselines worse, so the comparisons in the article are the harder ones for the rule there.
+Break-even premium against buying tool B, for the rule with retesting and for never check with the rule's switch test (two wrong-answer costs; 95% interval from 20,000 resamples of the seeds; the tested premiums are +10 to +100%):
+
+| Test | Runs in which tool A degrades | The rule | Never check with the rule's switch test |
+|---|---|---|---|
+| Monitoring vs buying, Fig. 3 (8800-8819) | 50% | 17.4% [below 10%, 29.7%] | 13.4% [below 10%, 21.7%] |
+| Monitoring vs buying, Fig. 3 (8800-8819) | 100% | 27.3% [17.6%, 37.5%] | below 10% [below 10%, 17.3%] |
+| Detectability, Table 6 (9200-9219), good checker, half of failures loud | 100% | 33.3% [20.7%, 42.0%] | 16.2% [below 10%, 25.1%] |
+| Detectability, Table 6 (9200-9219), good checker, no failures loud | 100% | 67.3% [58.6%, 75.3%] | above 100% [99.8%, above 100%] |
+
+Spending against the cost of wrong answers and failed tasks (Section VII-E):
+
+| Test | Policy | Loss | Spending | Wrong answers and failed tasks | The rule cuts this by |
+|---|---|---|---|---|---|
+| Simulator (8200-8219) | the rule | 144.8 | 115.8 | 29.0 | - |
+| Simulator (8200-8219) | never check | 159.5 | 108.6 | 50.9 | 43.0% |
+| Simulator (8200-8219) | never check with the rule's switch test | 145.0 | 111.6 | 33.4 | 13.1% |
+| CostBench, real-checker rates (8400-8417) | the rule | 111.4 | 95.7 | 15.7 | - |
+| CostBench, real-checker rates (8400-8417) | never check | 113.7 | 94.4 | 19.3 | 18.7% |
+| CostBench, real-checker rates (8400-8417) | never check with the rule's switch test | 112.5 | 95.0 | 17.5 | 10.5% |
+
+Reading: with the same switch test, never checking costs about as much as the rule without retesting on the simulator (a difference of 0.6% or less) and as the rule on FreshQA (not significant), and 1.0 to 1.8% more on CostBench. The rule with retesting costs 1.8 to 3.6% more than never checking in the three simulator tests that use it, except where no failure is loud. On the simulator and on FreshQA, the gain of the rule over never checking in the article therefore comes from its switch test, not from paid checks. On FreshQA, never checking with this test left tool A in 432 of 480 runs, after a median of 7 timeouts (4 to 19), whether or not its answers were stale. Paid checks lowered the loss where no failure was loud (188.3 to 196.1 against 214.9). The break-even premiums of the article (Table 6) are those of the rule. When tool A always degrades and half of the failures are loud, never checking with this test breaks even much earlier, so paid checks are not needed there; without loud failures, buying wins at every tested premium. In experiment 1, the rule that assumes independent verdicts costs more than never checking with both checkers, as Prediction 3 of the article expects. On the live tools the rule's switch test made all three baselines worse, so the comparisons in the article are the harder ones for the rule there.

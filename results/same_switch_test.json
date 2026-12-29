@@ -54,7 +54,26 @@
      "wilcoxon_two_sided_p": 1.9e-06,
      "seeds_rule_cheaper": 20
     }
-   ]
+   ],
+   "loss_split": {
+    "rule": {
+     "loss": 144.763041,
+     "spending": 115.772481,
+     "errors": 28.99056
+    },
+    "never_check": {
+     "loss": 159.450556,
+     "spending": 108.562708,
+     "errors": 50.887847,
+     "rule_cuts_errors_by_pct": 43.03
+    },
+    "never_check_rule_switch_test": {
+     "loss": 144.981962,
+     "spending": 111.611302,
+     "errors": 33.37066,
+     "rule_cuts_errors_by_pct": 13.13
+    }
+   }
   },
   {
    "key": "core2",
@@ -109,7 +128,11 @@
      "wilcoxon_two_sided_p": 1.9e-06,
      "seeds_rule_cheaper": 20
     }
-   ]
+   ],
+   "failed_tasks_pct": {
+    "never": 0.2,
+    "never+line": 0.0
+   }
   },
   {
    "key": "anytool",
@@ -170,6 +193,102 @@
      ],
      "wilcoxon_two_sided_p": 3.8e-06,
      "seeds_rule_cheaper": 1
+    }
+   ],
+   "break_even": [
+    {
+     "where": {
+      "p_deg": 50
+     },
+     "rule": {
+      "break_even_pct": 17.4,
+      "ci95": [
+       "below 10",
+       29.7
+      ],
+      "loss": [
+       145.47,
+       149.84,
+       157.03,
+       161.73,
+       179.18
+      ],
+      "buying_B": [
+       141.17,
+       151.45,
+       166.87,
+       182.3,
+       233.71
+      ]
+     },
+     "never_check_rule_switch_test": {
+      "break_even_pct": 13.4,
+      "ci95": [
+       "below 10",
+       21.7
+      ],
+      "loss": [
+       143.05,
+       147.54,
+       153.41,
+       159.45,
+       177.4
+      ],
+      "buying_B": [
+       141.17,
+       151.45,
+       166.87,
+       182.3,
+       233.71
+      ]
+     }
+    },
+    {
+     "where": {
+      "p_deg": 100
+     },
+     "rule": {
+      "break_even_pct": 27.3,
+      "ci95": [
+       17.6,
+       37.5
+      ],
+      "loss": [
+       151.13,
+       157.2,
+       166.36,
+       173.48,
+       198.63
+      ],
+      "buying_B": [
+       144.05,
+       154.3,
+       169.69,
+       185.07,
+       236.34
+      ]
+     },
+     "never_check_rule_switch_test": {
+      "break_even_pct": "below 10",
+      "ci95": [
+       "below 10",
+       17.3
+      ],
+      "loss": [
+       143.76,
+       150.11,
+       159.13,
+       168.63,
+       196.63
+      ],
+      "buying_B": [
+       144.05,
+       154.3,
+       169.69,
+       185.07,
+       236.34
+      ]
+     }
     }
    ]
   },
@@ -371,6 +490,106 @@
      "wilcoxon_two_sided_p": 8.2e-05,
      "seeds_rule_cheaper": 17
     }
+   ],
+   "break_even": [
+    {
+     "where": {
+      "p_deg": 100,
+      "rho": 0.5,
+      "det": "high"
+     },
+     "rule": {
+      "break_even_pct": 33.3,
+      "ci95": [
+       20.7,
+       42.0
+      ],
+      "loss": [
+       144.5,
+       151.09,
+       162.27,
+       170.64,
+       199.49
+      ],
+      "buying_B": [
+       137.12,
+       147.39,
+       162.78,
+       178.17,
+       229.47
+      ]
+     },
+     "never_check_rule_switch_test": {
+      "break_even_pct": 16.2,
+      "ci95": [
+       "below 10",
+       25.1
+      ],
+      "loss": [
+       139.2,
+       146.01,
+       156.2,
+       166.42,
+       195.92
+      ],
+      "buying_B": [
+       137.12,
+       147.39,
+       162.78,
+       178.17,
+       229.47
+      ]
+     }
+    },
+    {
+     "where": {
+      "p_deg": 100,
+      "rho": 0.0,
+      "det": "high"
+     },
+     "rule": {
+      "break_even_pct": 67.3,
+      "ci95": [
+       58.6,
+       75.3
+      ],
+      "loss": [
+       179.21,
+       192.67,
+       200.17,
+       208.66,
+       231.48
+      ],
+      "buying_B": [
+       160.57,
+       170.57,
+       185.57,
+       200.57,
+       250.57
+      ]
+     },
+     "never_check_rule_switch_test": {
+      "break_even_pct": "above 100",
+      "ci95": [
+       99.8,
+       "above 100"
+      ],
+      "loss": [
+       257.66,
+       257.66,
+       257.66,
+       257.66,
+       257.66
+      ],
+      "buying_B": [
+       160.57,
+       170.57,
+       185.57,
+       200.57,
+       250.57
+      ]
+     }
+    }
    ]
   },
   {
@@ -536,7 +755,26 @@
      "wilcoxon_two_sided_p": 7.6e-06,
      "seeds_rule_cheaper": 18
     }
-   ]
+   ],
+   "loss_split": {
+    "rule": {
+     "loss": 111.403212,
+     "spending": 95.704917,
+     "errors": 15.698295
+    },
+    "never_check": {
+     "loss": 113.749729,
+     "spending": 94.430184,
+     "errors": 19.319545,
+     "rule_cuts_errors_by_pct": 18.74
+    },
+    "never_check_rule_switch_test": {
+     "loss": 112.504071,
+     "spending": 94.956968,
+     "errors": 17.547103,
+     "rule_cuts_errors_by_pct": 10.54
+    }
+   }
   },
   {
    "key": "freshqa",

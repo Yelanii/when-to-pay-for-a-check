@@ -1,4 +1,4 @@
-"""The simple baselines with the rule's switch test (not pre-registered; Section VII-C5 of the article).
+"""The simple baselines with the rule's switch test (not pre-registered; Sections VII-A2, VII-C5 and VII-E of the article).
 
 In every experiment, never check, always check and retry, and cross-check every call switch tools on a simple test:
 price per success alone (the cost of wrong answers is left out), estimated from the last 30 calls, for the rest of the
@@ -9,6 +9,8 @@ the rule's switch test and runs them again on the seeds and conditions of the sa
 
 For each experiment it first repeats saved runs of the original baselines (12 of each, or all of them on CostBench and
 in the GSM8K agent) and stops if one of them differs.
+It also gives, for never check with the rule's switch test, the break-even premium against buying tool B, the split of
+the loss into spending and errors, and the share of failed tasks for Fig. 4(a).
 Writes results/same_switch_test.json and prints the table of docs/REVISION_ANALYSES.md, section 11.
 
 Run from the repository root:
@@ -206,6 +208,54 @@ def compare(rows, rule, base, **where):
                 wilcoxon_two_sided_p=float(f"{wilcoxon(a, b).pvalue:.2g}"), seeds_rule_cheaper=int((a < b).sum()))
 
 
+PREMIUMS = (10, 20, 35, 50, 100)
+
+
+def crossing(gap):
+    """The premium of tool B at which the gap to buying B falls to zero, with a straight line between the tested premiums
+    (as in tools/break_even_intervals.py). 0: already cheaper than buying at +10%. 999: still more expensive at +100%."""
+    if gap[0] <= 0:
+        return 0.0
+    for i in range(len(PREMIUMS) - 1):
+        if gap[i] > 0 >= gap[i + 1]:
+            return PREMIUMS[i] + (PREMIUMS[i + 1] - PREMIUMS[i]) * gap[i] / (gap[i] - gap[i + 1])
+    return 999.0
+
+
+def break_even(rows, **where):
+    """Break-even premium of the rule and of never check with the rule's switch test, 95% interval from 20,000 resamples of the seeds."""
+    word = lambda v: "below 10" if v < PREMIUMS[0] else "above 100" if v > PREMIUMS[-1] else round(float(v), 1)
+    seeds = sorted({r["seed"] for r in rows})
+    draws = np.random.default_rng(20261224).integers(0, len(seeds), (20000, len(seeds)))
+
+    def losses(strategy):
+        cell = {}
+        for r in rows:
+            if r["strategy"] == strategy and all(r[k] == v for k, v in where.items() if k != "det" or strategy != "never" + NEW):
+                cell.setdefault((r["seed"], r["premium"]), []).append(r["loss"])
+        return np.array([[np.mean(cell[s, p]) for p in PREMIUMS] for s in seeds])
+
+    buy, res = losses("fix_B"), dict(where=where)
+    for name, strategy in (("rule", "v6"), ("never_check_rule_switch_test", "never" + NEW)):
+        x = losses(strategy)
+        lo, hi = np.percentile([crossing(g) for g in x[draws].mean(1) / buy[draws].mean(1) - 1], [2.5, 97.5])
+        res[name] = dict(break_even_pct=word(crossing(x.mean(0) / buy.mean(0) - 1)), ci95=[word(lo), word(hi)],
+                         loss=[round(float(v), 2) for v in x.mean(0)], buying_B=[round(float(v), 2) for v in buy.mean(0)])
+    return res
+
+
+def loss_split(rows):
+    """Spending against the cost of wrong answers and failed tasks (as in tools/loss_breakdown.py)."""
+    out = {}
+    for name, strategy in (("rule", "v5"), ("never_check", "never"), ("never_check_rule_switch_test", "never" + NEW)):
+        R = [r for r in rows if r["strategy"] == strategy]
+        loss, spend = np.mean([r["loss"] for r in R]), np.mean([r["spend"] for r in R])
+        out[name] = dict(loss=round(float(loss), 6), spending=round(float(spend), 6), errors=round(float(loss - spend), 6))
+    for name in ("never_check", "never_check_rule_switch_test"):
+        out[name]["rule_cuts_errors_by_pct"] = round(100 * (1 - out["rule"]["errors"] / out[name]["errors"]), 2)
+    return out
+
+
 def child(key, out, procs):
     rows, n = agent(key) if key in AGENT else experiment(key, procs)
     rule = RULE.get(key, "v4_ind" if key == "agent1" else "v5")
@@ -222,6 +272,14 @@ def child(key, out, procs):
     if key == "freshqa":
         register(key)
         extra["never_check_leaves_tool_A"] = timeouts_before_leaving(rows)
+    if key == "boundary":
+        extra["break_even"] = [break_even(rows, p_deg=d) for d in (50, 100)]
+    if key == "detect":
+        extra["break_even"] = [break_even(rows, p_deg=100, rho=rho, det="high") for rho in (0.5, 0.0)]
+    if key in ("sim", "fr11"):
+        extra["loss_split"] = loss_split(rows)
+    if key == "core2":
+        extra["failed_tasks_pct"] = {k: round(100 * float(np.mean([r["fail_rate"] for r in rows if r["strategy"] == k])), 1) for k in ("never", "never" + NEW)}
     json.dump(dict(key=key, experiment=title, saved_runs_reproduced=n, comparisons=res, **extra), open(out, "w"))
 
 

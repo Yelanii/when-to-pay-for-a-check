@@ -40,9 +40,10 @@ the one API-served model (gpt-oss-120b on Groq) are saved, and only collecting t
 - Cross-checking worked when the second model was clearly more accurate; a follow-up pointed to accuracy rather
   than model family.
 - Whether monitoring a cheap tool beats buying a reliable one depends on how much each call reveals about a
-  degradation. In a pre-registered test, removing loud failures raised the reliable tool's break-even premium from
-  about 33 to about 67%, whereas a much weaker checker raised it only to about 43%
-  ([docs/REVISION_ANALYSES.md](docs/REVISION_ANALYSES.md), section 10, gives the intervals).
+  degradation. In a pre-registered test, removing loud failures raised the rule's break-even premium against the
+  reliable tool from about 33 to about 67%, whereas a much weaker checker raised it only to about 43%. With half of the
+  failures loud, an agent that never paid for checks broke even at about 16%
+  ([docs/REVISION_ANALYSES.md](docs/REVISION_ANALYSES.md), sections 10 and 11, gives the intervals).
 - The rule stayed within 1.6% of the same rule given the checker's true error rates on the simulator, CostBench and
   the GSM8K agent. It also held up under shared mistakes, comparison errors, gradual decline and a changing checker.
 - The rule did not always win. On FreshQA, where checks revealed little, it cost 12% more than buying the fresher tool.
@@ -189,8 +190,8 @@ New in v1.5.2: the documentation matches the article, and five analysis scripts 
 (`tools/repeated_experiments.py`, `tools/distinct_steps.py`, `tools/failures_by_cause.py`, `tools/gsm8k_failures.py` and
 `tools/break_even_intervals.py`). The code of the experiments, the data and the results of the experiments did not change.
 
-Added on GitHub after v1.5.2: `tools/same_switch_test.py` with its output `results/same_switch_test.json` (Section VII-C5
-of the article). No experiment, data file or earlier result changed.
+Added on GitHub after v1.5.2: `tools/same_switch_test.py` with its output `results/same_switch_test.json` (Sections
+VII-A2, VII-C5 and VII-E of the article). No experiment, data file or earlier result changed.
 
 ## Contact
 

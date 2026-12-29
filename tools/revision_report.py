@@ -137,6 +137,24 @@ L += ["## 11. The simple baselines with the rule's switch test (`tools/same_swit
       "(on CostBench, the same line and window). The rule and the retrying rules were not rerun. Not pre-registered. "
       "Intervals: 95%, from 10,000 resamples of the seeds. Negative: the rule is cheaper.", "",
       switch_table(sst), "",
+      "Break-even premium against buying tool B, for the rule with retesting and for never check with the rule's switch test "
+      "(two wrong-answer costs; 95% interval from 20,000 resamples of the seeds; the tested premiums are +10 to +100%):", "",
+      "| Test | Runs in which tool A degrades | The rule | Never check with the rule's switch test |", "|---|---|---|---|"]
+pct = lambda v: f"{v:.1f}%" if isinstance(v, float) else v + "%"
+of = lambda k: next(x for x in sst if x["key"] == k)
+for k, name in (("boundary", "Monitoring vs buying, Fig. 3 (8800-8819)"), ("detect", "Detectability, Table 6 (9200-9219), good checker")):
+    for o in of(k)["break_even"]:
+        w = o["where"]
+        cells = [f"{pct(o[c]['break_even_pct'])} [{pct(o[c]['ci95'][0])}, {pct(o[c]['ci95'][1])}]" for c in ("rule", "never_check_rule_switch_test")]
+        loud = "" if "rho" not in w else ", half of failures loud" if w["rho"] else ", no failures loud"
+        L.append(f"| {name}{loud} | {w['p_deg']}% | {cells[0]} | {cells[1]} |")
+L += ["", "Spending against the cost of wrong answers and failed tasks (Section VII-E):", "",
+      "| Test | Policy | Loss | Spending | Wrong answers and failed tasks | The rule cuts this by |", "|---|---|---|---|---|---|"]
+for k, name in (("sim", "Simulator (8200-8219)"), ("fr11", "CostBench, real-checker rates (8400-8417)")):
+    for c, policy in (("rule", "the rule"), ("never_check", "never check"), ("never_check_rule_switch_test", "never check with the rule's switch test")):
+        o = of(k)["loss_split"][c]
+        L.append(f"| {name} | {policy} | {o['loss']:.1f} | {o['spending']:.1f} | {o['errors']:.1f} | " + (f"{o['rule_cuts_errors_by_pct']:.1f}% |" if c != "rule" else "- |"))
+L += ["",
       "Reading: with the same switch test, never checking costs about as much as the rule without retesting on the simulator "
       "(a difference of 0.6% or less) and as the rule on FreshQA (not significant), and 1.0 to 1.8% more on CostBench. The "
       "rule with retesting costs 1.8 to 3.6% more than never checking in the three simulator tests that use it, except where "
@@ -144,7 +162,9 @@ L += ["## 11. The simple baselines with the rule's switch test (`tools/same_swit
       "comes from its switch test, not from paid checks. On FreshQA, never checking with this test left tool "
       f"A in {leave['runs_that_left_A']} of {leave['runs']} runs, after a median of {leave['median_timeouts']:.0f} timeouts "
       f"({leave['range_timeouts'][0]} to {leave['range_timeouts'][1]}), whether or not its answers were stale. Paid checks lowered the loss where no failure was loud "
-      "(188.3 to 196.1 against 214.9). In experiment 1, the rule that assumes independent verdicts costs more than never "
+      "(188.3 to 196.1 against 214.9). The break-even premiums of the article (Table 6) are those of the rule. When tool A always "
+      "degrades and half of the failures are loud, never checking with this test breaks even much earlier, so paid checks are "
+      "not needed there; without loud failures, buying wins at every tested premium. In experiment 1, the rule that assumes independent verdicts costs more than never "
       "checking with both checkers, as Prediction 3 of the article expects. On the live tools the rule's switch test made "
       "all three baselines worse, so the comparisons in the article are the harder ones for the rule there.", ""]
 open("docs/REVISION_ANALYSES.md", "w", encoding="utf-8").write("\n".join(L))
